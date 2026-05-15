@@ -1,0 +1,2076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Matthew 2 — The Magi, the Star, the Flight to Egypt | Study Companion</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=Cinzel+Decorative:wght@400;700;900&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@400;500;600&amp;family=Noto+Serif+Hebrew:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --parchment: #f5efe0;
+    --parchment-dark: #ede4ce;
+    --parchment-light: #fcf8ed;
+    --ink: #2a2419;
+    --ink-soft: #4a3f2e;
+    --ink-faint: #6b5e47;
+    --accent: #8b1e1e;
+    --accent-soft: #b14a4a;
+    --accent-light: #f5dcdc;
+    --gold: #a87f2c;
+    --gold-soft: #d4af6b;
+    --gold-light: #f7ecd2;
+    --byzantine: #1e3a5f;
+    --byzantine-soft: #4a6a8f;
+    --byzantine-light: #dde6f0;
+    --olive: #6b6b1e;
+    --olive-light: #ecedd5;
+    --burnt: #6b3e1e;
+    --burnt-light: #ead6c2;
+    --shadow: rgba(42, 36, 25, 0.12);
+    --rule: #c9bd9b;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: 'EB Garamond', 'Times New Roman', serif;
+    font-size: 19px;
+    line-height: 1.72;
+    color: var(--ink);
+    background: var(--parchment);
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(168, 127, 44, 0.04) 0%, transparent 40%),
+      radial-gradient(circle at 85% 75%, rgba(139, 30, 30, 0.03) 0%, transparent 40%);
+  }
+  nav.breadcrumb {
+    background: rgba(255, 252, 244, 0.85);
+    border-bottom: 1px solid var(--rule);
+    padding: 14px 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+  }
+  nav.breadcrumb .inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px;
+    color: var(--ink-soft);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  nav.breadcrumb a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--accent-soft);
+  }
+  nav.breadcrumb a:hover { color: var(--accent-soft); }
+  nav.breadcrumb .sep { margin: 0 10px; color: var(--gold); }
+  nav.breadcrumb .ch-nav { font-style: italic; color: var(--ink-faint); }
+  .layout {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 30px 32px 80px;
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 50px;
+  }
+  aside.toc {
+    position: sticky;
+    top: 70px;
+    align-self: start;
+    max-height: calc(100vh - 90px);
+    overflow-y: auto;
+    padding-right: 8px;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  aside.toc .toc-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--gold);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--rule);
+  }
+  aside.toc ol {
+    list-style: none;
+    counter-reset: section;
+    padding: 0;
+    margin: 0;
+  }
+  aside.toc li {
+    counter-increment: section;
+    margin-bottom: 10px;
+  }
+  aside.toc li a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    display: block;
+    padding-left: 28px;
+    position: relative;
+    transition: color 0.15s ease;
+  }
+  aside.toc li a::before {
+    content: "§ " counter(section);
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 600;
+  }
+  aside.toc li a:hover { color: var(--accent); }
+  main { max-width: 880px; min-width: 0; }
+  header.ch-hero {
+    text-align: center;
+    padding: 20px 20px 36px;
+    border-bottom: 1px double var(--rule);
+    margin-bottom: 36px;
+  }
+  header.ch-hero .ornament {
+    color: var(--gold);
+    font-size: 24px;
+    letter-spacing: 0.4em;
+    margin-bottom: 18px;
+  }
+  header.ch-hero .super {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--ink-soft);
+    letter-spacing: 0.06em;
+    margin: 0 0 6px;
+  }
+  header.ch-hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 54px;
+    line-height: 1.05;
+    margin: 0 0 16px;
+    color: var(--accent);
+  }
+  header.ch-hero .lede {
+    font-style: italic;
+    font-size: 21px;
+    color: var(--ink-soft);
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  header.ch-hero .latin {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    color: var(--gold);
+    margin-top: 20px;
+    font-size: 17px;
+  }
+  h2.section {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 36px;
+    color: var(--accent);
+    margin: 60px 0 6px;
+    line-height: 1.15;
+    scroll-margin-top: 70px;
+  }
+  h2.section .num {
+    color: var(--gold);
+    font-style: italic;
+    font-weight: 400;
+    margin-right: 14px;
+  }
+  h2.section + .sub {
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 18px;
+    margin: 0 0 24px;
+  }
+  h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 26px;
+    color: var(--byzantine);
+    margin: 36px 0 10px;
+    line-height: 1.2;
+  }
+  h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 21px;
+    color: var(--ink);
+    margin: 26px 0 6px;
+  }
+  h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--accent);
+    margin: 20px 0 4px;
+    letter-spacing: 0.02em;
+  }
+  p { margin: 0 0 14px; }
+  .panel {
+    background: rgba(255, 252, 244, 0.65);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 26px 32px;
+    margin: 24px 0;
+    position: relative;
+  }
+  .panel.gold     { border-left: 4px solid var(--gold); }
+  .panel.accent   { border-left: 4px solid var(--accent); }
+  .panel.byz      { border-left: 4px solid var(--byzantine); }
+  .panel.olive    { border-left: 4px solid var(--olive); }
+  .panel.burnt    { border-left: 4px solid var(--burnt); }
+  .panel h3 { margin-top: 0; }
+  .panel h4 { margin-top: 18px; }
+  .label-tag {
+    display: inline-block;
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 2px;
+    color: white;
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+  .label-tag.greek   { background: var(--accent); }
+  .label-tag.heb     { background: var(--gold); }
+  .label-tag.father  { background: var(--byzantine); }
+  .label-tag.ccc     { background: var(--olive); }
+  .label-tag.history { background: var(--burnt); }
+  .label-tag.heresy  { background: #5c1e1e; }
+  /* Scripture box */
+  .scripture {
+    background: linear-gradient(180deg, var(--parchment-light) 0%, rgba(252, 248, 237, 0.5) 100%);
+    border-top: 2px solid var(--gold);
+    border-bottom: 2px solid var(--gold);
+    padding: 24px 32px;
+    margin: 24px 0;
+    font-family: 'EB Garamond', serif;
+    font-size: 19px;
+    line-height: 1.7;
+  }
+  .scripture .verse-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--accent);
+    vertical-align: super;
+    margin-right: 3px;
+    margin-left: 6px;
+  }
+  .scripture .verse-num:first-child { margin-left: 0; }
+  .scripture h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    color: var(--gold);
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin: 0 0 16px;
+    text-align: center;
+  }
+  /* Greek / Hebrew inline */
+  .greek {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--accent);
+    font-weight: 500;
+    font-style: italic;
+  }
+  .heb {
+    font-family: 'Noto Serif Hebrew', serif;
+    color: var(--gold);
+    font-weight: 600;
+    direction: rtl;
+    unicode-bidi: embed;
+    font-size: 1.05em;
+  }
+  .translit { font-style: italic; color: var(--ink-soft); }
+  /* Pull quote */
+  .pullquote {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 23px;
+    line-height: 1.4;
+    color: var(--ink-soft);
+    border-left: 3px solid var(--gold);
+    padding: 8px 0 8px 24px;
+    margin: 26px 0;
+  }
+  .pullquote.accent { border-left-color: var(--accent); }
+  .pullquote .cite {
+    display: block;
+    font-style: normal;
+    font-size: 15px;
+    color: var(--ink-soft);
+    margin-top: 10px;
+    letter-spacing: 0.04em;
+  }
+  .verse-block {
+    margin: 22px 0;
+    padding: 20px 24px;
+    background: rgba(255, 252, 244, 0.55);
+    border-left: 3px solid var(--byzantine-soft);
+    border-radius: 0 3px 3px 0;
+  }
+  .verse-block .vref {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 17px;
+    color: var(--accent);
+    letter-spacing: 0.02em;
+    margin-bottom: 6px;
+    display: block;
+  }
+  .verse-block p:last-child { margin-bottom: 0; }
+  /* Word card */
+  .word-card {
+    background: linear-gradient(180deg, var(--parchment-light) 0%, var(--parchment) 100%);
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--accent);
+    border-radius: 3px;
+    padding: 22px 26px;
+    margin: 18px 0;
+  }
+  .word-card .greek-headword {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    color: var(--accent);
+    font-weight: 500;
+    margin: 0 0 4px;
+    line-height: 1;
+  }
+  .word-card .greek-headword.heb {
+    font-family: 'Noto Serif Hebrew', serif;
+    color: var(--gold);
+    font-weight: 600;
+  }
+  .word-card .word-translit { font-style: italic; color: var(--ink-soft); font-size: 18px; margin-bottom: 4px; }
+  .word-card .word-gloss {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 14px;
+  }
+  .word-card .word-body p:last-child { margin-bottom: 0; }
+  /* Map */
+  .map-figure { margin: 24px 0; text-align: center; }
+  .map-figure svg {
+    max-width: 100%;
+    height: auto;
+    background: rgba(255, 252, 244, 0.6);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 10px;
+  }
+  .map-figure .caption {
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 15px;
+    margin-top: 10px;
+  }
+  /* CCC list */
+  .ccc-list { list-style: none; padding: 0; margin: 14px 0 0; }
+  .ccc-list li {
+    background: var(--olive-light);
+    border-left: 3px solid var(--olive);
+    padding: 12px 18px;
+    margin-bottom: 10px;
+    border-radius: 0 3px 3px 0;
+    font-size: 17px;
+  }
+  .ccc-list li strong {
+    color: var(--olive);
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 18px;
+  }
+  ul.bullets, ol.bullets { padding-left: 26px; margin: 8px 0 18px; }
+  ul.bullets li::marker, ol.bullets li::marker { color: var(--gold); }
+  ul.bullets li, ol.bullets li { margin-bottom: 8px; }
+  /* TIMELINE for world events */
+  .timeline {
+    background: var(--parchment-light);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 28px 0 28px;
+    margin: 24px 0;
+    position: relative;
+  }
+  .timeline h3 { text-align: center; margin: 0 0 24px; padding: 0 24px; }
+  .timeline-band {
+    display: flex;
+    flex-direction: column;
+    border-top: 2px solid var(--gold);
+    border-bottom: 2px solid var(--gold);
+    margin: 0 30px;
+  }
+  .timeline-region {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    border-bottom: 1px dashed var(--rule);
+    padding: 14px 0;
+  }
+  .timeline-region:last-child { border-bottom: none; }
+  .timeline-region .region-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    color: var(--accent);
+    font-size: 18px;
+    padding-right: 14px;
+    border-right: 2px solid var(--gold-soft);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .timeline-region .events {
+    padding-left: 18px;
+    font-size: 17px;
+    line-height: 1.55;
+  }
+  .timeline-region .events strong { color: var(--byzantine); font-family: 'Cormorant Garamond', serif; }
+  /* Daily life cards */
+  .daily-life {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin: 22px 0;
+  }
+  .life-card {
+    background: rgba(255, 252, 244, 0.65);
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--burnt);
+    border-radius: 3px;
+    padding: 18px 20px;
+  }
+  .life-card h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    color: var(--burnt);
+    font-size: 19px;
+    margin: 0 0 8px;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px;
+  }
+  .life-card p { font-size: 16px; line-height: 1.55; margin: 0; color: var(--ink-soft); }
+  /* Catholic / Protestant comparison */
+  .compare {
+    margin: 24px 0;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--parchment-light);
+  }
+  .compare-header {
+    background: linear-gradient(90deg, var(--accent) 0%, var(--byzantine) 100%);
+    color: white;
+    padding: 14px 22px;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 22px;
+  }
+  .compare-header .label-mini {
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.78);
+    display: block;
+    margin-bottom: 2px;
+    font-weight: 600;
+  }
+  .compare-cols { display: grid; grid-template-columns: 1fr 1fr; }
+  .compare-col { padding: 22px 26px; }
+  .compare-col.protestant { background: rgba(74, 106, 143, 0.08); border-right: 1px solid var(--rule); }
+  .compare-col.catholic { background: rgba(168, 127, 44, 0.08); }
+  .compare-col h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .compare-col.protestant h5 { color: var(--byzantine); }
+  .compare-col.catholic h5 { color: var(--accent); }
+  .compare-col p { font-size: 17px; line-height: 1.6; margin: 0 0 10px; }
+  .compare-col p:last-child { margin-bottom: 0; }
+  .compare-col ul { padding-left: 22px; font-size: 17px; margin: 8px 0 0; }
+  .compare-col ul li { margin-bottom: 6px; }
+  .compare-col ul li::marker { color: var(--gold); }
+  .compare-defense {
+    background: var(--gold-light);
+    border-top: 2px solid var(--gold);
+    padding: 18px 26px;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  .compare-defense h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin: 0 0 8px;
+  }
+  .compare-defense p { margin-bottom: 8px; }
+  .compare-defense p:last-child { margin-bottom: 0; }
+  /* Heresy cards */
+  .heresy {
+    background: rgba(92, 30, 30, 0.04);
+    border: 1px solid var(--rule);
+    border-top: 3px solid #5c1e1e;
+    border-radius: 3px;
+    padding: 22px 26px;
+    margin: 18px 0;
+  }
+  .heresy .heresy-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: #5c1e1e;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1.1;
+  }
+  .heresy .heresy-when {
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 15px;
+    margin-bottom: 14px;
+  }
+  .heresy h5 {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #5c1e1e;
+    margin: 16px 0 4px;
+    font-weight: 600;
+  }
+  .heresy h5:first-of-type { margin-top: 10px; }
+  .heresy p { font-size: 17px; line-height: 1.6; margin: 0 0 8px; }
+  /* Magi gifts grid */
+  .gifts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 22px 0;
+  }
+  .gift-card {
+    background: linear-gradient(180deg, var(--gold-light) 0%, var(--parchment) 100%);
+    border: 1px solid var(--gold-soft);
+    border-radius: 4px;
+    padding: 22px 20px;
+    text-align: center;
+  }
+  .gift-card .gift-symbol {
+    font-size: 36px;
+    color: var(--accent);
+    margin-bottom: 8px;
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .gift-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    color: var(--accent);
+    margin: 0 0 4px;
+  }
+  .gift-card .gift-meaning {
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+  .gift-card p { font-size: 15px; line-height: 1.5; margin: 0; }
+  /* Discussion */
+  .discussion {
+    background: var(--byzantine-light);
+    border-left: 4px solid var(--byzantine);
+    padding: 24px 30px;
+    border-radius: 0 3px 3px 0;
+    margin: 24px 0;
+  }
+  .discussion h3 { color: var(--byzantine); margin-top: 0; }
+  .discussion ol {
+    counter-reset: q;
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0;
+  }
+  .discussion ol li {
+    counter-increment: q;
+    padding: 14px 0 14px 50px;
+    border-bottom: 1px solid rgba(74, 106, 143, 0.2);
+    position: relative;
+    font-size: 18px;
+  }
+  .discussion ol li:last-child { border-bottom: none; }
+  .discussion ol li::before {
+    content: counter(q);
+    position: absolute;
+    left: 0;
+    top: 16px;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 26px;
+    color: var(--byzantine);
+    font-style: italic;
+    width: 36px;
+    text-align: center;
+    border-right: 1px solid var(--byzantine-soft);
+    padding-right: 6px;
+    line-height: 1;
+  }
+  /* Footer */
+  .ch-footer {
+    margin-top: 70px;
+    padding-top: 30px;
+    border-top: 1px double var(--rule);
+    text-align: center;
+  }
+  .ch-footer .nav-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 30px;
+  }
+  .ch-footer .nav-button {
+    flex: 1;
+    padding: 14px 18px;
+    background: rgba(255, 252, 244, 0.6);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    text-decoration: none;
+    color: var(--ink-soft);
+    transition: all 0.2s;
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .ch-footer .nav-button:hover { border-color: var(--gold); background: rgba(255, 252, 244, 0.9); }
+  .ch-footer .nav-button .small {
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 4px;
+  }
+  .ch-footer .nav-button .title { font-size: 19px; color: var(--ink); font-weight: 600; }
+  .ch-footer .nav-button.disabled { opacity: 0.4; cursor: not-allowed; pointer-events: none; }
+  .ch-footer .closing { font-style: italic; color: var(--ink-soft); font-size: 16px; margin-top: 16px; }
+  @media (max-width: 980px) {
+    .layout { grid-template-columns: 1fr; gap: 20px; }
+    aside.toc {
+      position: static; max-height: none;
+      padding: 16px;
+      background: rgba(255,252,244,0.6);
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+    }
+    main { max-width: 100%; }
+  }
+  @media (max-width: 720px) {
+    header.ch-hero h1 { font-size: 38px; }
+    h2.section { font-size: 28px; }
+    .layout { padding: 16px 14px 60px; }
+    .panel { padding: 18px 20px; }
+    .scripture { padding: 18px 20px; }
+    .compare-cols { grid-template-columns: 1fr; }
+    .compare-col.protestant { border-right: none; border-bottom: 1px solid var(--rule); }
+    .gifts-grid { grid-template-columns: 1fr; }
+    .timeline-region { grid-template-columns: 1fr; gap: 8px; }
+    .timeline-region .region-name { border-right: none; border-bottom: 1px solid var(--gold-soft); padding-bottom: 4px; }
+    nav.breadcrumb .inner { flex-direction: column; align-items: flex-start; gap: 4px; padding: 0 16px; }
+  }
+</style>
+<link href="basilica.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="inscription-banner">VIDIMVS · STELLAM · EIVS · IN · ORIENTE · ET · VENIMVS · ADORARE · EVM</div>
+<nav class="breadcrumb">
+<div class="inner">
+<span>
+<a href="index.html">New Testament</a>
+<span class="sep">›</span>
+<a href="matthew.html">Matthew</a>
+<span class="sep">›</span>
+      Chapter 2
+    </span>
+<span class="ch-nav">Chapter 2 of 28 · Infancy Prologue</span>
+</div>
+</nav>
+<div class="layout">
+<aside class="toc">
+<div class="toc-title">In This Chapter</div>
+<ol><li><a href="#overview">Chapter at a Glance</a></li><li><details><summary><a href="#world">The World in 6 BC</a></summary><ol class="sub-toc"><li><a href="#world-who-sits-on-the-throne-of-the-world">Who Sits on the Throne of the World</a></li><li><a href="#world-the-world-in-6-bc-simultaneous-events">The World in 6 BC — Simultaneous Events</a></li><li><a href="#world-what-is-happening-across-the-known-world">What is happening across the known world</a></li><li><a href="#world-the-pax-romana-why-the-gospel-could-spread">The Pax Romana — Why the Gospel Could Spread</a></li></ol></details></li><li><details><summary><a href="#holy-land">Map &amp; the Holy Land in Matthew 2</a></summary><ol class="sub-toc"><li><a href="#holy-land-the-distances-and-the-reality">The Distances and the Reality</a></li></ol></details></li><li><details><summary><a href="#daily-life">Daily Life in the Time of Christ</a></summary><ol class="sub-toc"><li><a href="#daily-life-religious-movements-in-first-century-judaism">Religious Movements in First-Century Judaism</a></li></ol></details></li><li><a href="#text">The Sacred Text</a></li><li><details><summary><a href="#magi">The Magi from the East</a></summary><ol class="sub-toc"><li><a href="#magi-where-did-they-come-from">Where Did They Come From?</a></li><li><a href="#magi-how-many-were-there">How Many Were There?</a></li><li><a href="#magi-the-gifts-gold-frankincense-myrrh">The Gifts: Gold, Frankincense, Myrrh</a></li><li><a href="#magi-why-magi-at-all">Why Magi at All?</a></li></ol></details></li><li><details><summary><a href="#star">The Star of Bethlehem</a></summary><ol class="sub-toc"><li><a href="#star-the-prophetic-background">The Prophetic Background</a></li></ol></details></li><li><details><summary><a href="#flight">The Flight to Egypt</a></summary><ol class="sub-toc"><li><a href="#flight-the-egyptian-connection">The Egyptian Connection</a></li><li><a href="#flight-the-typology-hosea-111">The Typology: Hosea 11:1</a></li></ol></details></li><li><details><summary><a href="#innocents">The Massacre of the Innocents</a></summary><ol class="sub-toc"><li><a href="#innocents-jeremiah-3115-rachel-weeping">Jeremiah 31:15 — Rachel Weeping</a></li><li><a href="#innocents-the-holy-innocents-as-the-first-martyrs">The Holy Innocents as the First Martyrs</a></li></ol></details></li><li><details><summary><a href="#nazareth">Return &amp; the Hidden Years</a></summary><ol class="sub-toc"><li><a href="#nazareth-he-shall-be-called-a-nazarene-mt-223">"He Shall Be Called a Nazarene" — Mt 2:23</a></li><li><a href="#nazareth-nazareth-the-village-itself">Nazareth: The Village Itself</a></li></ol></details></li><li><a href="#greek">Greek Word Studies</a></li><li><details><summary><a href="#typology">Jewish Roots &amp; Typology</a></summary><ol class="sub-toc"><li><a href="#typology-1-christ-as-the-new-moses">1. Christ as the New Moses</a></li><li><a href="#typology-2-christ-as-the-new-israel">2. Christ as the New Israel</a></li><li><a href="#typology-3-bethlehem-the-house-of-bread-the-city-of-david">3. Bethlehem — the House of Bread, the City of David</a></li><li><a href="#typology-4-gentiles-drawn-to-the-king-of-the-jews">4. Gentiles Drawn to the King of the Jews</a></li><li><a href="#typology-5-rachel-and-the-mothers-of-israel">5. Rachel and the Mothers of Israel</a></li></ol></details></li><li><details><summary><a href="#doctrine">Catholic Doctrine &amp; CCC</a></summary><ol class="sub-toc"><li><a href="#doctrine-the-feasts-that-flow-from-matthew-2">The Feasts that Flow from Matthew 2</a></li></ol></details></li><li><a href="#heresies">Heresies This Chapter Refutes</a></li><li><details><summary><a href="#protestant">Where Catholics and Protestants Differ</a></summary><ol class="sub-toc"><li><a href="#protestant-common-ground">Common Ground</a></li><li><a href="#protestant-a-brief-note-where-matthew-2-and-the-quran-diverge">A Brief Note: Where Matthew 2 and the Quran Diverge</a></li></ol></details></li><li><details><summary><a href="#didache">Non-Canonical Witnesses &amp; the Earliest Church</a></summary><ol class="sub-toc"><li><a href="#didache-how-the-catholic-church-uses-non-canonical-sources">How the Catholic Church Uses Non-Canonical Sources</a></li></ol></details></li><li><details><summary><a href="#fathers">Voices of the Fathers</a></summary><ol class="sub-toc"><li><a href="#fathers-st-ignatius-of-antioch-on-the-star">St. Ignatius of Antioch — on the Star</a></li><li><a href="#fathers-st-irenaeus-of-lyons-on-the-three-gifts">St. Irenaeus of Lyons — on the Three Gifts</a></li><li><a href="#fathers-origen-on-the-number-of-magi">Origen — on the Number of Magi</a></li><li><a href="#fathers-st-john-chrysostom-on-why-god-used-a-star">St. John Chrysostom — on Why God Used a Star</a></li><li><a href="#fathers-st-augustine-on-the-holy-innocents">St. Augustine — on the Holy Innocents</a></li><li><a href="#fathers-pope-st-leo-the-great-on-the-universal-reach-of-the-epiphany">Pope St. Leo the Great — on the Universal Reach of the Epiphany</a></li><li><a href="#fathers-st-thomas-aquinas-on-josephs-obedience">St. Thomas Aquinas — on Joseph's Obedience</a></li></ol></details></li><li><details><summary><a href="#modern">Modern Catholic Voices</a></summary><ol class="sub-toc"><li><a href="#modern-joseph-ratzinger-pope-benedict-xvi-jesus-of-nazareth-the-inf">Joseph Ratzinger / Pope Benedict XVI — Jesus of Nazareth: The Infancy Narratives</a></li><li><a href="#modern-caryll-houselander-the-reed-of-god-1944">Caryll Houselander — The Reed of God (1944)</a></li><li><a href="#modern-st-therese-of-lisieux-on-the-hidden-years-at-nazareth">St. Thérèse of Lisieux — on the Hidden Years at Nazareth</a></li><li><a href="#modern-st-john-paul-ii-letter-to-families-and-christmas-homilies">St. John Paul II — Letter to Families &amp; Christmas Homilies</a></li><li><a href="#modern-romano-guardini-the-lord-1937">Romano Guardini — The Lord (1937)</a></li></ol></details></li><li><details><summary><a href="#companion">The Catholic Companion</a></summary><ol class="sub-toc"><li><a href="#companion-memory-verses">Memory Verses</a></li><li><a href="#companion-the-latin-vulgate">The Latin Vulgate</a></li><li><a href="#companion-the-marian-thread">The Marian Thread</a></li><li><a href="#companion-the-eucharistic-thread">The Eucharistic Thread</a></li><li><a href="#companion-lectionary-and-the-liturgical-year">Lectionary &amp; the Liturgical Year</a></li><li><a href="#companion-liturgical-music-and-hymnody">Liturgical Music &amp; Hymnody</a></li><li><a href="#companion-holy-land-today">Holy Land Today</a></li></ol></details></li><li><details><summary><a href="#art">Sacred Art Through the Ages</a></summary><ol class="sub-toc"><li><a href="#art-the-adoration-of-the-magi">The Adoration of the Magi</a></li><li><a href="#art-the-flight-to-egypt">The Flight to Egypt</a></li><li><a href="#art-the-massacre-of-the-innocents">The Massacre of the Innocents</a></li><li><a href="#art-the-holy-family-at-nazareth-the-hidden-years">The Holy Family at Nazareth (the Hidden Years)</a></li></ol></details></li><li><details><summary><a href="#reflection">Reflection &amp; Discussion</a></summary><ol class="sub-toc"><li><a href="#reflection-for-meditation">For meditation</a></li><li><a href="#reflection-for-deeper-study">For deeper study</a></li></ol></details></li></ol>
+</aside>
+<main>
+<header class="ch-hero">
+<div class="ornament">✠   ★   ✠</div>
+<p class="super">The Holy Gospel According to Matthew</p>
+<h1>Chapter Two</h1>
+<p class="lede">The Magi from the East  ·  The Star of Bethlehem  ·  The Massacre of the Innocents  ·  The Flight to Egypt</p>
+<p class="latin">— Vidimus stellam eius in oriente, et venimus adorare eum —</p>
+</header>
+<!-- ====== § 1 OVERVIEW ====== -->
+<h2 class="section" id="overview"><span class="num">§ 1</span>Chapter at a Glance</h2>
+<p>Chapter 2 of Matthew is the great drama of the Infancy. Where chapter 1 was hidden conception in Nazareth, chapter 2 is open manifestation in Bethlehem — and the consequences that ripple out across the kingdoms of the earth. In a few terse verses, Matthew shows us four scenes: the arrival of foreign sages who have read the heavens; the cunning malice of a king who feigns worship; the murder of the children of Bethlehem; and the hidden return of the Christ to Galilee through Egypt.</p>
+<p>The drama is theological as well as narrative. Each of its four movements is sealed by a prophecy fulfilled. Each scene gathers a deeper layer of the Old Testament into Christ. And the chapter ends in a place no one would expect: not Jerusalem, not Bethlehem of David — but Nazareth, an obscure Galilean village, where the Messiah will be hidden for thirty years.</p>
+<div class="panel gold">
+<h4>The four movements of Matthew 2</h4>
+<ol class="bullets">
+<li><strong>The Magi (2:1–12)</strong> — Gentile sages from the East arrive in Jerusalem; Herod is "troubled, and all Jerusalem with him"; the chief priests quote Micah 5:2; the star leads them to Bethlehem; they offer gold, frankincense, and myrrh; they depart by another way.</li>
+<li><strong>The Flight to Egypt (2:13–15)</strong> — An angel warns Joseph in a dream; the Holy Family flees by night; they remain in Egypt "until the death of Herod"; this fulfills Hosea 11:1: <em>"Out of Egypt have I called my son."</em></li>
+<li><strong>The Massacre of the Innocents (2:16–18)</strong> — Herod, finding himself outwitted by the Magi, kills "all the male children in Bethlehem and in all that region who were two years old or under"; Jeremiah 31:15 is fulfilled: <em>Rachel weeping for her children.</em></li>
+<li><strong>The Return to Nazareth (2:19–23)</strong> — Herod dies; the angel speaks again; Joseph fears to enter Judea under Herod's son Archelaus and is directed instead to Galilee; the family settles in Nazareth, fulfilling <em>"He shall be called a Nazarene."</em></li>
+</ol>
+</div>
+<p>Read this chapter once and a pattern emerges: a New Moses is being shaped. As Pharaoh tried to kill the infant Moses (Ex 1:22), so Herod tries to kill the infant Christ. As Moses fled into the desert and returned when his enemies were dead (Ex 4:19), so the Christ flees and returns. Matthew sets us up for everything that follows: a new Exodus, a new Lawgiver, a new Israel.</p>
+<!-- ====== § 2 THE WORLD IN 6 BC ====== -->
+<h2 class="section" id="world"><span class="num">§ 2</span>The World in 6 BC</h2>
+<p class="sub">What was happening on the earth when the Magi began their journey</p>
+<p>To read Matthew 2 without its world is to read it half-blind. The events take place in a specific year of a specific empire under a specific emperor — and the empire stretched from Britain to the Euphrates, with a remarkable consistency of road, coin, and language that made the journey of the Magi, the flight to Egypt, and the spread of the Gospel itself historically possible. Here is the world they walked through.</p>
+<h3 id="world-who-sits-on-the-throne-of-the-world">Who Sits on the Throne of the World</h3>
+<div class="panel burnt">
+<span class="label-tag history">Roman Empire · 27 BC – AD 14</span>
+<h4>Caesar Augustus — Imperator, Pontifex Maximus, "Son of God"</h4>
+<p>His given name was <strong>Gaius Octavius</strong>. The Senate gave him the title <em>Augustus</em> ("the revered one") in 27 BC, after he defeated Mark Antony and Cleopatra at the Battle of Actium in 31 BC and ended a hundred years of Roman civil war. He was the great-nephew and adopted son of Julius Caesar — and after Caesar was declared a god by the Senate (<em>divus Iulius</em>, 42 BC), Augustus styled himself <em>divi filius</em>: <strong>"son of god."</strong></p>
+<p>In Matthew 2 he has been emperor for over two decades. He has rebuilt Rome ("I found a city of brick and left it of marble"); he has established the <em>Pax Romana</em>, an unprecedented peace across the Mediterranean; he has reformed the legions, the calendar, the bureaucracy, the moral law. He will rule until AD 14 — meaning that the boy born in Bethlehem will live the first eighteen years of his life under Augustus. The bitter irony of the New Testament is unmistakable: the world's "son of god" reigns from Rome; the true Son of God lies in a manger in Bethlehem.</p>
+<p>Inscriptions of Augustus from Asia Minor describe his birth as <em>euangelion</em> (Greek "good news," "gospel") — <em>the gospel for the world has begun with him.</em> Matthew, Mark, and Luke take this very word and turn it inside out: <em>the gospel for the world</em> is not the birth of Augustus, but the birth of Jesus Christ.</p>
+</div>
+<div class="panel burnt">
+<span class="label-tag history">Client King · 37 – 4 BC</span>
+<h4>Herod the Great — King of the Jews</h4>
+<p>Herod was <strong>not</strong> Jewish by blood. He was an Idumean — descended from the Edomites of Genesis, traditional enemies of Israel, forcibly converted to Judaism only a few generations earlier under the Hasmonean John Hyrcanus I (c. 128 BC). The Pharisees and the masses always regarded him as a foreign usurper. Rome made him king of the Jews in 40 BC; he conquered Jerusalem in 37 BC; he ruled with an iron grip for thirty-three years.</p>
+<p><strong>His genius and his terror.</strong> Herod was a master builder. He doubled the size of the Temple Mount, raising the magnificent platform on which the Second Temple stood (the present Western Wall is the southwestern corner of his platform). He built Caesarea Maritima as a deep-water Mediterranean port — a feat of engineering unprecedented in antiquity. He built fortresses at Masada and Herodium and a palace at Jericho. He sent gifts to the Olympic Games. He was, in his way, magnificent.</p>
+<p>He was also a monster. He had ten wives. He executed his beloved wife Mariamne (a Hasmonean princess) on suspicion of treason in 29 BC, then mourned her hysterically for years. He had his own three sons strangled — two in 7 BC, the third (Antipater) just five days before his own death in 4 BC. The emperor Augustus is said to have quipped in Greek: <em>"It is better to be Herod's pig (</em><span class="greek">ὗς</span><em>, hys) than his son (</em><span class="greek">υἱός</span><em>, huios)"</em> — for as a pseudo-Jew, Herod did not eat pork, so his pigs were safer than his children.</p>
+<p>In Matthew 2, Herod is in the final months or year of his life. He is <strong>71 years old</strong>, dying of an excruciating illness Josephus describes in horrifying detail (<em>Antiquities</em> 17.6.5) — likely a combination of kidney disease, gangrene, and intestinal worms. He is paranoid, sleepless, intermittently mad with pain. He has just executed his own sons. When he hears that "the King of the Jews" has been born in Bethlehem, his reaction is entirely in character: one more rival to be liquidated.</p>
+</div>
+<h3 id="world-the-world-in-6-bc-simultaneous-events">The World in 6 BC — Simultaneous Events</h3>
+<div class="timeline">
+<h3 id="world-what-is-happening-across-the-known-world">What is happening across the known world</h3>
+<div class="timeline-band">
+<div class="timeline-region">
+<div class="region-name">Rome</div>
+<div class="events"><strong>Caesar Augustus</strong> reigns in his prime (age 57). His wife <strong>Livia</strong> is the most powerful woman in the empire. Tiberius — the future emperor of the Crucifixion — is 36 years old and serving in the army. The poet <strong>Ovid</strong> is writing the <em>Metamorphoses</em>. Virgil died 13 years earlier; his <em>Aeneid</em> circulates as the new imperial epic.</div>
+</div>
+<div class="timeline-region">
+<div class="region-name">Judea</div>
+<div class="events"><strong>Herod the Great</strong>, age 71, is dying. The Second Temple, begun in 19 BC, is half-built; it will not be finished until AD 64 — just six years before it is destroyed. The great rabbis <strong>Hillel and Shammai</strong> are alive in Jerusalem and disputing the interpretation of Torah. The Qumran community is copying scrolls in caves near the Dead Sea.</div>
+</div>
+<div class="timeline-region">
+<div class="region-name">Egypt</div>
+<div class="events">A Roman province for 24 years (since the death of Cleopatra in 30 BC). <strong>Alexandria</strong> is the second city of the empire — home to perhaps a million people and the largest Jewish diaspora community in the world (perhaps 200,000 Jews). The Septuagint has been the standard Greek Bible there for 250 years. The young philosopher <strong>Philo</strong> is about 14 years old.</div>
+</div>
+<div class="timeline-region">
+<div class="region-name">Parthia</div>
+<div class="events">The Parthian (Persian) Empire, Rome's great rival, stretches from the Euphrates to the borders of India. <strong>Phraates IV</strong> reigns; he has just returned the Roman legionary standards captured at Carrhae in a delicate diplomatic settlement with Augustus. Zoroastrian priests — the <em>magi</em> — serve as astronomers and counselors at his court.</div>
+</div>
+<div class="timeline-region">
+<div class="region-name">Asia</div>
+<div class="events">In <strong>China</strong>, the Han Dynasty is at the height of its power; Emperor Cheng has just died. The Silk Road moves silk, jade, and spices westward. <strong>Buddhism</strong> is spreading from India along the trade routes. India itself is a patchwork of kingdoms; the Kushan Empire is emerging in the north.</div>
+</div>
+<div class="timeline-region">
+<div class="region-name">Britain</div>
+<div class="events">A patchwork of Celtic kingdoms. Julius Caesar invaded in 55 BC; full Roman conquest is 47 years away. <strong>Druids</strong> are still the religious authorities of the British Isles. <strong>Cunobelinus</strong> (the "Cymbeline" of Shakespeare) is consolidating power in the southeast.</div>
+</div>
+<div class="timeline-region">
+<div class="region-name">Greece</div>
+<div class="events">A Roman province for nearly 150 years. Athens is no longer a political power but is the great university of the empire — students still flock there to study philosophy. The <strong>Stoic and Epicurean</strong> schools dominate. The Olympic Games still run every four years.</div>
+</div>
+</div>
+</div>
+<h3 id="world-the-pax-romana-why-the-gospel-could-spread">The Pax Romana — Why the Gospel Could Spread</h3>
+<p>Augustus's great gift to the world was peace — a peace held by overwhelming Roman military force, but peace nonetheless. For the first time in centuries, a traveler could go from Britain to Babylon without crossing a war zone. The <em>Pax Romana</em> brought:</p>
+<ul class="bullets">
+<li><strong>Roads.</strong> The Roman road network exceeded 50,000 miles by Augustus's death. The <em>Via Maris</em> ran past Nazareth; the <em>Via Egnatia</em> would carry Paul through Macedonia. A pilgrim could walk from Rome to Jerusalem on paved highways.</li>
+<li><strong>Sea-lanes.</strong> Roman fleets had suppressed Mediterranean piracy by 67 BC. Grain ships from Egypt to Italy could sail safely; so could missionaries.</li>
+<li><strong>Common languages.</strong> Latin was the language of administration in the west; <strong>Koine Greek</strong> was the common tongue of the eastern Mediterranean (from Alexander the Great's conquests onward). The Magi could speak with chief priests in Greek; Joseph could find a Jewish community in Alexandria speaking the same tongue.</li>
+<li><strong>Coinage.</strong> Augustus reformed Roman coinage; a denarius weighed the same in Spain, Antioch, and Jericho. Trade and travel were vastly easier.</li>
+<li><strong>Universal citizenship law.</strong> Roman citizenship guaranteed legal protection across the empire. Paul will later appeal to Caesar from Caesarea (Acts 25:11).</li>
+</ul>
+<p>St. Paul writes in Galatians 4:4 that Christ came in <em>"the fullness of time."</em> This is not merely a poetic flourish. It is historical. Christ was born into the only moment in ancient history when his Gospel could spread the way it did — and it spread that way precisely because the historical preparation had been so thorough. The Catholic tradition has always read this as part of God's providence: Augustus did not know he was preparing the ground for the Gospel, but he was.</p>
+<!-- ====== § 3 MAP & THE HOLY LAND ====== -->
+<h2 class="section" id="holy-land"><span class="num">§ 3</span>Map &amp; the Holy Land in Matthew 2</h2>
+<p class="sub">Bethlehem · Jerusalem · the Nile route · Nazareth</p>
+<div class="map-figure">
+<svg viewbox="0 0 900 700" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<!-- Aged parchment radial gradient -->
+<radialgradient cx="50%" cy="42%" id="parchment2" r="75%">
+<stop offset="0%" stop-color="#fbf2d8"></stop>
+<stop offset="55%" stop-color="#ecd9a6"></stop>
+<stop offset="100%" stop-color="#b58e52"></stop>
+</radialgradient>
+<!-- Sea gradient (Mediterranean) -->
+<lineargradient id="sea2" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#c1d8d8"></stop>
+<stop offset="100%" stop-color="#92b3b8"></stop>
+</lineargradient>
+<!-- Wave pattern -->
+<pattern height="9" id="waves2" patternunits="userSpaceOnUse" width="26" x="0" y="0">
+<path d="M0,5 Q6.5,0 13,5 T26,5" fill="none" opacity="0.55" stroke="#3e6478" stroke-width="0.6"></path>
+</pattern>
+<!-- Land stipple -->
+<pattern height="32" id="stipple2" patternunits="userSpaceOnUse" width="32" x="0" y="0">
+<circle cx="4" cy="8" fill="#7e5a26" opacity="0.5" r="0.35"></circle>
+<circle cx="14" cy="22" fill="#7e5a26" opacity="0.4" r="0.35"></circle>
+<circle cx="24" cy="6" fill="#7e5a26" opacity="0.5" r="0.35"></circle>
+<circle cx="28" cy="28" fill="#7e5a26" opacity="0.4" r="0.35"></circle>
+<circle cx="9" cy="16" fill="#7e5a26" opacity="0.35" r="0.3"></circle>
+<circle cx="19" cy="12" fill="#7e5a26" opacity="0.35" r="0.3"></circle>
+</pattern>
+<!-- Mountain shading -->
+<pattern height="4" id="hatch2" patternunits="userSpaceOnUse" width="4" x="0" y="0">
+<line opacity="0.5" stroke="#7e5a26" stroke-width="0.4" x1="0" x2="4" y1="4" y2="0"></line>
+</pattern>
+<!-- Cartouche shadow -->
+<filter height="120%" id="ink-shadow" width="120%" x="-10%" y="-10%">
+<fegaussianblur in="SourceGraphic" stddeviation="0.3"></fegaussianblur>
+</filter>
+<!-- Arrowhead for routes -->
+<marker id="arrow-red" markerheight="6" markerwidth="6" orient="auto" refx="8" refy="5" viewbox="0 0 10 10">
+<path d="M 0 0 L 10 5 L 0 10 Z" fill="#7a1c2e"></path>
+</marker>
+<marker id="arrow-brown" markerheight="6" markerwidth="6" orient="auto" refx="8" refy="5" viewbox="0 0 10 10">
+<path d="M 0 0 L 10 5 L 0 10 Z" fill="#5a3010"></path>
+</marker>
+<marker id="arrow-blue" markerheight="6" markerwidth="6" orient="auto" refx="8" refy="5" viewbox="0 0 10 10">
+<path d="M 0 0 L 10 5 L 0 10 Z" fill="#15355c"></path>
+</marker>
+</defs>
+<!-- Aged parchment background -->
+<rect fill="url(#parchment2)" height="700" width="900"></rect>
+<!-- Vignette darker edges -->
+<radialgradient cx="50%" cy="50%" id="vignette" r="65%">
+<stop offset="65%" stop-color="rgba(0,0,0,0)"></stop>
+<stop offset="100%" stop-color="rgba(80,55,20,0.35)"></stop>
+</radialgradient>
+<rect fill="url(#vignette)" height="700" width="900"></rect>
+<!-- Subtle aged paper stains -->
+<ellipse cx="220" cy="130" fill="#8b5a20" opacity="0.06" rx="60" ry="38"></ellipse>
+<ellipse cx="750" cy="500" fill="#8b5a20" opacity="0.07" rx="80" ry="50"></ellipse>
+<ellipse cx="500" cy="320" fill="#8b5a20" opacity="0.04" rx="120" ry="60"></ellipse>
+<!-- DECORATIVE FRAME — clean, crisp, three-line structure -->
+<rect fill="none" height="668" stroke="#2a1f12" stroke-width="3.2" width="868" x="16" y="16"></rect>
+<rect fill="none" height="648" stroke="#9a6a28" stroke-width="1.4" width="848" x="26" y="26"></rect>
+<rect fill="none" height="636" stroke="#2a1f12" stroke-width="0.7" width="836" x="32" y="32"></rect>
+<!-- Corner ornaments — small gold diamonds inside the inner frame -->
+<g fill="#9a6a28" stroke="#2a1f12" stroke-width="0.6">
+<path d="M 46,46 L 52,40 L 58,46 L 52,52 Z"></path>
+<path d="M 842,46 L 848,40 L 854,46 L 848,52 Z"></path>
+<path d="M 46,654 L 52,648 L 58,654 L 52,660 Z"></path>
+<path d="M 842,654 L 848,648 L 854,654 L 848,660 Z"></path>
+</g>
+<!-- MEDITERRANEAN SEA -->
+<path d="M 32,90 L 32,672 L 220,672 L 245,650 L 250,620 L 240,590 L 252,560 L 238,530 L 250,500 L 235,470 L 248,440 L 232,410 L 248,380 L 233,350 L 250,320 L 235,290 L 250,260 L 238,230 L 252,200 L 235,170 L 250,140 L 240,110 L 32,90 Z" fill="url(#sea2)" stroke="#2c4a5c" stroke-width="1.2"></path>
+<path d="M 32,90 L 32,672 L 220,672 L 245,650 L 250,620 L 240,590 L 252,560 L 238,530 L 250,500 L 235,470 L 248,440 L 232,410 L 248,380 L 233,350 L 250,320 L 235,290 L 250,260 L 238,230 L 252,200 L 235,170 L 250,140 L 240,110 L 32,90 Z" fill="url(#waves2)" opacity="0.7"></path>
+<!-- Sea label (curved feel) -->
+<text fill="#2c4a5c" font-family="Cinzel, serif" font-size="20" font-weight="600" letter-spacing="0.18em" x="100" y="368">MARE</text>
+<text fill="#2c4a5c" font-family="Cinzel, serif" font-size="20" font-weight="600" letter-spacing="0.18em" x="80" y="392">INTERNVM</text>
+<text fill="#3a5d6e" font-family="Cormorant Garamond, serif" font-size="15" font-style="italic" font-weight="500" x="84" y="414">the Mediterranean Sea</text>
+<!-- EGYPT (Aegyptus) - bottom left land mass -->
+<path d="M 32,500 Q 130,520 220,560 L 260,620 L 220,672 L 32,672 Z" fill="#e8d5a8" stroke="#7a4a18" stroke-width="1.2"></path>
+<path d="M 32,500 Q 130,520 220,560 L 260,620 L 220,672 L 32,672 Z" fill="url(#stipple2)" opacity="0.6"></path>
+<!-- Nile River -->
+<path d="M 110,672 Q 115,640 105,610 Q 92,580 100,545 Q 95,520 105,500" fill="none" stroke="#2c4a5c" stroke-width="2.8"></path>
+<path d="M 110,672 Q 115,640 105,610 Q 92,580 100,545 Q 95,520 105,500" fill="none" stroke="#5d8090" stroke-width="1.2"></path>
+<text fill="#2c4a5c" font-family="Cinzel, serif" font-size="11" font-weight="600" letter-spacing="0.16em" transform="rotate(-82 85 585)" x="85" y="585">NILVS · Nile</text>
+<!-- Egypt region label — small, at top of Egypt territory above Alexandria -->
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="13" font-weight="700" letter-spacing="0.28em" x="42" y="513">AEGYPTVS · Egypt</text>
+<!-- HOLY LAND PROPER - mainland -->
+<path d="M 252,90 L 870,90 L 870,500 L 220,500 L 220,560 L 252,90 Z" fill="#ecd9a6" stroke="#7a4a18" stroke-width="0.8"></path>
+<path d="M 252,90 L 870,90 L 870,500 L 220,500 L 220,560 L 252,90 Z" fill="url(#stipple2)" opacity="0.55"></path>
+<!-- REGION BOUNDARIES — subtle dashed lines marking provincial divisions -->
+<g fill="none" opacity="0.7" stroke="#8a6020" stroke-dasharray="4,3" stroke-width="0.9">
+<!-- Galilee / Samaria — runs east-west south of Nazareth across the Jezreel Valley -->
+<path d="M 252,256 Q 360,250 460,260 Q 540,268 595,232"></path>
+<!-- Samaria / Judea — runs east-west north of Jerusalem -->
+<path d="M 252,452 Q 380,448 480,452 Q 540,455 580,470"></path>
+<!-- Judea / Idumea — runs east-west south of Hebron -->
+<path d="M 252,628 Q 380,622 480,628 L 590,628"></path>
+<!-- Decapolis western edge — east of Sea of Galilee -->
+<path d="M 625,90 Q 632,160 645,225"></path>
+<!-- Perea is east of Jordan: line along east bank from Decapolis to Dead Sea -->
+<path d="M 645,225 Q 640,310 645,395 Q 650,470 640,500"></path>
+</g>
+<!-- SEA OF GALILEE -->
+<ellipse cx="595" cy="200" fill="url(#sea2)" rx="24" ry="36" stroke="#2c4a5c" stroke-width="1"></ellipse>
+<ellipse cx="595" cy="200" fill="url(#waves2)" opacity="0.5" rx="24" ry="36"></ellipse>
+<text fill="#2c4a5c" font-family="Cinzel, serif" font-size="11" font-weight="600" letter-spacing="0.08em" x="628" y="193">MARE</text>
+<text fill="#2c4a5c" font-family="Cinzel, serif" font-size="11" font-weight="600" letter-spacing="0.08em" x="628" y="206">GALILAEAE</text>
+<text fill="#3a5d6e" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" x="628" y="220">Sea of Galilee</text>
+<!-- Jordan River -->
+<path d="M 595,236 Q 580,310 595,380 Q 575,440 580,500" fill="none" stroke="#2c4a5c" stroke-width="2.2"></path>
+<path d="M 595,236 Q 580,310 595,380 Q 575,440 580,500" fill="none" stroke="#5d8090" stroke-width="0.9"></path>
+<text fill="#2c4a5c" font-family="Cinzel, serif" font-size="11" font-weight="600" letter-spacing="0.08em" transform="rotate(70 540 320)" x="540" y="320">IORDANIS</text>
+<text fill="#3a5d6e" font-family="Cormorant Garamond, serif" font-size="10" font-style="italic" transform="rotate(70 540 332)" x="540" y="332">the Jordan</text>
+<!-- DEAD SEA -->
+<ellipse cx="585" cy="555" fill="url(#sea2)" rx="24" ry="48" stroke="#2c4a5c" stroke-width="1"></ellipse>
+<ellipse cx="585" cy="555" fill="url(#waves2)" opacity="0.5" rx="24" ry="48"></ellipse>
+<text fill="#2c4a5c" font-family="Cinzel, serif" font-size="11" font-weight="600" letter-spacing="0.08em" x="618" y="550">MARE</text>
+<text fill="#2c4a5c" font-family="Cinzel, serif" font-size="11" font-weight="600" letter-spacing="0.08em" x="618" y="563">MORTVVM</text>
+<text fill="#3a5d6e" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" x="618" y="577">the Dead Sea</text>
+<!-- REGION LABELS — Latin caps with English in italic beneath -->
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="16" font-weight="700" letter-spacing="0.32em" x="350" y="145">GALILAEA</text>
+<text fill="#5e0e25" font-family="Cormorant Garamond, serif" font-size="13" font-style="italic" x="370" y="161">Galilee</text>
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="16" font-weight="700" letter-spacing="0.32em" x="370" y="367">SAMARIA</text>
+<text fill="#5e0e25" font-family="Cormorant Garamond, serif" font-size="13" font-style="italic" x="390" y="383">Samaria</text>
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="16" font-weight="700" letter-spacing="0.32em" x="385" y="460">IVDAEA</text>
+<text fill="#5e0e25" font-family="Cormorant Garamond, serif" font-size="13" font-style="italic" x="407" y="476">Judea</text>
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="13" font-weight="700" letter-spacing="0.32em" x="270" y="640">IDVMAEA</text>
+<text fill="#5e0e25" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" x="291" y="654">Idumea</text>
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="13" font-weight="700" letter-spacing="0.32em" x="700" y="465">PERAEA</text>
+<text fill="#5e0e25" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" x="720" y="479">Perea</text>
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="12" font-weight="700" letter-spacing="0.3em" x="700" y="238">DECAPOLIS</text>
+<text fill="#5e0e25" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" x="715" y="252">"the Ten Cities"</text>
+<!-- CITIES - drawn as small walled-city icons -->
+<!-- Jerusalem — major site, gold ring -->
+<g transform="translate(515,505)">
+<circle cx="0" cy="0" fill="#7a1c2e" r="5.5" stroke="#3e2810" stroke-width="0.8"></circle>
+<circle cx="0" cy="0" fill="none" r="9" stroke="#b88a2a" stroke-width="1.2"></circle>
+</g>
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="13" font-weight="700" letter-spacing="0.1em" text-anchor="end" x="503" y="500">HIEROSOLYMA</text>
+<text fill="#5e0e25" font-family="Cormorant Garamond, serif" font-size="12" font-style="italic" text-anchor="end" x="503" y="516">Jerusalem · the Holy City</text>
+<!-- Bethlehem — gold dot with star (birthplace of Christ) -->
+<g transform="translate(515,545)">
+<circle cx="0" cy="0" fill="#b88a2a" r="5" stroke="#7a5a18" stroke-width="0.8"></circle>
+<!-- Star directly above -->
+<g fill="#d4a542" stroke="#7a5a18" stroke-width="0.4" transform="translate(0,-13)">
+<path d="M 0,-4.5 L 1.3,-1.4 L 4.5,-1.4 L 2,0.9 L 3,4.5 L 0,2.4 L -3,4.5 L -2,0.9 L -4.5,-1.4 L -1.3,-1.4 Z"></path>
+</g>
+</g>
+<text fill="#b88a2a" font-family="Cinzel, serif" font-size="13" font-weight="700" letter-spacing="0.1em" x="530" y="543">BETHLEEM</text>
+<text fill="#7a5a18" font-family="Cormorant Garamond, serif" font-size="12" font-style="italic" x="530" y="559">Bethlehem · "house of bread"</text>
+<!-- Nazareth — major site (home of the Holy Family) -->
+<g transform="translate(530,220)">
+<circle cx="0" cy="0" fill="#7a1c2e" r="5" stroke="#3e2810" stroke-width="0.7"></circle>
+<circle cx="0" cy="0" fill="none" r="8" stroke="#b88a2a" stroke-width="1"></circle>
+</g>
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="13" font-weight="700" letter-spacing="0.1em" x="545" y="218">NAZARETH</text>
+<text fill="#5e0e25" font-family="Cormorant Garamond, serif" font-size="12" font-style="italic" x="545" y="234">Nazareth · the home of Joseph &amp; Mary</text>
+<!-- Capernaum -->
+<circle cx="605" cy="155" fill="#3e2810" r="3.5" stroke="#3e2810" stroke-width="0.5"></circle>
+<text fill="#3e2810" font-family="Cinzel, serif" font-size="11" font-weight="600" letter-spacing="0.1em" x="618" y="152">CAPHARNAVM</text>
+<text fill="#5a3010" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" x="618" y="166">Capernaum</text>
+<!-- Sepphoris (label right-aligned to avoid Nazareth) -->
+<circle cx="480" cy="200" fill="#3e2810" r="3.5" stroke="#3e2810" stroke-width="0.5"></circle>
+<text fill="#3e2810" font-family="Cinzel, serif" font-size="11" font-weight="600" letter-spacing="0.1em" text-anchor="end" x="470" y="195">SEPPHORIS</text>
+<text fill="#5a3010" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" text-anchor="end" x="470" y="209">Galilee's capital</text>
+<!-- Caesarea Maritima -->
+<circle cx="290" cy="305" fill="#3e2810" r="4" stroke="#3e2810" stroke-width="0.5"></circle>
+<text fill="#3e2810" font-family="Cinzel, serif" font-size="11" font-weight="600" letter-spacing="0.1em" x="304" y="303">CAESAREA MARITIMA</text>
+<text fill="#5a3010" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" x="304" y="317">Caesarea by the Sea</text>
+<!-- Hebron (label right-aligned) -->
+<circle cx="500" cy="605" fill="#3e2810" r="3.5" stroke="#3e2810" stroke-width="0.5"></circle>
+<text fill="#3e2810" font-family="Cinzel, serif" font-size="11" font-weight="600" letter-spacing="0.1em" text-anchor="end" x="490" y="601">HEBRON</text>
+<text fill="#5a3010" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" text-anchor="end" x="490" y="615">burial of the patriarchs</text>
+<!-- Jericho -->
+<circle cx="565" cy="490" fill="#3e2810" r="3.5" stroke="#3e2810" stroke-width="0.5"></circle>
+<text fill="#3e2810" font-family="Cinzel, serif" font-size="11" font-weight="600" letter-spacing="0.1em" x="578" y="488">IERICHO</text>
+<text fill="#5a3010" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" x="578" y="502">Jericho · the oldest city</text>
+<!-- Herodium -->
+<circle cx="540" cy="585" fill="#5a3010" r="3" stroke="#3e2810" stroke-width="0.5"></circle>
+<text fill="#5a3010" font-family="Cinzel, serif" font-size="10" font-weight="600" letter-spacing="0.1em" x="552" y="583">HERODIVM</text>
+<text fill="#5a3010" font-family="Cormorant Garamond, serif" font-size="10" font-style="italic" x="552" y="595">Herod's fortress</text>
+<!-- Alexandria — major city -->
+<g transform="translate(105,548)">
+<circle cx="0" cy="0" fill="#7a1c2e" r="5" stroke="#3e2810" stroke-width="0.7"></circle>
+<circle cx="0" cy="0" fill="none" r="8" stroke="#b88a2a" stroke-width="1"></circle>
+</g>
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="11" font-weight="700" letter-spacing="0.12em" x="118" y="546">ALEXANDRIA</text>
+<text fill="#5e0e25" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" x="118" y="560">Alexandria</text>
+<!-- Heliopolis — major refuge of Holy Family -->
+<circle cx="150" cy="615" fill="#7a1c2e" r="4.5" stroke="#3e2810" stroke-width="0.6"></circle>
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="11" font-weight="700" letter-spacing="0.12em" x="165" y="613">HELIOPOLIS</text>
+<text fill="#5e0e25" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" x="165" y="627">Heliopolis · "city of the sun"</text>
+<!-- ROUTES — three colored dashed paths (see legend) -->
+<!-- Magi: from the East to Jerusalem, then down to Bethlehem -->
+<path d="M 855,355 Q 760,395 660,420 Q 590,445 530,500 L 520,540" fill="none" marker-end="url(#arrow-red)" opacity="0.88" stroke="#7a1c2e" stroke-dasharray="9,5" stroke-linecap="round" stroke-width="2.6"></path>
+<!-- Flight: Bethlehem to Heliopolis -->
+<path d="M 510,553 Q 405,580 295,615 Q 225,632 162,618" fill="none" marker-end="url(#arrow-brown)" opacity="0.88" stroke="#5a3010" stroke-dasharray="6,4" stroke-linecap="round" stroke-width="2.6"></path>
+<!-- Return: Heliopolis to Nazareth -->
+<path d="M 142,612 Q 240,535 332,432 Q 425,328 522,228" fill="none" marker-end="url(#arrow-blue)" opacity="0.88" stroke="#15355c" stroke-dasharray="5,3" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Eastern indicator (single discrete line near route start) -->
+<text fill="#5a3010" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" text-anchor="end" x="852" y="380">→ from Persia / Parthia</text>
+<!-- COMPASS ROSE (elaborate, 16-point) -->
+<g transform="translate(810,140)">
+<!-- Outer circle with degree marks -->
+<circle cx="0" cy="0" fill="#fbf2d8" r="46" stroke="#3e2810" stroke-width="1.5"></circle>
+<circle cx="0" cy="0" fill="none" r="40" stroke="#9a6a28" stroke-width="0.8"></circle>
+<circle cx="0" cy="0" fill="none" r="36" stroke="#3e2810" stroke-width="0.4"></circle>
+<!-- 16 points -->
+<g fill="#3e2810" stroke="#3e2810" stroke-width="0.4">
+<!-- N, S, E, W (long points, gold-filled) -->
+<path d="M 0,-36 L 6,-6 L 0,0 L -6,-6 Z" fill="#b88a2a"></path>
+<path d="M 36,0 L 6,6 L 0,0 L 6,-6 Z" fill="#fbf2d8"></path>
+<path d="M 0,36 L -6,6 L 0,0 L 6,6 Z" fill="#fbf2d8"></path>
+<path d="M -36,0 L -6,-6 L 0,0 L -6,6 Z" fill="#fbf2d8"></path>
+<!-- NE, SE, SW, NW (medium points) -->
+<path d="M 25.5,-25.5 L 5,-5 L 0,0 L -5,5 Z" fill="#7a1c2e" opacity="0.85" transform="rotate(-90)"></path>
+<!-- Use simpler: just lines for diagonals -->
+<line stroke-width="0.7" x1="0" x2="25" y1="0" y2="-25"></line>
+<line stroke-width="0.7" x1="0" x2="25" y1="0" y2="25"></line>
+<line stroke-width="0.7" x1="0" x2="-25" y1="0" y2="25"></line>
+<line stroke-width="0.7" x1="0" x2="-25" y1="0" y2="-25"></line>
+<!-- 16-pt subdivisions -->
+<g opacity="0.5">
+<line stroke-width="0.4" x1="0" x2="14" y1="0" y2="-32"></line>
+<line stroke-width="0.4" x1="0" x2="32" y1="0" y2="-14"></line>
+<line stroke-width="0.4" x1="0" x2="32" y1="0" y2="14"></line>
+<line stroke-width="0.4" x1="0" x2="14" y1="0" y2="32"></line>
+<line stroke-width="0.4" x1="0" x2="-14" y1="0" y2="32"></line>
+<line stroke-width="0.4" x1="0" x2="-32" y1="0" y2="14"></line>
+<line stroke-width="0.4" x1="0" x2="-32" y1="0" y2="-14"></line>
+<line stroke-width="0.4" x1="0" x2="-14" y1="0" y2="-32"></line>
+</g>
+</g>
+<!-- Inner gold rosette -->
+<circle cx="0" cy="0" fill="#b88a2a" r="5" stroke="#3e2810" stroke-width="0.5"></circle>
+<circle cx="0" cy="0" fill="#fbf2d8" r="2"></circle>
+<!-- Cardinal letters: Latin (Septentrio / Oriens / Meridies / Occidens) over English (N/E/S/W) -->
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="13" font-weight="700" text-anchor="middle" x="0" y="-54">SEPT</text>
+<text fill="#7a1c2e" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" font-weight="700" text-anchor="middle" x="0" y="-42">N</text>
+<text fill="#3e2810" font-family="Cinzel, serif" font-size="12" font-weight="700" text-anchor="middle" x="54" y="0">OR</text>
+<text fill="#3e2810" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" font-weight="700" text-anchor="middle" x="54" y="12">E</text>
+<text fill="#3e2810" font-family="Cinzel, serif" font-size="13" font-weight="700" text-anchor="middle" x="0" y="56">MER</text>
+<text fill="#3e2810" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" font-weight="700" text-anchor="middle" x="0" y="68">S</text>
+<text fill="#3e2810" font-family="Cinzel, serif" font-size="12" font-weight="700" text-anchor="middle" x="-54" y="0">OCC</text>
+<text fill="#3e2810" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" font-weight="700" text-anchor="middle" x="-54" y="12">W</text>
+</g>
+<!-- TITLE CARTOUCHE (top center) — refined, single scroll -->
+<g transform="translate(450,72)">
+<!-- Main rectangular plate with subtle rounded corners -->
+<rect fill="#fbf2d8" height="68" rx="3" stroke="#3e2810" stroke-width="1.2" width="400" x="-200" y="-22"></rect>
+<rect fill="none" height="52" stroke="#9a6a28" stroke-width="0.7" width="384" x="-192" y="-14"></rect>
+<!-- Small cross at top -->
+<g fill="#b88a2a" stroke="#3e2810" stroke-width="0.4" transform="translate(0,-30)">
+<rect height="10" width="2" x="-1" y="-5"></rect>
+<rect height="2" width="7" x="-3.5" y="-2"></rect>
+</g>
+<!-- Title -->
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="20" font-weight="700" letter-spacing="0.22em" text-anchor="middle" x="0" y="3">TERRA · SANCTA</text>
+<text fill="#3e2810" font-family="Cormorant Garamond, serif" font-size="14" font-style="italic" text-anchor="middle" x="0" y="22">The Holy Land — the Journeys of Matthew II</text>
+<text fill="#5a3010" font-family="Cinzel, serif" font-size="10" letter-spacing="0.22em" text-anchor="middle" x="0" y="38">c. 6 – 4 BC</text>
+</g>
+<!-- LEGEND + SCALE PANEL — bottom-right, combined -->
+<g transform="translate(630,520)">
+<rect fill="#fbf2d8" height="148" stroke="#2a1f12" stroke-width="1.4" width="240" x="0" y="0"></rect>
+<rect fill="none" height="138" stroke="#9a6a28" stroke-width="0.7" width="230" x="5" y="5"></rect>
+<text fill="#7a1c2e" font-family="Cinzel, serif" font-size="11" font-weight="700" letter-spacing="0.22em" text-anchor="middle" x="120" y="20">THE THREE JOURNEYS</text>
+<line stroke="#9a6a28" stroke-width="0.5" x1="20" x2="220" y1="26" y2="26"></line>
+<!-- Red: Magi -->
+<line stroke="#7a1c2e" stroke-dasharray="6,3" stroke-linecap="round" stroke-width="2.4" x1="16" x2="56" y1="42" y2="42"></line>
+<text fill="#5e0e25" font-family="Cormorant Garamond, serif" font-size="13" font-style="italic" x="64" y="46">Visit of the Magi</text>
+<!-- Brown: Flight to Egypt -->
+<line stroke="#5a3010" stroke-dasharray="5,3" stroke-linecap="round" stroke-width="2.4" x1="16" x2="56" y1="60" y2="60"></line>
+<text fill="#5a3010" font-family="Cormorant Garamond, serif" font-size="13" font-style="italic" x="64" y="64">Flight into Egypt</text>
+<!-- Blue: Return -->
+<line stroke="#15355c" stroke-dasharray="4,2" stroke-linecap="round" stroke-width="2.4" x1="16" x2="56" y1="78" y2="78"></line>
+<text fill="#15355c" font-family="Cormorant Garamond, serif" font-size="13" font-style="italic" x="64" y="82">Return to Galilee</text>
+<!-- Separator -->
+<line stroke="#9a6a28" stroke-width="0.5" x1="20" x2="220" y1="94" y2="94"></line>
+<!-- Scale bar -->
+<text fill="#3e2810" font-family="Cinzel, serif" font-size="9" font-weight="700" letter-spacing="0.2em" text-anchor="middle" x="120" y="106">MILLIARIA · ROMANA · Roman miles</text>
+<g transform="translate(70,112)">
+<rect fill="#2a1f12" height="6" width="25" x="0" y="0"></rect>
+<rect fill="#fbf2d8" height="6" stroke="#2a1f12" stroke-width="0.5" width="25" x="25" y="0"></rect>
+<rect fill="#2a1f12" height="6" width="25" x="50" y="0"></rect>
+<rect fill="#fbf2d8" height="6" stroke="#2a1f12" stroke-width="0.5" width="25" x="75" y="0"></rect>
+<text fill="#2a1f12" font-family="Cinzel, serif" font-size="9" text-anchor="middle" x="0" y="16">0</text>
+<text fill="#2a1f12" font-family="Cinzel, serif" font-size="9" text-anchor="middle" x="50" y="16">XXV</text>
+<text fill="#2a1f12" font-family="Cinzel, serif" font-size="9" text-anchor="middle" x="100" y="16">L</text>
+</g>
+<!-- Engraver's footer -->
+<line stroke="#9a6a28" stroke-width="0.5" x1="20" x2="220" y1="132" y2="132"></line>
+<text fill="#5a3010" font-family="Cormorant Garamond, serif" font-size="9" font-style="italic" text-anchor="middle" x="120" y="142">"Sacred Chart of the Lord's Journeys"</text>
+</g>
+</svg>
+<div class="caption">The three journeys of Matthew 2 — the Magi traveling west from the East (red), the Holy Family fleeing south to Egypt (brown), and the return north to Nazareth in Galilee (blue). Bethlehem lies just 5 miles south of Jerusalem; Nazareth, the family's eventual home, is 80 miles north in Galilee.</div>
+</div>
+<h3 id="holy-land-the-distances-and-the-reality">The Distances and the Reality</h3>
+<p>The map flattens what was a desperate flight. Some figures to bring home its reality:</p>
+<ul class="bullets">
+<li><strong>Bethlehem to Jerusalem:</strong> 5 miles (8 km). Half a day's walk. Easily within messenger range — which is why Herod's spies could have intercepted the Magi.</li>
+<li><strong>Bethlehem to the Egyptian border (Pelusium):</strong> approximately 240 miles (385 km). For a young family with a child, traveling on foot or with a single donkey, perhaps 3–4 weeks.</li>
+<li><strong>The Egyptian Jewish community at Heliopolis or Alexandria:</strong> 300+ miles. Tradition holds the Holy Family settled in the area of Heliopolis (Greek "city of the sun"), in the established Jewish neighborhood — a place where Mary and Joseph could speak Aramaic with neighbors and worship in a Greek-speaking synagogue.</li>
+<li><strong>Return route to Nazareth:</strong> approximately 350 miles (560 km), avoiding Judea and entering Galilee from the south-east through Perea or the coastal road.</li>
+<li><strong>Total journeys covered:</strong> close to 900 miles before Jesus is school-aged. He is, from the beginning, a refugee.</li>
+</ul>
+<!-- ====== § 4 DAILY LIFE ====== -->
+<h2 class="section" id="daily-life"><span class="num">§ 4</span>Daily Life in the Time of Christ</h2>
+<p class="sub">What ordinary days looked like for the Holy Family and the people of Judea</p>
+<p>Matthew 2 takes place against the texture of a particular world — its houses, its prices, its meals, its travel, its dangers. The Gospel never describes this texture because Matthew's audience already knew it. We do not; so it is worth recovering.</p>
+<div class="daily-life">
+<div class="life-card">
+<h5>Houses</h5>
+<p>Most Galileans and Judeans lived in <strong>one- or two-room limestone houses</strong>, often built around a small courtyard shared with a few extended family households. A typical house in Nazareth was perhaps 200–400 sq ft, with a beaten-earth or limestone-paved floor, a low roof of reeds and clay rolled flat with a stone roller, and a single doorway. Wealthy houses had cisterns, ritual baths (<em>mikva'ot</em>), and separate kitchens.</p>
+</div>
+<div class="life-card">
+<h5>Food</h5>
+<p><strong>Bread and olive oil were the staples.</strong> Barley bread for the poor, wheat for those who could afford it. Wine — heavily watered. Olives, figs, dates, lentils, chickpeas, leeks, garlic. Cheese and yogurt from goat or sheep. Fish from the Sea of Galilee was the protein for most Galileans. Meat was rare — eaten chiefly at festivals (Passover lamb, Sabbath chicken in wealthy homes). The Holy Family, traveling, would have eaten what they could carry: bread, dried fish, dates, water.</p>
+</div>
+<div class="life-card">
+<h5>Work</h5>
+<p>Joseph is called <span class="greek">τέκτων</span> (<em>tektōn</em>) — usually translated "carpenter" but covering any skilled artisan working with wood, stone, or metal. He likely built doors and farm implements, perhaps even worked on the great Herodian city of Sepphoris being rebuilt just 4 miles from Nazareth. A skilled <em>tektōn</em> earned a denarius per day — about a soldier's wage. In Egypt, Joseph would have had to start over among strangers.</p>
+</div>
+<div class="life-card">
+<h5>Clothing</h5>
+<p>Most Jewish men wore a <strong>linen tunic</strong> (<em>kethonet</em>) to the knee or below, belted at the waist, and a woollen <strong>outer cloak</strong> (<em>simlah</em>) that doubled as a blanket. Tassels (<em>tzitzit</em>) hung from the corners, in obedience to Numbers 15:38. Women wore a longer tunic and a head-covering. Sandals were standard; barefoot was a sign of poverty or mourning. Most people owned one set of clothes.</p>
+</div>
+<div class="life-card">
+<h5>Travel</h5>
+<p>Walking was universal; perhaps 15–20 miles per day was a reasonable pace. Donkeys carried baggage; horses were for the rich and the military. Roads were dangerous: bandits in the hills (Lk 10:30); checkpoints at borders; tolls at city gates. Travel by night was avoided. The Holy Family's flight to Egypt — at night, with a child — was the journey of refugees, not pilgrims.</p>
+</div>
+<div class="life-card">
+<h5>Taxes</h5>
+<p>Three layers of taxation crushed ordinary people: <strong>Roman tribute</strong> (sent to Caesar), <strong>Herodian taxes</strong> (palaces, armies, building projects), and the <strong>Temple tax</strong> (the half-shekel required of every adult Jewish male — Ex 30:13; cf. Mt 17:24). Combined burden may have approached 30–40% of income. This is the backdrop to the resentment that produces both Zealot rebellion and the Pharisees' careful piety.</p>
+</div>
+<div class="life-card">
+<h5>Family</h5>
+<p>Patriarchal, multigenerational. A new bride moved into the husband's father's compound. <strong>Marriage</strong> was contracted between families; betrothals were typically negotiated when the girl was 12–14, the boy 14–18. <strong>Children</strong> were the great wealth and the great vulnerability — infant mortality may have approached 30%; childhood mortality 50%. <strong>Widows and orphans</strong> were chronically endangered; the Torah's repeated commands to protect them respond to a constant social reality.</p>
+</div>
+<div class="life-card">
+<h5>Religion</h5>
+<p>Most Jews were neither Pharisees nor Sadducees nor Essenes — they were ordinary, observant people called the <em>'am ha'aretz</em> ("people of the land"). Daily life was punctuated by prayer (the Shema morning and evening), Sabbath keeping, kosher food laws (in practice, often relaxed in poverty), and pilgrimages to Jerusalem at Passover, Pentecost, and Tabernacles. <strong>Synagogue</strong> services on Sabbath were the center of communal life outside the Temple. Mary and Joseph were precisely such a couple.</p>
+</div>
+<div class="life-card">
+<h5>Health &amp; Death</h5>
+<p>Life expectancy at birth was perhaps 30 years — skewed by infant and childhood mortality. Adults who survived childhood often lived into their 60s or 70s. Disease was endemic: leprosy (Hansen's disease and other skin conditions), tuberculosis, dysentery, malaria in the coastal lowlands, and ophthalmia (eye diseases) — perhaps why so many of Jesus' healings involve the blind. There were no antibiotics, no antiseptics, no anesthetic; medicine relied on herbal remedies, prayer, and the providence of God.</p>
+</div>
+</div>
+<h3 id="daily-life-religious-movements-in-first-century-judaism">Religious Movements in First-Century Judaism</h3>
+<p>The Judaism of Matthew 2 was not monolithic. At least five distinct currents shaped Jewish life:</p>
+<div class="panel byz">
+<ul class="bullets">
+<li><strong>Pharisees</strong> — Lay teachers committed to bringing the holiness of the Temple into everyday life through scrupulous Torah observance and an "Oral Torah" of interpretive tradition. Hillel and Shammai are alive in Jerusalem now and disputing the application of Torah. The Pharisees will become the spiritual ancestors of Rabbinic Judaism after the Temple's destruction in AD 70.</li>
+<li><strong>Sadducees</strong> — The priestly aristocracy. They accepted only the written Torah (Pentateuch), denied bodily resurrection, denied angels, and aligned with the Herodian / Roman establishment. They controlled the Temple.</li>
+<li><strong>Essenes</strong> — Monastic / sectarian; many lived in the desert community at Qumran near the Dead Sea, copying scrolls (the Dead Sea Scrolls). They believed the Temple was corrupt and awaited a violent eschatological war between the "sons of light" and the "sons of darkness."</li>
+<li><strong>Zealots</strong> (emerging) — Militant nationalist resistance to Rome. Not yet fully organized in 6 BC, but the tax revolt of Judas the Galilean (AD 6) will crystallize this movement.</li>
+<li><strong>'Am ha'aretz</strong> — The vast majority of ordinary Jews — small farmers, fishermen, craftsmen, day laborers — who tried simply to observe Torah, pay their taxes, raise their children, and wait for God to send the Messiah. Joseph and Mary are among them.</li>
+</ul>
+</div>
+<p>Now, with the world set, we are ready to read the chapter.</p>
+<!-- ====== § 5 THE SACRED TEXT ====== -->
+<h2 class="section" id="text"><span class="num">§ 5</span>The Sacred Text</h2>
+<p class="sub">RSV-2CE, the translation of the Ignatius Catholic Study Bible</p>
+<div class="scripture">
+<h4>The Visit of the Magi — Mt 2:1–12</h4>
+<p><span class="verse-num">1</span>Now when Jesus was born in Bethlehem of Judea in the days of Herod the king, behold, wise men from the East came to Jerusalem, saying, <span class="verse-num">2</span>"Where is he who has been born king of the Jews? For we have seen his star in the East, and have come to worship him." <span class="verse-num">3</span>When Herod the king heard this, he was troubled, and all Jerusalem with him; <span class="verse-num">4</span>and assembling all the chief priests and scribes of the people, he inquired of them where the Christ was to be born. <span class="verse-num">5</span>They told him, "In Bethlehem of Judea; for so it is written by the prophet: <span class="verse-num">6</span>'And you, O Bethlehem, in the land of Judah, are by no means least among the rulers of Judah; for from you shall come a ruler who will govern my people Israel.'"</p>
+<p><span class="verse-num">7</span>Then Herod summoned the wise men secretly and ascertained from them what time the star appeared; <span class="verse-num">8</span>and he sent them to Bethlehem, saying, "Go and search diligently for the child, and when you have found him bring me word, that I too may come and worship him." <span class="verse-num">9</span>When they had heard the king they went their way; and behold, the star which they had seen in the East went before them, till it came to rest over the place where the child was. <span class="verse-num">10</span>When they saw the star, they rejoiced exceedingly with great joy; <span class="verse-num">11</span>and going into the house they saw the child with Mary his mother, and they fell down and worshiped him. Then, opening their treasures, they offered him gifts, gold and frankincense and myrrh. <span class="verse-num">12</span>And being warned in a dream not to return to Herod, they departed to their own country by another way.</p>
+</div>
+<div class="scripture">
+<h4>The Flight to Egypt — Mt 2:13–15</h4>
+<p><span class="verse-num">13</span>Now when they had departed, behold, an angel of the Lord appeared to Joseph in a dream and said, "Rise, take the child and his mother, and flee to Egypt, and remain there till I tell you; for Herod is about to search for the child, to destroy him." <span class="verse-num">14</span>And he rose and took the child and his mother by night, and departed to Egypt, <span class="verse-num">15</span>and remained there until the death of Herod. This was to fulfill what the Lord had spoken by the prophet, "Out of Egypt have I called my son."</p>
+</div>
+<div class="scripture">
+<h4>The Massacre of the Innocents — Mt 2:16–18</h4>
+<p><span class="verse-num">16</span>Then Herod, when he saw that he had been tricked by the wise men, was in a furious rage, and he sent and killed all the male children in Bethlehem and in all that region who were two years old or under, according to the time which he had ascertained from the wise men. <span class="verse-num">17</span>Then was fulfilled what was spoken by the prophet Jeremiah: <span class="verse-num">18</span>"A voice was heard in Ramah, wailing and loud lamentation, Rachel weeping for her children; she refused to be consoled, because they were no more."</p>
+</div>
+<div class="scripture">
+<h4>The Return from Egypt &amp; Settling in Nazareth — Mt 2:19–23</h4>
+<p><span class="verse-num">19</span>But when Herod died, behold, an angel of the Lord appeared in a dream to Joseph in Egypt, saying, <span class="verse-num">20</span>"Rise, take the child and his mother, and go to the land of Israel, for those who sought the child's life are dead." <span class="verse-num">21</span>And he rose and took the child and his mother, and went to the land of Israel. <span class="verse-num">22</span>But when he heard that Archelaus reigned over Judea in place of his father Herod, he was afraid to go there, and being warned in a dream he withdrew to the district of Galilee. <span class="verse-num">23</span>And he went and dwelt in a city called Nazareth, that what was spoken by the prophets might be fulfilled, "He shall be called a Nazarene."</p>
+</div>
+<!-- ====== § 6 THE MAGI ====== -->
+<h2 class="section" id="magi"><span class="num">§ 6</span>The Magi from the East</h2>
+<p class="sub">Who they were · where they came from · what they offered</p>
+<p>The Greek word is <span class="greek">μάγοι</span> (<em>magoi</em>) — singular <em>magos</em>. In classical Greek and Persian usage it does not mean "magician" in the modern dismissive sense. The <em>magi</em> were a hereditary priestly caste of the <strong>Medo-Persian (Zoroastrian) religion</strong>, attested by Herodotus (5th century BC) and well-documented in Achaemenid and Parthian sources. They were:</p>
+<ul class="bullets">
+<li><strong>Astronomers and astrologers</strong> — the most sophisticated of the ancient world. The Babylonian astronomical records they inherited went back over a thousand years.</li>
+<li><strong>Priests and royal counselors</strong> — at the courts of the Persian kings (and later the Parthian kings) they functioned as religious advisors, interpreters of dreams, and political confidants.</li>
+<li><strong>Sages of an established religion</strong> — Zoroastrianism, founded c. 1000 BC by the prophet Zoroaster, taught one supreme deity (Ahura Mazda), a cosmic struggle between light and darkness, and the coming of a great Savior-figure (the <em>Saoshyant</em>) who would renew the world.</li>
+</ul>
+<h3 id="magi-where-did-they-come-from">Where Did They Come From?</h3>
+<p>"From the East" (<span class="greek">ἀπὸ ἀνατολῶν</span>, <em>apo anatolōn</em>). Three traditional possibilities:</p>
+<div class="panel byz">
+<ol class="bullets">
+<li><strong>Persia / Parthia.</strong> The most likely. The <em>magi</em> are properly a Persian institution; the Magi tradition is at home in the Parthian Empire that bordered Roman Syria. The early Christian iconography of the Magi shows them in Persian dress (most famously the 6th-century mosaic at Sant'Apollinare Nuovo in Ravenna). Tradition has it that the Church of the Nativity in Bethlehem was spared by the Persian armies of Khosrow II in AD 614 precisely because its façade mosaic depicted the Magi wearing Persian dress — the invaders recognized their own kin.</li>
+<li><strong>Babylon.</strong> There was a large Jewish exile community in Babylon — still flourishing after centuries — and Babylonian astronomers (the <em>Chaldeans</em>) were renowned. The Book of Daniel (chs. 2, 4, 5) tells of "magi, enchanters, sorcerers, and Chaldeans" at the Babylonian court — and Daniel himself, a Jew, served among them. The expectation of a Messiah-king, current in the Jewish exile community and possibly known to the Babylonian magi through Daniel's prophecies (especially Dan 7:13-14 and Dan 9), could have stirred their quest.</li>
+<li><strong>Arabia.</strong> Less likely but supported by some Fathers, citing Psalm 72:10 — <em>"the kings of Sheba and Seba shall offer gifts"</em> — and Isaiah 60:6 — <em>"all those from Sheba shall come; they shall bring gold and frankincense."</em> Frankincense in particular grew in southern Arabia.</li>
+</ol>
+</div>
+<p>Most scholars favor a Persian/Parthian or Babylonian origin, with the possibility that the Magi were of mixed ethnicity. The traditional Catholic iconography that came to depict them as representing <strong>three races</strong> (one African, one European, one Asian) is symbolic rather than historical — but the symbolism is theologically true: the Gentile world, in its diversity, comes to adore the Christ.</p>
+<h3 id="magi-how-many-were-there">How Many Were There?</h3>
+<p>Matthew never says. The number "three" is a Western tradition derived from the three gifts. Eastern Christian traditions sometimes name twelve. Origen (c. AD 230) is the first writer to specify three. Tertullian called them "kings" — a designation that comes from Isaiah 60:3 and Psalm 72:10 rather than from Matthew. By the sixth century, the Western tradition had crystallized:</p>
+<div class="panel gold">
+<h4>The Traditional Names of the Magi (Western tradition, c. 6th c.)</h4>
+<ul class="bullets">
+<li><strong>Caspar (or Gaspar)</strong> — traditionally young, beardless; sometimes described as Asian or Indian.</li>
+<li><strong>Melchior</strong> — the eldest, white-bearded; described as European.</li>
+<li><strong>Balthasar</strong> — middle-aged, dark-bearded; described as African or Arabian.</li>
+</ul>
+<p>These names are not Scriptural; they are Christian tradition, first found in the early-medieval <em>Excerpta Latina Barbari</em>. The traditional relics of the Magi were translated from Constantinople to Milan and then to Cologne in 1164, where they remain in the Shrine of the Three Kings in Cologne Cathedral — one of the most magnificent reliquaries of the medieval West.</p>
+</div>
+<h3 id="magi-the-gifts-gold-frankincense-myrrh">The Gifts: Gold, Frankincense, Myrrh</h3>
+<div class="gifts-grid">
+<div class="gift-card">
+<div class="gift-symbol">♔</div>
+<h4>Gold</h4>
+<div class="gift-meaning">For a King</div>
+<p>The metal of royalty. The substance of the Tabernacle's holiest furniture. The Fathers (Irenaeus, Origen, Augustine) unanimously read this as the homage paid to Christ as <strong>King</strong>. Gold was the natural tribute to a sovereign — and Christ is the <em>true</em> king to whom even Caesar's gold belongs.</p>
+</div>
+<div class="gift-card">
+<div class="gift-symbol">☩</div>
+<h4>Frankincense</h4>
+<div class="gift-meaning">For God</div>
+<p>An aromatic resin from Boswellia trees (Arabia, East Africa). A constituent of the holy incense burned in the Temple in worship of God (Ex 30:34–38). Its smoke was the smell of prayer rising. The Magi offer it because the child is <strong>God</strong> — worthy of the worship reserved to the Holy One.</p>
+</div>
+<div class="gift-card">
+<div class="gift-symbol">✠</div>
+<h4>Myrrh</h4>
+<div class="gift-meaning">For Burial</div>
+<p>An aromatic resin from Commiphora trees. Used in burial (Jn 19:39) and embalming. A strange gift for an infant — but Matthew is already pointing forward. The Magi offer it because the child is <strong>destined to die</strong>. He is born to be crucified.</p>
+</div>
+</div>
+<p>Three gifts that announce the entire mystery: Christ is true King, true God, and the suffering Lamb. The first sermon ever preached about Christ was preached not in words but in gifts — and the preachers were Gentile sages who had read the heavens.</p>
+<h3 id="magi-why-magi-at-all">Why Magi at All?</h3>
+<p>The deepest theological point of the Magi narrative is the universality of Christ's reign. The first to come and worship the newborn King are not Jews of Bethlehem (no shepherds appear in Matthew — that is Luke's narrative) but <strong>Gentile sages</strong>. The Gospel of Matthew, which throughout will emphasize Jesus' fulfillment of Israel's hopes, opens its narrative with Gentiles bowing at his feet. This is not an afterthought: it is a banner. <em>"In your offspring all the nations of the earth shall be blessed"</em> (Gen 22:18) — Abraham's promise begins to bear fruit at the cradle of Bethlehem.</p>
+<p>The Catechism makes this explicit at <strong>CCC 528</strong>: <em>"The Epiphany is the manifestation of Jesus as Messiah of Israel, Son of God and Savior of the world. The great feast of Epiphany celebrates the adoration of Jesus by the wise men (magi) from the East, together with his baptism in the Jordan and the wedding feast at Cana in Galilee. In the magi, representatives of the neighboring pagan religions, the Gospel sees the first-fruits of the nations, who welcome the good news of salvation through the Incarnation."</em></p>
+<!-- ====== § 7 STAR ====== -->
+<h2 class="section" id="star"><span class="num">§ 7</span>The Star of Bethlehem</h2>
+<p class="sub">Astronomy, prophecy, providence — what was the star?</p>
+<p>Matthew's description is precise enough to be a real phenomenon and mysterious enough to resist full explanation:</p>
+<ul class="bullets">
+<li>The Magi <strong>saw it "at its rising"</strong> (Mt 2:2 <span class="greek">ἐν τῇ ἀνατολῇ</span>, <em>en tē anatolē</em>; literally "in its rising"), interpreted it, and set out.</li>
+<li>It led them generally westward to Jerusalem — but did not pinpoint Bethlehem (they had to ask Herod, who consulted the Scriptures).</li>
+<li>After their audience with Herod, the star <strong>"went before them"</strong> (2:9) until it <strong>"came to rest"</strong> (<span class="greek">ἐστάθη</span>, <em>estathē</em>) over the place where the child was.</li>
+</ul>
+<p>This last detail — a star coming to rest over a specific house — strains any purely astronomical reading. The Fathers (Chrysostom, Augustine) generally held that the star was either an angelic manifestation, or a natural star supernaturally directed. Modern astronomers, however, have offered serious candidates for what the Magi may have seen in the sky:</p>
+<div class="panel byz">
+<h4>The Astronomical Candidates</h4>
+<ol class="bullets">
+<li><strong>The Great Conjunction of 7 BC.</strong> In May, October, and December of 7 BC, Jupiter and Saturn appeared very close together (a "triple conjunction") in the constellation Pisces. The astronomer <strong>Johannes Kepler</strong> calculated this in 1604 and was the first to propose it as the Star of Bethlehem. Jupiter was the "kingly" planet; Saturn was associated with the Jews in Babylonian astrology; Pisces was sometimes associated with Israel. A triple conjunction was a major event — magi would have noticed.</li>
+<li><strong>The conjunction of 3–2 BC.</strong> In June 2 BC, Jupiter and Venus appeared so close they would have looked like a single, dazzling star, and they were in the constellation Leo (the Lion, associated with Judah — Gen 49:9). This view is favored by some modern astronomers (Ernest Martin, Frederick Larson).</li>
+<li><strong>A comet.</strong> Chinese chronicles record a long-tailed object in the sky in 5 BC — possibly a comet. Comets were classic omens of royal events in ancient astrology.</li>
+<li><strong>A supernova.</strong> Possible but no specific astronomical record fits.</li>
+<li><strong>A supernatural sign.</strong> The traditional reading. Whatever the underlying physical phenomenon, the "star that went before them" and "came to rest over the place" is, in its specificity, more than astronomy. God may have used a natural event to summon the Magi to Jerusalem, then guided them supernaturally for the last mile.</li>
+</ol>
+</div>
+<p>A clue to dating the Nativity: if the Magi saw the star "at its rising" two years before they reached Bethlehem (Herod's slaughter targeted boys "two years old or under, according to the time"), then they may have begun observing it in 7 BC. This fits the conjunction of 7 BC. The Nativity itself is most likely in <strong>6 BC or early 5 BC</strong>, with the Magi arriving sometime in 5–4 BC, shortly before Herod's death in spring of 4 BC. The Magi did <strong>not</strong> visit Jesus in the manger (that is the shepherds, in Luke); they arrive at "the house" (Mt 2:11) probably a year or more after his birth.</p>
+<h3 id="star-the-prophetic-background">The Prophetic Background</h3>
+<p>The Magi did not read the heavens in a vacuum. The <strong>Oracle of Balaam</strong> in Numbers 24:17 is the foundational text:</p>
+<div class="pullquote">
+      "I see him, but not now; I behold him, but not nigh: a star shall come forth out of Jacob, and a scepter shall rise out of Israel..."
+      <span class="cite">— Numbers 24:17</span>
+</div>
+<p>Balaam himself was a Mesopotamian seer — a kind of proto-Magus — summoned by King Balak of Moab to curse Israel but compelled instead to bless. His prophecy of a "star out of Jacob" was preserved in Jewish messianic expectation and would have been known to magi in contact with the Jewish community of the Eastern diaspora. The Magi of Matthew 2 are, in a sense, the late children of Balaam's vision — pagans drawn to the rising star of Israel.</p>
+<!-- ====== § 8 FLIGHT TO EGYPT ====== -->
+<h2 class="section" id="flight"><span class="num">§ 8</span>The Flight to Egypt</h2>
+<p class="sub">"Out of Egypt have I called my son" · Hosea 11:1</p>
+<div class="verse-block">
+<span class="vref">Mt 2:13–15 — The Holy Family's exile</span>
+<p>"An angel of the Lord appeared to Joseph in a dream" — the same pattern as 1:20. Joseph speaks no word in the entire New Testament; his role is one of obedient action. The verbs in 2:14 are stark and immediate: <em>he rose, he took, he departed.</em> No deliberation, no question. This is the obedience of a just man.</p>
+<p>"By night" (<span class="greek">νυκτός</span>, <em>nyktos</em>) — a haunting detail. Mary, Joseph, and the toddler Jesus slip out of Bethlehem under cover of darkness, with the funds from the Magi's gifts perhaps providing for the journey. (Tradition reads the gold of the Magi as providential provision: God supplies what is needed for the flight even before the flight is foreseen.)</p>
+</div>
+<h3 id="flight-the-egyptian-connection">The Egyptian Connection</h3>
+<p>Egypt was a Roman province (since 30 BC) and home to one of the great Jewish diaspora communities of the ancient world. <strong>Alexandria</strong> alone had a Jewish population perhaps approaching 200,000 — over a third of the city. The Septuagint had been produced there. Synagogues, Jewish schools, and Jewish neighborhoods existed across the Nile delta. The Holy Family fled not into a foreign religion but into an existing Jewish exile community where Hebrew-speakers were welcome.</p>
+<p>Tradition places the Holy Family in the area around <strong>Heliopolis</strong> (Greek "city of the sun") — the ancient Egyptian religious center where, in Coptic tradition, they were welcomed by an existing Jewish community. Coptic Christian tradition preserves a remarkable number of specific sites associated with the flight: a tree at Matarya where Mary is said to have rested (it still grows there); a well that sprang up for the family; the Church of Abu Serga in Old Cairo, said to be built over the cave where they lived. The Coptic Orthodox Church celebrates the entry of the Holy Family into Egypt on June 1.</p>
+<h3 id="flight-the-typology-hosea-111">The Typology: Hosea 11:1</h3>
+<p>Matthew's formula citation in 2:15 is one of the most theologically dense in the entire Gospel:</p>
+<div class="pullquote">
+      "When Israel was a child, I loved him, and out of Egypt I called my son."
+      <span class="cite">— Hosea 11:1</span>
+</div>
+<p>In Hosea, the "son" is <strong>Israel as a nation</strong> — God's reflection on the Exodus. Matthew sees in it a deeper sense: <em>Israel</em> is a corporate son; <em>Jesus</em> is the true Son, who recapitulates Israel's entire history in his own flesh. As Israel went down into Egypt to escape famine and was called out by God through Moses, so the New Israel (Christ) goes down into Egypt to escape Herod and is called out by God through Joseph. He <strong>relives Israel's exodus on his own person</strong>.</p>
+<p>This is the principle of <em>recapitulation</em> the Fathers will articulate fully — most splendidly Irenaeus: Christ goes through every stage of Israel's history (and humanity's history) and gets right what Israel got wrong. Israel was led out of Egypt and then tempted in the wilderness; <strong>so will Jesus be</strong> (Mt 4:1–11). Israel received the Law on Mount Sinai; <strong>so will Jesus give the Law from a mountain</strong> (Mt 5–7). Israel crossed the Jordan into the Promised Land; <strong>so will Jesus be baptized in the Jordan and begin his ministry</strong> (Mt 3:13–17). Matthew 2's flight to Egypt is the beginning of this entire structure.</p>
+<!-- ====== § 9 MASSACRE ====== -->
+<h2 class="section" id="innocents"><span class="num">§ 9</span>The Massacre of the Innocents</h2>
+<p class="sub">"Rachel weeping for her children" · Jeremiah 31:15</p>
+<p>This is the darkest moment of the New Testament's opening — and one of the parts most often dismissed by skeptical scholars as "unhistorical." But the dismissal is based mostly on the silence of Josephus, who does not specifically mention this particular massacre. Two considerations restore the historical probability:</p>
+<div class="panel accent">
+<ol class="bullets">
+<li><strong>The scale fits Bethlehem.</strong> Bethlehem was a village of perhaps 300–1,000 people. The number of male children "two years old or under" in such a population — accounting for infant mortality — would likely have been between 10 and 30. This was a small, local atrocity, easily lost in the long catalog of Herod's crimes.</li>
+<li><strong>The act is in character.</strong> Josephus lists much larger atrocities: Herod executed his beloved wife Mariamne; her brother (drowned in a pool); his mother-in-law; three of his own sons; 300 military officers in one purge; the entire Sanhedrin upon his accession. The massacre of a few dozen village children would not even register on the scale of his standard cruelty. The author of <em>Antiquities</em> 17.6.5 (Josephus) records, on Herod's deathbed, his order to round up the nobles of Judea and have them all massacred when he died so there would be mourning at his funeral. (His sister countermanded the order.) This man would not hesitate over the children of Bethlehem.</li>
+</ol>
+</div>
+<h3 id="innocents-jeremiah-3115-rachel-weeping">Jeremiah 31:15 — Rachel Weeping</h3>
+<p>Matthew's prophetic citation is Jeremiah 31:15, set in a longer prophecy of restoration:</p>
+<div class="pullquote">
+      "A voice is heard in Ramah, lamentation and bitter weeping. Rachel is weeping for her children; she refuses to be comforted for her children, because they are no more."
+      <span class="cite">— Jeremiah 31:15</span>
+</div>
+<p>Rachel was the favored wife of Jacob and the mother of Joseph and Benjamin. <strong>Her tomb stood (and still stands) just outside Bethlehem</strong> — on the road by which the Magi would have entered the village. Jewish tradition saw her as the symbolic mother of all Israel, weeping perpetually for the suffering of her children. When the children of Bethlehem are slain, Rachel — buried at the village's edge — weeps from her tomb. Matthew's citation is geographically precise as well as theologically profound.</p>
+<p>And it is also <strong>hopeful</strong>: Jeremiah 31:15 is embedded in a prophecy of restoration. The next verses (31:16–17) promise: <em>"Keep your voice from weeping... there is hope for your future, says the LORD, and your children shall come back to their own country."</em> Matthew quotes only the lament — but his Jewish-Christian readers would have heard the surrounding promise.</p>
+<h3 id="innocents-the-holy-innocents-as-the-first-martyrs">The Holy Innocents as the First Martyrs</h3>
+<p>The Church has venerated the slaughtered children of Bethlehem as the <strong>first martyrs of Christ</strong> — <em>"infants slain for him who was to be slain for all,"</em> in Augustine's phrase. Their feast is December 28, three days after Christmas. Their bloodshed is the first foreshadowing of the Cross. They die <em>in his place</em> in a literal sense: Herod was hunting Jesus, and they bore the violence intended for him.</p>
+<p>The Roman Martyrology calls them <em>"flores martyrum"</em> — "the flowers of martyrdom" — bursting open at the dawn of the New Covenant.</p>
+<div class="pullquote accent">
+      "They have not lost the prize, but the chance to win it. They have not been buried in despair, but in glory. They are the first to be born into Christ — the first to die for him."
+      <span class="cite">— St. Augustine, <em>Sermon 373</em></span>
+</div>
+<!-- ====== § 10 RETURN & NAZARETH ====== -->
+<h2 class="section" id="nazareth"><span class="num">§ 10</span>Return &amp; the Hidden Years</h2>
+<p class="sub">Archelaus, Galilee, and "He shall be called a Nazarene"</p>
+<div class="verse-block">
+<span class="vref">Mt 2:19–23 — Coming home</span>
+<p>Herod died in spring of <strong>4 BC</strong>, probably in late March or early April. His will divided his kingdom among three sons — and Caesar Augustus, ruling on the will, made the following arrangements:</p>
+<ul class="bullets">
+<li><strong>Archelaus</strong> — Judea, Samaria, and Idumea (the southern, central portion, including Bethlehem and Jerusalem). Title: "ethnarch." He inherited his father's cruelty without his father's competence; he massacred 3,000 Jews in the Temple at his first Passover. Banished by Augustus in AD 6.</li>
+<li><strong>Herod Antipas</strong> — Galilee and Perea (the north). Title: "tetrarch." A more cunning ruler; he will appear later in the Gospel — the executioner of John the Baptist (Mt 14:1–12) and the Herod before whom Jesus stood at the trial (Lk 23:7–12).</li>
+<li><strong>Philip</strong> — the northeast (Iturea, Trachonitis, Gaulanitis). He was the most peaceable of Herod's sons.</li>
+</ul>
+<p>Joseph, returning from Egypt, hears that Archelaus rules in Judea. The terror is alive in the next generation. So, divinely guided, Joseph turns north — and brings the Holy Family into Galilee, under Herod Antipas's gentler (if still brutal) rule. They settle in Nazareth, Mary's hometown (Lk 1:26).</p>
+</div>
+<h3 id="nazareth-he-shall-be-called-a-nazarene-mt-223">"He Shall Be Called a Nazarene" — Mt 2:23</h3>
+<p>This is Matthew's most enigmatic prophetic citation. <strong>No verse in the entire Old Testament reads "He shall be called a Nazarene."</strong> What is Matthew doing?</p>
+<p>Several traditional Catholic explanations, not mutually exclusive:</p>
+<ol class="bullets">
+<li><strong>The "Branch" prophecy (Isaiah 11:1).</strong> The Hebrew of Isaiah 11:1 reads: <em>"There shall come forth a shoot from the stump of Jesse, and a <span class="heb">נֵצֶר</span> (<em>netzer</em>, branch) shall grow out of his roots."</em> The word <em>netzer</em> ("branch") and "Nazarene" share the same Hebrew root <em>n-tz-r</em>. Matthew's claim that "the prophets" (plural) called him "a Nazarene" may pun on this messianic branch prophecy. Nazareth itself may have been named "Branch-town" from this root — a village with messianic associations in its very name.</li>
+<li><strong>The Nazirite typology (Judges 13:5).</strong> Of Samson it was said: <em>"the boy shall be a Nazirite to God from the womb."</em> A "Nazirite" was one consecrated to God — and Jesus' consecration begins at conception. The Greek word for Nazarene (<span class="greek">Ναζωραῖος</span>, <em>Nazōraios</em>) sounds like the Hebrew <em>Nazir</em>. This is the explanation of St. Jerome.</li>
+<li><strong>Despised origins (Isaiah 53; Psalm 22).</strong> "Nazarene" became a term of contempt — "can anything good come out of Nazareth?" (Jn 1:46). Matthew's "the prophets" may refer collectively to the OT prophetic theme that the Messiah will be despised and rejected (Isa 53:3; Ps 22:6).</li>
+</ol>
+<p>The Catholic tradition has not settled this question dogmatically. What is clear is that Matthew sees Christ's settling in Nazareth — that obscure, insignificant Galilean village — as itself the fulfillment of God's mysterious plan, hidden in the Scriptures.</p>
+<h3 id="nazareth-nazareth-the-village-itself">Nazareth: The Village Itself</h3>
+<p>Archaeology has clarified what Nazareth was. It was tiny — perhaps 200 to 400 inhabitants in the time of Christ, occupying a small terraced site clinging to the limestone slopes of a hill in southern Galilee. There was no synagogue building until the second century (a small one has been excavated). The site has been continuously inhabited since the third millennium BC, but it was so obscure in the first century that it does not appear in:</p>
+<ul class="bullets">
+<li>The Hebrew Bible (Old Testament) — not mentioned anywhere.</li>
+<li>The Talmud — not mentioned.</li>
+<li>Josephus's lists of Galilean towns — not mentioned (he names 45 Galilean towns; Nazareth is not among them).</li>
+</ul>
+<p>Nazareth was, by the world's standards, nothing — and yet the Messiah of Israel spent thirty years of his life there, learning a trade, attending the local synagogue, working in obscurity. The first written attestation of Nazareth outside the Gospels is a Hebrew inscription discovered at Caesarea Maritima in 1962, listing priestly courses assigned to various Galilean towns — including Nazareth — after the destruction of Jerusalem in AD 70. The town existed; archaeology confirms it; but the Gospels are the only ancient texts that show why it matters.</p>
+<p>Just four miles from Nazareth, in the same period, Herod Antipas was rebuilding <strong>Sepphoris</strong> as the new Hellenistic capital of Galilee — a city with theaters, mosaics, and Greco-Roman architecture. Many scholars now think the carpenter Joseph (and later Jesus) likely worked on the construction at Sepphoris. The Holy Family was small-town poor — but they lived within walking distance of one of the great Romanizing projects of the eastern Mediterranean. Jesus was not insulated from the wider world; he was within sight of it, and he chose obscurity.</p>
+<!-- ====== § 11 GREEK WORD STUDIES ====== -->
+<h2 class="section" id="greek"><span class="num">§ 11</span>Greek Word Studies</h2>
+<div class="word-card">
+<span class="label-tag greek">Mt 2:1</span>
+<div class="greek-headword">μάγοι</div>
+<div class="word-translit">magoi (sing. magos)</div>
+<div class="word-gloss">wise men · astrologers · Zoroastrian priests</div>
+<div class="word-body">
+<p>The Greek word translates a Persian title for the priestly caste of Zoroastrianism. It is the root of our English word <em>magic</em> — but in classical usage it meant <em>learned sage</em> rather than "magician." Matthew uses it without disparagement: the Magi are honored guests, even though they come from a pagan religion. Their natural wisdom — astronomical, philosophical, religious — is depicted as a partial preparation for the Gospel. They see truly, and they are drawn to the Truth.</p>
+<p>The Catholic tradition reads this generously: human reason and natural religion, when honest, point toward Christ. The Magi are the patron saints of every honest pagan philosopher and every seeker of truth from outside the visible Church.</p>
+</div>
+</div>
+<div class="word-card">
+<span class="label-tag greek">Mt 2:2, 8, 11</span>
+<div class="greek-headword">προσκυνέω</div>
+<div class="word-translit">proskyneō</div>
+<div class="word-gloss">to worship · to prostrate oneself</div>
+<div class="word-body">
+<p>Used three times in chapter 2 alone — twice on the lips of the Magi (2:2, 11) and once cynically on the lips of Herod (2:8). The literal meaning is "to fall down before" — to assume the posture of an inferior before a superior, hands and forehead to the floor.</p>
+<p>The Magi do not merely bring gifts — they <em>prostrate themselves</em>. This is the worship due to God. Matthew makes no comment, no qualification: the infant in Mary's arms is the recipient of divine adoration. This is one of the earliest implicit confessions of Christ's divinity in the New Testament.</p>
+</div>
+</div>
+<div class="word-card">
+<span class="label-tag greek">Mt 2:11</span>
+<div class="greek-headword">οἰκίαν</div>
+<div class="word-translit">oikian</div>
+<div class="word-gloss">house · dwelling</div>
+<div class="word-body">
+<p>Note: not <em>"the manger,"</em> not <em>"the stable."</em> By the time the Magi arrive, the Holy Family has moved into a proper house (<span class="greek">οἰκίαν</span>) — possibly the home of relatives in Bethlehem, or a rented dwelling. The traditional nativity scene that combines shepherds, magi, manger, and angels in one moment is a beautiful theological compression of two separate Gospel narratives (Luke for the manger and shepherds; Matthew for the house and Magi) that took place perhaps a year or more apart.</p>
+</div>
+</div>
+<div class="word-card">
+<span class="label-tag greek">Mt 2:12, 13, 19, 22</span>
+<div class="greek-headword">κατ' ὄναρ</div>
+<div class="word-translit">kat' onar</div>
+<div class="word-gloss">in a dream</div>
+<div class="word-body">
+<p>The phrase appears five times in Matthew's infancy narrative (1:20; 2:12, 13, 19, 22) and one more time at 27:19 — Pilate's wife. Then never again. Matthew's Joseph is unusual: he is led entirely through dreams, in deliberate parallel to the patriarch <strong>Joseph of Genesis</strong>, who was famous for dream-interpretation (Gen 37:5–11; 40–41).</p>
+<p>The pattern is intentional: the new Joseph, like the old, leads the family to Egypt, sustains them there, and brings them home. The biblical parallel could not be plainer.</p>
+</div>
+</div>
+<div class="word-card">
+<span class="label-tag greek">Mt 2:16</span>
+<div class="greek-headword">ἐθυμώθη λίαν</div>
+<div class="word-translit">ethymōthē lian</div>
+<div class="word-gloss">he was furiously enraged</div>
+<div class="word-body">
+<p>An intense double phrase. <em>Thymos</em> is the passionate, hot anger that boils over (distinct from the cooler <em>orgē</em>). <em>Lian</em> intensifies: <em>"to the extreme."</em> Matthew, who normally writes restrained, almost legal prose, picks his strongest words for Herod's reaction. This is not policy; it is rage.</p>
+</div>
+</div>
+<div class="word-card">
+<span class="label-tag heb">Mt 2:23 / Isa 11:1</span>
+<div class="greek-headword heb">נֵצֶר</div>
+<div class="word-translit">netzer</div>
+<div class="word-gloss">branch · shoot · sprout</div>
+<div class="word-body">
+<p>The Hebrew word at the root of Isaiah 11:1's "branch from the stump of Jesse." The same three-consonant root (<em>n-tz-r</em>) underlies the place name <em>Natzrat</em> ("Nazareth") and the title <em>Notzri</em> (which became the standard Hebrew word for "Christian"). Modern Israeli Hebrew still calls Christians <em>Notzrim</em> — literally "the people of the Branch."</p>
+<p>Matthew's curious citation may pun on this: the Messiah will be called a "Nazarene" — a man of <em>netzer</em>, the Branch foretold by Isaiah. The wordplay was clearer to his Jewish readers than to us.</p>
+</div>
+</div>
+<!-- ====== § 12 TYPOLOGY ====== -->
+<h2 class="section" id="typology"><span class="num">§ 12</span>Jewish Roots &amp; Typology</h2>
+<p class="sub">Matthew 2 as Israel's history relived in Christ</p>
+<h3 id="typology-1-christ-as-the-new-moses">1. Christ as the New Moses</h3>
+<p>The parallels are so dense as to be undeniable:</p>
+<ul class="bullets">
+<li><strong>A wicked king tries to kill the infant.</strong> Pharaoh: <em>"Every son that is born to the Hebrews you shall cast into the Nile"</em> (Ex 1:22). Herod: kill all boys 2 and under in Bethlehem (Mt 2:16).</li>
+<li><strong>The child is hidden and survives.</strong> Moses hidden in the bulrushes (Ex 2:3); Jesus hidden in Egypt (Mt 2:14).</li>
+<li><strong>The child flees abroad.</strong> Moses flees Egypt to Midian (Ex 2:15); Jesus flees Judea to Egypt — a reversal of geography but the same pattern of exile.</li>
+<li><strong>The child returns when the killer dies.</strong> God to Moses: <em>"Go back to Egypt, for all the men who were seeking your life are dead"</em> (Ex 4:19). Angel to Joseph: <em>"Go to the land of Israel, for those who sought the child's life are dead"</em> (Mt 2:20). The Greek phrasing of Mt 2:20 is nearly a verbatim echo of the LXX of Ex 4:19.</li>
+</ul>
+<p>Matthew is writing a new Exodus — and the Lawgiver of the new covenant follows the same pattern as the lawgiver of the old. The Sermon on the Mount, just three chapters later, will be the new Torah given from a new mountain by the new Moses.</p>
+<h3 id="typology-2-christ-as-the-new-israel">2. Christ as the New Israel</h3>
+<p>Israel went down into Egypt as a chosen son (Gen 46–47) and was called out of Egypt (Ex 12). Christ goes down into Egypt as the true Son and is called out (Mt 2:15). Hosea 11:1's <em>"out of Egypt I called my son"</em> applies first to Israel — corporately — and then to Christ — personally, who recapitulates Israel's entire history in his own life. Where Israel sinned, Christ obeys; where Israel failed, Christ fulfills.</p>
+<h3 id="typology-3-bethlehem-the-house-of-bread-the-city-of-david">3. Bethlehem — the House of Bread, the City of David</h3>
+<p>The chief priests in Mt 2:5–6 quote <strong>Micah 5:2</strong>: <em>"You, O Bethlehem Ephrathah, who are little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose origin is from of old, from ancient days."</em></p>
+<p>Bethlehem (Hebrew <em>Beit-Lehem</em>, "house of bread") had been:</p>
+<ul class="bullets">
+<li>The site of Rachel's death and tomb (Gen 35:19).</li>
+<li>The setting of the book of Ruth — where Boaz, the kinsman-redeemer, took her as his bride. Ruth and Boaz are the great-grandparents of David.</li>
+<li>The birthplace of David (1 Sam 16; 17:12).</li>
+<li>The town from which Micah promises the Messiah will come.</li>
+</ul>
+<p>The Eucharistic echo is unmistakable: the Bread of Life (Jn 6:35) is born in the "house of bread." The Catholic Liturgy preserves this connection — the bread of the altar is the Bread of Bethlehem.</p>
+<h3 id="typology-4-gentiles-drawn-to-the-king-of-the-jews">4. Gentiles Drawn to the King of the Jews</h3>
+<p>The Old Testament prophesies the inclusion of the nations:</p>
+<div class="pullquote">
+      "May the kings of Tarshish and of the isles render him tribute; may the kings of Sheba and Seba bring gifts! May all kings fall down before him, all nations serve him."
+      <span class="cite">— Psalm 72:10–11</span>
+</div>
+<div class="pullquote">
+      "Nations shall come to your light, and kings to the brightness of your rising... a multitude of camels shall cover you, the young camels of Midian and Ephah; all those from Sheba shall come. They shall bring gold and frankincense, and shall proclaim the praise of the LORD."
+      <span class="cite">— Isaiah 60:3, 6</span>
+</div>
+<p>The Magi bringing gold and frankincense fulfill these prophecies before our eyes. The kingdom of God is universal from the beginning.</p>
+<h3 id="typology-5-rachel-and-the-mothers-of-israel">5. Rachel and the Mothers of Israel</h3>
+<p>Rachel's tomb at Bethlehem (Gen 35:16–20) makes her the geographical mother of the village. Jeremiah's prophecy depicts her weeping for the suffering of Israel's children at the exile — but the prophecy includes a promise of restoration (Jer 31:16–17). The slaughter of the Innocents is suffering; but it is also the inauguration of a new return from exile, this time in Christ.</p>
+<!-- ====== § 13 CATHOLIC DOCTRINE ====== -->
+<h2 class="section" id="doctrine"><span class="num">§ 13</span>Catholic Doctrine &amp; CCC</h2>
+<p class="sub">What the Church holds, drawn from this chapter</p>
+<ul class="ccc-list">
+<li><strong>CCC 528 — The Epiphany.</strong> The manifestation of Jesus as Messiah of Israel, Son of God, and Savior of the world. The Magi are the first-fruits of the nations.</li>
+<li><strong>CCC 529 — The Presentation.</strong> Closely linked to the Epiphany — the manifestation of Christ to Israel.</li>
+<li><strong>CCC 530 — The Flight into Egypt and the Massacre of the Innocents.</strong> Jesus' whole life shows that "the world has hated him" — even from his infancy. The Holy Innocents bear witness that the Cross is foreshadowed at the cradle.</li>
+<li><strong>CCC 1171 — The liturgical year.</strong> The mysteries of Christ's life — including the Epiphany — are celebrated annually in the liturgical year as living realities for the believer.</li>
+<li><strong>CCC 333 — The angels in Christ's life.</strong> Angels protect Jesus in his infancy: announcing the conception, warning Joseph, calling him from Egypt.</li>
+<li><strong>CCC 437 &amp; 532 — Joseph's silent obedience.</strong> Joseph is the model of the obedient response to God's will; he speaks no word in the Gospels but acts at once whenever the angel commands.</li>
+<li><strong>CCC 522–524 — The OT prophecies fulfilled.</strong> The whole Old Testament is a preparation; the formula citations of Matthew 2 (Micah, Hosea, Jeremiah, the "prophets") are characteristic of how Christ fulfills the Hebrew Scriptures.</li>
+<li><strong>CCC 1378 — Adoration of Christ.</strong> The Magi's worship is paradigmatic of Eucharistic adoration: we, like them, fall before the hidden Christ.</li>
+<li><strong>CCC 2473–2474 — Martyrdom.</strong> The Holy Innocents are the first martyrs — those whose blood witnesses to Christ even without explicit faith. The Church holds them up as a sign that even the unwilling can bear witness to Christ.</li>
+</ul>
+<h3 id="doctrine-the-feasts-that-flow-from-matthew-2">The Feasts that Flow from Matthew 2</h3>
+<div class="panel olive">
+<ul class="bullets">
+<li><strong>The Epiphany of the Lord</strong> — January 6 (or the nearest Sunday in many places). One of the three great manifestations of Christ: to the Magi (Mt 2), at his Baptism (Mt 3), and at Cana (Jn 2).</li>
+<li><strong>The Holy Innocents</strong> — December 28. The first martyrs.</li>
+<li><strong>The Holy Family</strong> — Sunday within the Octave of Christmas. Joseph, Mary, and Jesus as the model of Christian family life.</li>
+</ul>
+</div>
+<!-- ====== § 14 HERESIES ====== -->
+<h2 class="section" id="heresies"><span class="num">§ 14</span>Heresies This Chapter Refutes</h2>
+<p class="sub">Why the events of Matthew 2 mattered to the early Church's struggle against false teaching</p>
+<p>The infancy narratives may seem like simple stories — but they were a battleground in the earliest centuries of the Church. Many early heresies stood or fell on whether Christ's life was real bodily history. Matthew 2, with its concrete geography, real political figures, and bodily threat-and-rescue, is one of the most powerful refutations of heresies that tried to evaporate the Incarnation into spiritual abstraction.</p>
+<div class="heresy">
+<span class="label-tag heresy">2nd – 3rd century</span>
+<div class="heresy-name">Gnosticism</div>
+<div class="heresy-when">A constellation of mystical-dualist movements flourishing in the 2nd–3rd centuries; refuted at length by St. Irenaeus, <em>Adversus Haereses</em> (c. 180), and by Hippolytus, Tertullian, and Origen — eventually dying out by the 4th century rather than being condemned at a single council</div>
+<h5>The Error</h5>
+<p>The Gnostics held that the material world is evil, created not by the true God but by a lesser, ignorant deity (the "Demiurge"). Salvation comes through secret <em>knowledge</em> (<span class="greek">γνῶσις</span>, <em>gnōsis</em>) revealed to a spiritual elite. Christ, on the Gnostic view, did not really take on flesh — he only appeared to — and his work was to teach esoteric truths that liberate the spiritual man from the prison of matter.</p>
+<h5>How Matthew 2 Refutes It</h5>
+<p>Matthew 2 is relentlessly, scandalously <em>material</em>. The Christ is a real infant who really flees, really crosses real desert, really lives in a real Egyptian neighborhood. Herod's sword is a real sword; the children's blood is real blood. None of this fits a Gnostic Christology. The bodily, geographic, dated, political reality of Matthew 2 is itself an argument: <em>this is no spiritual abstraction; this is the Word made flesh.</em></p>
+<h5>The Catholic Response</h5>
+<p>The Church confessed from the beginning that Christ truly took flesh, was born of Mary, suffered under Pontius Pilate, was crucified, died, and was buried. The Creeds (Apostles' and Nicene) take pains to nail down the historical particulars. Matter is not evil; God created it good (Gen 1) and entered into it in Christ (Jn 1:14). The body matters. The Magi bow before a bodily infant, and the Church bows before the bodily Christ in the Eucharist.</p>
+</div>
+<div class="heresy">
+<span class="label-tag heresy">2nd century onward</span>
+<div class="heresy-name">Docetism</div>
+<div class="heresy-when">From Greek <span class="greek">δοκέω</span> (<em>dokeō</em>, "to seem"); refuted by Ignatius of Antioch (c. 107), Tertullian, Irenaeus; condemned at Chalcedon (451)</div>
+<h5>The Error</h5>
+<p>Christ only <em>appeared</em> to have a body, only <em>seemed</em> to suffer, only <em>seemed</em> to be born. He was a divine being who took on the illusion of flesh for the purpose of teaching, but real embodiment would have been beneath his divinity.</p>
+<h5>How Matthew 2 Refutes It</h5>
+<p>A merely apparent Christ cannot be threatened by Herod. A phantom does not need to flee. A docetic Jesus would never have been hidden in Egypt because there would have been nothing real for Herod to kill. The flight to Egypt is, in itself, a refutation of every theology that makes Christ's body an illusion. He flees because he can die; he hides because he is real.</p>
+<h5>The Catholic Response</h5>
+<p>St. Ignatius of Antioch, writing in c. AD 107 — within fifteen years of Matthew's likely composition — explicitly attacks Docetism: <em>"Be deaf when anyone speaks to you apart from Jesus Christ — who was of the line of David, who was the son of Mary, who was truly born, both ate and drank, was truly persecuted under Pontius Pilate, was truly crucified and died"</em> (<em>To the Trallians</em> 9). The Church's earliest creeds repeated the bodily details precisely to nail Docetism into its grave.</p>
+</div>
+<div class="heresy">
+<span class="label-tag heresy">2nd century</span>
+<div class="heresy-name">Marcionism</div>
+<div class="heresy-when">Marcion of Sinope (c. AD 144); excommunicated from the Church at Rome, refuted by Tertullian (<em>Against Marcion</em>, c. 207)</div>
+<h5>The Error</h5>
+<p>Marcion taught that the Old Testament God of Israel and the New Testament God of Jesus were two different beings — the OT God being a vengeful, lesser deity; the NT God a higher God of love revealed by Christ. Marcion rejected the entire Old Testament and most of the New, keeping only an edited Luke and ten of Paul's letters. He erased everything Jewish from Christianity.</p>
+<h5>How Matthew 2 Refutes It</h5>
+<p>Matthew 2 contains <strong>four explicit fulfillment citations from the Old Testament</strong> in a single chapter: Micah 5:2 (Bethlehem); Hosea 11:1 (Egypt); Jeremiah 31:15 (Rachel); the "prophets" generally (Nazarene). The chapter argues, line by line, that Christ is the climax of the Old Testament — its Messiah, its New Moses, the fulfillment of Israel's exodus. Marcion would have to tear chapter 2 out of his Bible. (He did.)</p>
+<h5>The Catholic Response</h5>
+<p>The Church received both Testaments as the one inspired Word of the one true God. The Old Testament prepares for and points toward Christ; the New Testament fulfills and reveals what was promised. <em>"You search the scriptures, because you think that in them you have eternal life; and it is they that bear witness to me"</em> (Jn 5:39, said of the OT). St. Augustine: <em>"The New Testament is hidden in the Old, and the Old is unveiled in the New"</em> — quoted at <em>Dei Verbum</em> 16 and the foundation of all Catholic biblical theology.</p>
+</div>
+<div class="heresy">
+<span class="label-tag heresy">1st – 4th century</span>
+<div class="heresy-name">Adoptionism (Ebionism)</div>
+<div class="heresy-when">The Ebionites (Jewish-Christian sect, 1st–4th c.); later Paul of Samosata (c. 260), condemned at Antioch in 268; refuted at Nicaea (325)</div>
+<h5>The Error</h5>
+<p>Christ was an ordinary, virtuous man — the natural son of Joseph and Mary — who was <em>adopted</em> by God at his baptism (or, in some versions, at his resurrection) and given divine status as a reward for his righteousness. He was not God from eternity; he became "Son of God" by promotion.</p>
+<h5>How Matthew 2 Refutes It</h5>
+<p>The Magi worship the <em>infant</em> Christ (Mt 2:11). They prostrate themselves (<span class="greek">προσεκύνησαν</span>) — the verb of divine adoration — before a child who has not yet been baptized, has not yet preached, has not yet been resurrected. Matthew makes no comment, no qualification: this child is already worthy of the worship due to God. If Christ became divine only at the baptism (or at the resurrection), the Magi's adoration of him as an infant would be idolatry. Matthew presents it without flinching. The Christology is high from the first chapter.</p>
+<h5>The Catholic Response</h5>
+<p>The Church confessed from the beginning that Christ is the eternal Son of God, who took flesh in the womb of Mary — not a man elevated to divinity. The Council of Nicaea (325) defined the Son as <em>"begotten, not made, consubstantial (</em><span class="greek">ὁμοούσιον</span><em>, homoousion) with the Father."</em> The Council of Chalcedon (451) defined the two natures (divine and human) in one Person, "without confusion, without change, without division, without separation." Christ is not a promoted man; he is God made flesh, and has always been.</p>
+</div>
+<p style="margin-top: 28px;">Matthew 2, in its quiet historical realism, is the death-warrant for these four heresies — and for many others. Every time the Church reads this chapter aloud at the Epiphany, she is repudiating two thousand years of attempts to make Christ either less than human or less than God. The truth of the Magi at the cradle is the same truth proclaimed at every Mass: <em>"And the Word became flesh and dwelt among us."</em></p>
+<!-- ====== § 15 CATHOLIC AND PROTESTANT ====== -->
+<h2 class="section" id="protestant"><span class="num">§ 15</span>Where Catholics and Protestants Differ</h2>
+<p class="sub">Matthew 2 raises specific questions where the traditions diverge</p>
+<!-- DIFFERENCE 1: HISTORICITY OF INFANCY NARRATIVES -->
+<div class="compare">
+<div class="compare-header">
+<span class="label-mini">Difference I</span>
+        The Historicity of the Infancy Narratives
+      </div>
+<div class="compare-cols">
+<div class="compare-col protestant">
+<h5>The Protestant Spectrum</h5>
+<p>Evangelical Protestants robustly affirm the historicity of Matthew 2 — Magi, star, massacre, flight to Egypt. They are aligned with Catholics on this.</p>
+<p>However, much of <strong>liberal mainline Protestant</strong> scholarship since the 19th century has treated the infancy narratives as legendary embellishment — "theological midrash," not historical reportage. The supposed silence of Josephus, the symbolism of the events, and the "miraculous" character of the star are taken as marks of pious fiction.</p>
+</div>
+<div class="compare-col catholic">
+<h5>The Catholic Position</h5>
+<p>The Catholic Church holds the historicity of the Gospel infancy narratives as part of Sacred Scripture, which is inerrant in matters of faith and history (<em>Dei Verbum</em> 11). The Pontifical Biblical Commission, while leaving open questions of literary genre, has insisted that the substantive events — Magi, star, flight, massacre, settlement at Nazareth — are historical (decree of 1911 on Matthean authorship; reaffirmed in later documents).</p>
+<p>The Catechism (CCC 528–530) presents these events as historical, not symbolic.</p>
+</div>
+</div>
+<div class="compare-defense">
+<h5>The Catholic Defense</h5>
+<p><strong>1. Matthew is a sober historian.</strong> His Gospel includes mundane geographic detail (Bethlehem, Egypt, Galilee), specific dating (Herod the Great, Archelaus), and verifiable political reference (the division of Herod's kingdom after his death — exactly as Josephus describes it). These are not the marks of legendary embellishment.</p>
+<p><strong>2. The "silence of Josephus" argument is weak.</strong> Josephus chronicles Herod's atrocities at length but does not catalog every village massacre. The slaughter of perhaps 15–25 boys in Bethlehem fits the small scale of Herod's daily cruelty. He passes over much larger and better-attested events.</p>
+<p><strong>3. Apostolic witness.</strong> Matthew's Gospel was received from the apostolic age as the work of Matthew the apostle (cf. Papias, Irenaeus, Origen). The Church received it as truthful history — and the Church did not lose, in the first generations after Christ, the knowledge of whether these things happened.</p>
+<p><strong>4. The doctrine of inerrancy.</strong> Vatican II's <em>Dei Verbum</em> teaches that "the books of Scripture must be acknowledged as teaching solidly, faithfully and without error that truth which God wanted put into sacred writings for the sake of salvation" (DV 11). The Catholic tradition has consistently included the historical events of the Gospels in this scope.</p>
+</div>
+</div>
+<!-- DIFFERENCE 2: EPIPHANY -->
+<div class="compare">
+<div class="compare-header">
+<span class="label-mini">Difference II</span>
+        The Feast of the Epiphany
+      </div>
+<div class="compare-cols">
+<div class="compare-col protestant">
+<h5>Typical Protestant View</h5>
+<p>Most Protestant traditions — especially Evangelical and Baptist — do not observe the liturgical feast of the Epiphany. Christmas is celebrated, but the twelve days of Christmas leading to Epiphany on January 6 are not generally marked. The visit of the Magi is often folded into Christmas itself, on December 25.</p>
+<p>Some liturgical Protestants (Anglicans, Lutherans, some Methodists) do observe Epiphany.</p>
+</div>
+<div class="compare-col catholic">
+<h5>The Catholic Position</h5>
+<p>The Epiphany (January 6, or the nearest Sunday) is one of the great feasts of the universal Church — older even than the Western feast of Christmas (December 25), which developed later. In the Eastern Churches, Epiphany (Theophany) is the principal celebration of Christ's manifestation, often regarded as more important than Christmas. The visit of the Magi is one of three "epiphanies" celebrated together: Magi, Baptism, Cana.</p>
+</div>
+</div>
+<div class="compare-defense">
+<h5>Catholic Reflection</h5>
+<p>The feast of the Epiphany is not, of course, a point of doctrinal difference — both Catholics and Protestants believe the Magi visited Christ. But the <em>liturgical observance</em> reflects a deeper Catholic conviction: the events of Christ's life are not merely past episodes but living mysteries to be entered into anew each year through the liturgy (<em>CCC 1163, 1171</em>). The liturgical calendar is the Church's gift to the faithful — a way of <em>becoming</em> contemporary with Christ at each stage of his life.</p>
+<p>The traditional Catholic blessing of homes at Epiphany — writing "20 + C + M + B + 26" above the doorway, with the year and the initials of the Magi (Caspar, Melchior, Balthasar; also <em>Christus Mansionem Benedicat</em>, "May Christ bless this house") — extends the mystery of Matthew 2 into daily Christian life.</p>
+</div>
+</div>
+<!-- DIFFERENCE 3: VENERATION OF SAINTS -->
+<div class="compare">
+<div class="compare-header">
+<span class="label-mini">Difference III</span>
+        Veneration of the Holy Innocents &amp; Joseph
+      </div>
+<div class="compare-cols">
+<div class="compare-col protestant">
+<h5>Typical Protestant View</h5>
+<p>Protestants generally do not venerate saints — including the Holy Innocents and St. Joseph. Most Protestants honor Joseph as a biblical figure and a model, but they do not pray to him, do not name churches after him, and do not observe his liturgical feast (March 19, May 1).</p>
+<p>The veneration of relics (e.g., the Three Kings at Cologne Cathedral) strikes most Protestants as superstitious or even idolatrous.</p>
+</div>
+<div class="compare-col catholic">
+<h5>The Catholic Position</h5>
+<p>The Catholic Church distinguishes <strong>worship</strong> (<em>latria</em>) — due to God alone — from <strong>veneration</strong> (<em>dulia</em>) — given to the saints, who are God's friends now living with him in heaven. The greatest among the saints (Mary) receives <em>hyperdulia</em>. Veneration is not worship; it is honor of those whom God has honored.</p>
+<p>St. Joseph is patron of the Universal Church, declared so by Pope Pius IX in 1870. The Holy Innocents are commemorated as martyrs on December 28. The relics of the Magi at Cologne are venerated as relics — physical reminders of holy persons, similar in principle to keeping a parent's wedding ring.</p>
+</div>
+</div>
+<div class="compare-defense">
+<h5>The Catholic Defense</h5>
+<p><strong>1. The communion of saints.</strong> The Apostles' Creed confesses "the communion of saints" — that the living and the holy dead are part of one Church. If a friend on earth can pray for me, why not a friend in heaven? Rev 5:8 shows the saints in heaven offering prayers to God for those on earth.</p>
+<p><strong>2. Veneration is not worship.</strong> Catholics do not ascribe divinity to Joseph or to the Holy Innocents. They ask their prayers — exactly as Protestants ask each other's prayers — and honor them as exemplars. The distinction is older than the Reformation: the Second Council of Nicaea (787) defined this carefully.</p>
+<p><strong>3. Relics have biblical precedent.</strong> Elisha's bones raised a dead man on contact (2 Kgs 13:21); handkerchiefs from Paul's body healed the sick (Acts 19:11–12); the woman with the hemorrhage was healed merely by touching Jesus' cloak (Mt 9:20–22). The Catholic veneration of relics is in continuity with this biblical pattern.</p>
+<p><strong>4. The Innocents as protomartyrs.</strong> The Catholic recognition of the Holy Innocents as the first martyrs of Christ is more than sentiment; it is the Church's affirmation that suffering for Christ has saving meaning, even when undertaken (as in their case) without explicit consent. Romans 8:28 — "all things work together for good for those who love God" — extends to the Innocents through their proximity to the cradle of Christ.</p>
+</div>
+</div>
+<!-- DIFFERENCE 4: TYPOLOGY -->
+<div class="compare">
+<div class="compare-header">
+<span class="label-mini">Difference IV</span>
+        Typological Reading of Scripture
+      </div>
+<div class="compare-cols">
+<div class="compare-col protestant">
+<h5>Typical Protestant View</h5>
+<p>Modern Protestant biblical scholarship, especially of the historical-critical school, tends to confine the meaning of an OT text to what its original human author intended for his original audience. Matthew's use of Hosea 11:1 — taking a verse about Israel as a nation and applying it to Christ — strikes many modern Protestants as either prophetic in a very narrow sense, or as an example of "midrashic" interpretation that we should not imitate.</p>
+<p>Conservative evangelical interpreters have sometimes argued for "dual fulfillment" but typically resist the rich Catholic typological tradition.</p>
+</div>
+<div class="compare-col catholic">
+<h5>The Catholic Position</h5>
+<p>The Catholic Church has always read Scripture on multiple levels: the literal (what the human author said) and the spiritual (what the Holy Spirit, the divine Author, intended). The spiritual sense includes the allegorical, the moral, and the anagogical (CCC 115–119).</p>
+<p>Matthew 2's typological readings — Christ as the new Moses, Hosea 11:1 fulfilled in Christ's exodus — are not "midrashic invention" but the inspired apostolic recognition of what the Old Testament was always pointing toward. This is the <em>plenior sensus</em>, the "fuller sense" of Scripture.</p>
+</div>
+</div>
+<div class="compare-defense">
+<h5>The Catholic Defense</h5>
+<p><strong>1. The apostles read this way.</strong> Matthew, Paul (Gal 4:21–31 on Sarah and Hagar; 1 Cor 10:1–4 on the rock that followed Israel), the author of Hebrews — they all read the Old Testament typologically. To reject typological reading is to reject the apostolic hermeneutic and, with it, the New Testament's own use of the Old.</p>
+<p><strong>2. Two authors, one meaning.</strong> Scripture has both a human author and a divine Author. The human author may not have foreseen the full fulfillment; the divine Author knew the end from the beginning. The deeper meaning is not "imported" by the Church — it was placed there by the Spirit, to be unveiled in due course.</p>
+<p><strong>3. The Fathers read this way.</strong> Patristic exegesis is overwhelmingly typological: Origen, Augustine, Jerome, Aquinas — all of them. To reject the typological reading is to break with the historic Christian way of reading the Bible.</p>
+<p><strong>4. <em>Dei Verbum</em> 16:</strong> "God, the inspirer and author of both Testaments, wisely arranged that the New Testament be hidden in the Old and the Old be made manifest in the New."</p>
+</div>
+</div>
+<h3 id="protestant-common-ground">Common Ground</h3>
+<p>What Catholics and Protestants <em>share</em> on Matthew 2 is wide:</p>
+<ul class="bullets">
+<li>The historical reality of the Magi's visit and the worship they offered Christ.</li>
+<li>The divinity of Christ — manifest in the Magi's adoration.</li>
+<li>The universal mission of the Gospel — Christ as Savior of all nations, not Israel only.</li>
+<li>The fulfillment of OT prophecy in Christ.</li>
+<li>The horror of Herod's act and the sorrow of the Innocents.</li>
+<li>The model of Joseph's silent, ready obedience.</li>
+</ul>
+<h3 id="protestant-a-brief-note-where-matthew-2-and-the-quran-diverge" style="margin-top: 36px;">A Brief Note: Where Matthew 2 and the Quran Diverge</h3>
+<div class="panel" style="border-left: 4px solid #2e4a3a;">
+<p>Matthew 2 contains a moment that strikes directly at the foundational Islamic doctrine of <em>Tawhid</em> — the absolute, undivided unity of God. The Magi find the infant Christ, fall down, and <em>worship</em> him (Mt 2:11). The Greek <span class="greek">προσεκύνησαν</span> (<em>prosekynēsan</em>) is the verb of divine prostration — the same word used for worship of God himself.</p>
+<h4 style="margin-top: 14px;">The Islamic position</h4>
+<p>Islam holds that worship is reserved for Allah alone, and that to direct worship to any created being is <em>shirk</em> — the gravest sin in Islam, unforgivable if held to the end (Surah 4:48, 4:116). Surah 5:75 states: <em>"The Messiah, son of Mary, was not but a messenger; messengers have passed before him."</em> Surah 19:88–92 declares it "monstrous" to say that "the Most Merciful has taken to Himself a son." From an Islamic perspective, the worship the Magi offered the infant Jesus would be precisely the kind of associationism Islam exists to overthrow.</p>
+<p>Islam has its own account of Jesus' infancy — Surah 19:22–34 — in which Mary gives birth alone under a palm tree, and the infant Jesus speaks from the cradle defending his mother and declaring himself <em>"a servant of Allah"</em> (19:30). There are no Magi, no star, no Joseph, no flight to Egypt, no massacre of innocents. The Quranic narrative is theological correction of the Gospels as Muhammad understood them.</p>
+<h4 style="margin-top: 14px;">The Catholic response</h4>
+<p>The Catholic Church confesses the same monotheism Islam confesses — there is only one God. But the Christian doctrine is that the one God has revealed himself as a Trinity of Persons (Father, Son, Holy Spirit), and that the eternal Son has taken on human nature in Jesus Christ. The infant the Magi worship is not a creature elevated to divine status (which would indeed be idolatry), but the eternal Word made flesh — God himself in human form.</p>
+<p>If Christ is truly God-with-us, as the prior chapter announced (Mt 1:23), then the Magi's worship is not <em>shirk</em> but the most fitting response any creature can make. Matthew records it without comment, without scandal, without qualification — because for him, as for the entire Catholic tradition, the child in Mary's arms is the One whom prophets and kings have hoped to see (cf. Mt 13:17). The Catholic Mass, with its profound Eucharistic adoration of Christ truly present in the bread and wine, is the continuing prayer of the Magi at Bethlehem: <em>we adore the One we have come to see.</em></p>
+<p>The historical sequence matters: the doctrine of Christ's divinity was confessed by the Church centuries before Islam arose. The four ecumenical councils (Nicaea 325, Constantinople 381, Ephesus 431, Chalcedon 451) had defined it as binding apostolic faith before Muhammad was born (c. 570). What Islam rejects, Christianity has held from its earliest days as the very heart of the Gospel.</p>
+</div>
+<!-- ====== § 16 NON-CANONICAL WITNESSES ====== -->
+<h2 class="section" id="didache"><span class="num">§ 16</span>Non-Canonical Witnesses &amp; the Earliest Church</h2>
+<p class="sub">How early Christians outside Scripture remembered, embellished, and lived the mysteries of Matthew 2</p>
+<p>Beyond the canonical New Testament — which the Church recognizes as the divinely inspired Word of God — there exists a substantial body of <strong>early Christian writings</strong> that, while not Scripture, shed light on how the early Church received, interpreted, and lived these events. The Catholic position is precise: <em>these texts are not inspired, and their narrative details are not binding on faith</em>, but they are <strong>witnesses to the faith of the early Christian community</strong> and to the way the mysteries of Christ permeated devotional, liturgical, and imaginative life. They are like family photographs from the early Church: not the Gospel itself, but precious for showing how the family lived.</p>
+<p style="font-style: italic; color: var(--ink-soft);">A note on usage: when Catholic tradition speaks of "the names of the Magi" (Caspar, Melchior, Balthasar), or of "the ox and donkey in the manger," or of "Mary's parents Joachim and Anne" — these come not from canonical Scripture but from these early Christian writings. The Church does not <em>define</em> these details as dogma; she has, over the centuries, woven those that are devout and consistent with the canonical witness into her liturgical and artistic tradition.</p>
+<div class="panel olive">
+<h4>1. The Protoevangelium of James (c. AD 145–150)</h4>
+<p>One of the most important and influential of the non-canonical writings. Composed in the mid-second century, possibly in Egypt or Syria, it presents itself as a continuation of Matthew's and Luke's infancy narratives. It tells the story of <strong>Joachim and Anne</strong> (the parents of Mary), Mary's miraculous conception, her presentation in the Temple at age 3, her selection of Joseph (an elderly widower) by lot, and her perpetual virginity in vivid detail.</p>
+<p><strong>What it adds to Matthew 2:</strong> The Magi narrative is expanded — the star is described as a brilliant cosmic event; Herod's interrogation is dramatized; the family's flight is more elaborate. Most significantly, it claims that the infant John the Baptist and his mother Elizabeth fled to the wilderness when Herod's massacre began, where Zechariah was martyred at the Temple for refusing to disclose their hiding place — a tradition preserved in some Eastern liturgies.</p>
+<p><strong>What the Catholic Church takes from it:</strong> Several traditional devotions trace to this text: the names of Mary's parents (Joachim and Anne — celebrated as saints on July 26); the tradition of Joseph as a widower with prior children (the Epiphanian view of the "brothers" of Jesus); the iconographic image of Mary's presentation in the Temple (a feast on November 21). The Church does not endorse the historical particulars but has received the broad theological vision.</p>
+<p><strong>What the Church does <em>not</em> take from it:</strong> The Protoevangelium's narrative details are not Scripture and were never read in the Latin liturgy. Pope Gelasius I's decree (c. AD 495) listed it among apocryphal texts not to be read in churches. Origen and Jerome treated it with respect but did not accept its details as historical.</p>
+</div>
+<div class="panel olive">
+<h4>2. The Infancy Gospel of Pseudo-Matthew (c. AD 600–625)</h4>
+<p>A Latin work that combines and expands the Protoevangelium of James with new material about the flight to Egypt. It became enormously influential in medieval Christianity and is the source of many beloved elements of Western nativity tradition.</p>
+<p><strong>What it adds:</strong> Pseudo-Matthew gives us the <strong>ox and the donkey at the manger</strong> (drawing on Isaiah 1:3 — "the ox knows its owner, and the donkey its master's crib") — an image that has been a staple of Christmas iconography ever since. It tells stories of the infant Jesus on the flight to Egypt: dragons bowing to him, palm trees bending down to provide dates, wild beasts becoming tame, idols falling from their pedestals when the Holy Family passed.</p>
+<p><strong>The Catholic reading:</strong> These stories are not historical, but they preserve a profound theological intuition — that the Incarnation is the moment when all creation recognizes its true Lord. The bending palm trees, the kneeling beasts, the falling idols: they dramatize the truth that Christ is Creator come to claim what is his. St. Bonaventure and St. Francis loved these stories; Francis's Christmas crèche at Greccio (1223) drew on them. They live in the liturgical hymnody of the Western Church even now.</p>
+</div>
+<div class="panel olive">
+<h4>3. The Arabic Infancy Gospel (c. 7th–8th century)</h4>
+<p>A later compilation, surviving in Arabic and Syriac, drawing on earlier sources. It contains extensive material about the Holy Family's <strong>three years in Egypt</strong> — visits to specific sites, miraculous deliverances, healings performed by the infant Christ, and the conversion of an Egyptian sorcerer.</p>
+<p><strong>What the Coptic Church preserves:</strong> The Coptic Orthodox Church of Egypt has the most elaborate Flight-to-Egypt tradition of any Christian community. They map the family's journey through approximately 25 specific sites — many of which became churches and monasteries — including Mostorod, Bilbeis, Tell Basta, Wadi El Natrun, Maadi, Old Cairo (Abu Serga), Matarya (where Mary's tree still grows), Mount Qussqam (where they reportedly stayed six months), and Asyut. The Coptic feast of the Entry of the Lord into Egypt (June 1) commemorates the arrival.</p>
+<p><strong>Catholic appreciation:</strong> The Coptic tradition is precious as the living memory of an ancient Christian community for whom Matthew 2:13–15 is not a foreign text but local history. Pope John Paul II and Pope Francis have both visited Coptic sites. Whether or not the specific sites are historically accurate, they testify to a deep, continuous Egyptian Christian sense that <em>Christ walked here</em> — an embodied veneration of the Incarnation in geography itself.</p>
+</div>
+<div class="panel olive">
+<h4>4. The Sibylline Oracles (Jewish-Christian, 2nd c. BC – 3rd c. AD)</h4>
+<p>A collection of pseudonymous prophetic poems imitating pagan Sibylline oracles, composed in stages by Jewish and then Christian authors in Egypt and elsewhere. They were astonishingly influential in late antiquity — pagan emperors, Jewish apologists, and Christian Fathers all quoted them.</p>
+<p><strong>What they offer:</strong> The Christian portions (especially Sibylline Oracle 8) describe the coming of Christ in dramatic apocalyptic language — including references to a star, a virgin birth, and the worship of the nations. Virgil's <em>Fourth Eclogue</em> — written c. 40 BC and describing the birth of a divine child who would inaugurate a new age — was read by Christians from the third century onward (Lactantius, Constantine) as an unwitting prophecy of Christ. Augustine treats this in <em>City of God</em> 10.27.</p>
+<p><strong>What it shows:</strong> The early Christians believed that God had not left the pagan world entirely without intimations of Christ. Just as the Magi read the star, so prophetic glimmers reached even pagan poets and oracles. This is the <em>praeparatio evangelica</em> — the preparation of the Gospel — that the Fathers (Justin, Clement of Alexandria) found scattered through pagan literature.</p>
+</div>
+<div class="panel olive">
+<h4>5. The Cave of Treasures (Syriac, c. 6th c.)</h4>
+<p>A Syriac Christian text that recounts salvation history from Adam to Christ. It contains an elaborate account of the Magi as descendants of Balaam — the very Mesopotamian seer who prophesied the "star out of Jacob" (Num 24:17) — passing his prophecy down through twelve generations of magi at the Persian court. When the star appears, the Magi know what it means because the prophecy has been kept alive in their priestly families.</p>
+<p><strong>The theological intuition:</strong> Even if not historical, this story expresses something profound — that pagan wisdom, when honestly preserved, can become a path of pilgrimage to Christ. The Magi are not random astrologers; they are heirs of an ancient revelation, finally walking out the implications of what their fathers were given.</p>
+</div>
+<div class="panel olive">
+<h4>6. The Letters of Ignatius of Antioch (c. AD 107)</h4>
+<p>Ignatius is technically post-apostolic but writes within living memory of the apostles — he was a disciple of John. His seven letters, written on his way to martyrdom in Rome, contain the earliest non-canonical reflection on Matthew 2 (already quoted in §14).</p>
+<p><strong>The remarkable picture they paint:</strong> A bishop on his way to death thinks constantly of the Eucharist, the unity of the Church under the bishop, the virginity of Mary, the bodily reality of Christ, and the cosmic significance of the star. Reading Ignatius is reading a man who breathed the same air as the apostles — and his letters confirm that the Church of AD 107 already held what the Catholic Church holds today.</p>
+</div>
+<div class="panel olive">
+<h4>7. The Odes of Solomon (Syriac Christian, c. AD 100–150)</h4>
+<p>A collection of 42 mystical hymns, composed in Syria in the late first or early second century. Among the earliest Christian hymnody, they sing of the Incarnation in poetic language saturated with biblical imagery. Ode 19 describes Mary's painless conception and labor; Ode 7 sings of the Word becoming flesh.</p>
+<p><strong>What it shows:</strong> The doctrines of the Incarnation, the virgin birth, and Christ's divinity were not late developments — they were being sung in the first generation after the apostles, in Syriac-speaking communities, before any council had defined them. The Odes are precious early witnesses to lex orandi, lex credendi — the law of prayer is the law of belief.</p>
+</div>
+<div class="panel olive">
+<h4>8. The Shepherd of Hermas (Rome, c. AD 140–155)</h4>
+<p>A long allegorical work containing visions, parables, and moral exhortations. So beloved was it in the early Church that several Fathers (Irenaeus, Origen, Tertullian) treated it almost as Scripture; it appears in some early canonical lists (Codex Sinaiticus includes it). Eventually the Church discerned it was a profitable devotional book but not divinely inspired.</p>
+<p><strong>What it reveals:</strong> Roman Christianity in the second century — the Church of which Joseph and Mary's spiritual descendants were members — was rich, image-laden, deeply concerned with repentance, mercy, and the moral integrity of believers. The Shepherd shows us a Christianity that has fully absorbed the Gospel narratives (including the infancy) and is living them out.</p>
+</div>
+<div class="panel olive">
+<h4>9. Catacomb Art &amp; the Magi (3rd – 4th c.)</h4>
+<p>Beyond texts, the <strong>visual record</strong> of early Christianity tells its own story. The Magi appear in <strong>some of the earliest Christian art</strong> — in the Catacomb of Priscilla in Rome (c. 230 AD), in the Catacomb of Saints Marcellinus and Peter, on the marble sarcophagus of Adelphia in Syracuse, and on countless early Christian sarcophagi. They are almost always depicted as <em>three</em> figures in Persian dress (caps, trousers), approaching Mary enthroned with the child on her lap.</p>
+<p><strong>What this shows:</strong> Within two centuries of the events, the Christian visual imagination had fixed on three Magi from Persia, presenting their gifts to Christ enthroned in his mother's arms — the standard Christian image ever since. This is not invention; this is the Church's lived memory taking visual form.</p>
+</div>
+<h3 id="didache-how-the-catholic-church-uses-non-canonical-sources">How the Catholic Church Uses Non-Canonical Sources</h3>
+<div class="panel gold">
+<p>The Catholic Church has always observed three principles in relation to non-canonical Christian texts:</p>
+<ol class="bullets">
+<li><strong>Scripture is unique.</strong> Only the 73 books of the Catholic canon (46 OT + 27 NT) are divinely inspired and binding on faith. The Church definitively settled this canon at Florence (1442) and Trent (1546), confirming what had been the consistent practice from the 4th century.</li>
+<li><strong>Tradition is wider than Scripture.</strong> The Church's Tradition includes the lex orandi (the way she prays), the apostolic faith handed down (Mary's perpetual virginity, the Trinity, etc.), and the witness of the Fathers. Some of this Tradition is preserved in writings like the early creeds, the liturgies, and the patristic commentaries — and also, partially and discriminately, in some non-canonical writings.</li>
+<li><strong>Discernment is required.</strong> The Church carefully discerns what in the non-canonical literature is consistent with apostolic faith (and may be received as devotional or theological insight) and what is not (and is rejected). Pope Gelasius's <em>Decretum Gelasianum</em> (c. 495) lists apocryphal texts that are not to be read in churches — while other writings (Didache, Shepherd, Ignatius, Clement) were treated with great respect.</li>
+</ol>
+</div>
+<p>For the Catholic reader, the non-canonical writings of the early Church are like the journals and letters of a much-loved family — not the Bible, but precious for showing how the Bible was lived, prayed, painted, and sung in the first three centuries. The Magi at the cradle of Bethlehem — three sages from the East, bearing gold and frankincense and myrrh — are remembered in catacomb fresco and Syriac hymn, in Coptic monastery and Italian sarcophagus, because the Church of the first centuries could not stop telling the story.</p>
+<p>Within a hundred years of the Resurrection, the events of Matthew 2 were already being preached in pulpits, sung in Eucharistic prayers, painted on catacomb walls, and used as ammunition against the heresies that tried to dissolve the historical reality of Christ. This chapter has never been a museum piece for the Church; it has always been a living memory.</p>
+<!-- ====== § 17 FATHERS ====== -->
+<h2 class="section" id="fathers"><span class="num">§ 17</span>Voices of the Fathers</h2>
+<div class="panel byz">
+<span class="label-tag father">c. AD 107</span>
+<h3 id="fathers-st-ignatius-of-antioch-on-the-star">St. Ignatius of Antioch — on the Star</h3>
+<div class="pullquote accent">
+        "A star shone forth in heaven above all the other stars, the light of which was inexpressible, while its newness struck men with astonishment. And all the rest of the stars, with the sun and moon, formed a chorus to this star, and its light was exceedingly great above them all. And there was agitation felt as to whence this new spectacle came, so unlike to everything else in the heavens. Hence every kind of magic was destroyed, and every bond of wickedness disappeared; ignorance was abolished, and the old kingdom of evil was overthrown, God Himself being manifested in human form."
+        <span class="cite">— Ignatius, <em>To the Ephesians</em> 19</span>
+</div>
+<p>Ignatius, writing within a generation of Matthew, treats the star as both astronomical and supernatural — and reads the entire Magi event as the overthrow of pagan astrology by the true light of Christ. This passage was extraordinarily influential in patristic interpretation.</p>
+</div>
+<div class="panel byz">
+<span class="label-tag father">c. AD 180</span>
+<h3 id="fathers-st-irenaeus-of-lyons-on-the-three-gifts">St. Irenaeus of Lyons — on the Three Gifts</h3>
+<div class="pullquote accent">
+        "They offered Him myrrh, because it was He who should die and be buried for the mortal human race; gold, because He was a King, of whose kingdom there is no end; and frankincense, because He was God, who also was made known in Judea."
+        <span class="cite">— Irenaeus, <em>Against Heresies</em> III.9.2</span>
+</div>
+<p>This threefold reading — myrrh for death, gold for kingship, frankincense for divinity — has been the standard Catholic interpretation ever since.</p>
+</div>
+<div class="panel byz">
+<span class="label-tag father">c. AD 230</span>
+<h3 id="fathers-origen-on-the-number-of-magi">Origen — on the Number of Magi</h3>
+<p>In his <em>Homily on Genesis</em> 14.3, Origen is the first to specify that there were <strong>three</strong> Magi — inferring the number from the three gifts. He also gives the symbolic reading that has shaped Christian art ever since.</p>
+<p>Origen, against the second-century pagan critic Celsus (<em>Contra Celsum</em> I.58–60), defends the historicity of the Magi narrative: the Persian magi were a known institution; their interest in foreign royal portents was documented; their journey is historically plausible. Origen is the first great Christian apologist for the chapter's historicity.</p>
+</div>
+<div class="panel byz">
+<span class="label-tag father">c. AD 390</span>
+<h3 id="fathers-st-john-chrysostom-on-why-god-used-a-star">St. John Chrysostom — on Why God Used a Star</h3>
+<div class="pullquote accent">
+        "Why then was the star shown? Was it not for the salvation of the men who studied it? For God knew that they would not have been persuaded if He had spoken in any other way. He therefore made the heavens themselves preach to them, so that He might lead them by the very things they spent their lives studying. Behold the marvelous wisdom of God — He led the Magi by the very art that was their pride."
+        <span class="cite">— Chrysostom, <em>Homily 6 on Matthew</em></span>
+</div>
+<p>Chrysostom reads the star as a gracious accommodation of God to the spiritual condition of the Magi. They were astronomers; so God spoke in the language they knew — even though astrology is, in itself, a deception. He uses their false art to draw them to the true Light. This is a model of how God meets every honest seeker where they are.</p>
+</div>
+<div class="panel byz">
+<span class="label-tag father">c. AD 400</span>
+<h3 id="fathers-st-augustine-on-the-holy-innocents">St. Augustine — on the Holy Innocents</h3>
+<div class="pullquote accent">
+        "He whom these children confessed without speaking, they followed by dying. O blessed infants! — newly come from your mothers' wombs, you have already received the palm of martyrdom. With what right would anyone celebrate the birth of Christ in the world, who would not celebrate also the birth of those innocents to the Kingdom?"
+        <span class="cite">— Augustine, <em>Sermon 373.3</em></span>
+</div>
+</div>
+<div class="panel byz">
+<span class="label-tag father">c. AD 450</span>
+<h3 id="fathers-pope-st-leo-the-great-on-the-universal-reach-of-the-epiphany">Pope St. Leo the Great — on the Universal Reach of the Epiphany</h3>
+<div class="pullquote accent">
+        "Let us, dearly beloved, recognize and adore that day in which the Maker of the universe revealed Himself to those of the nations who recognized Him through a star. Today the Magi gazed in deep wonder at what they saw: a star in the heavens, a Child on earth, a king in poverty, a God in flesh. From these signs they understood: the One they sought is the One whom they had not yet known."
+        <span class="cite">— Leo the Great, <em>Sermon 31 (On the Epiphany 1)</em></span>
+</div>
+<p>Leo preached perhaps a dozen sermons on the Epiphany; collectively they remain one of the most beautiful theological treatments of Matthew 2 in the entire Western tradition.</p>
+</div>
+<div class="panel byz">
+<span class="label-tag father">c. AD 1265</span>
+<h3 id="fathers-st-thomas-aquinas-on-josephs-obedience">St. Thomas Aquinas — on Joseph's Obedience</h3>
+<p>In the <em>Summa Theologiae</em> III, q. 36, Aquinas asks why Christ's birth was hidden from most and revealed to so few. His answer (q. 36, a. 3): God reveals the mystery to representative figures of each group — to shepherds (the simple Jews of Israel), to Magi (the wise of the Gentile nations), to Simeon and Anna (the elderly faithful of the Temple). The four groups are first-fruits of the four destinies of Christ's call.</p>
+</div>
+<!-- ====== § 18 MODERN CATHOLIC VOICES ====== -->
+<h2 class="section" id="modern"><span class="num">§ 18</span>Modern Catholic Voices</h2>
+<p class="sub">Pope Benedict XVI, the later Doctors, and modern saints on Matthew 2</p>
+<div class="panel byz">
+<span class="label-tag father">Pope Benedict XVI · 2012</span>
+<h3 id="modern-joseph-ratzinger-pope-benedict-xvi-jesus-of-nazareth-the-inf">Joseph Ratzinger / Pope Benedict XVI — <em>Jesus of Nazareth: The Infancy Narratives</em></h3>
+<p>Benedict devotes the central chapter of his Infancy volume to the Magi (chapter 4). His most striking reflection: the Magi are the first-fruits of natural religion — pagan philosophers and astronomers who, by following the dim light of natural reason and natural piety, are led to the full Light.</p>
+<div class="pullquote accent">
+        "The wise men from the East are the beginning of a procession that runs throughout history. They represent the world's universal yearning for the Savior — the religions of the world, philosophy and science, the longing of every human heart, all are gathered at Bethlehem... Yet they did not arrive on their own. They were led. The star is grace, which precedes and accompanies the soul's search for God."
+        <span class="cite">— Benedict XVI, <em>The Infancy Narratives</em>, ch. 4</span>
+</div>
+<p>On the gifts: Benedict reads the gold, frankincense, and myrrh as not just christological symbols (king, God, sufferer) but as the gifts of the world itself — material creation (gold), worship (frankincense), the bitter reality of human death (myrrh) — returned to their Creator at the cradle of his Incarnation.</p>
+</div>
+<div class="panel byz">
+<span class="label-tag father">20th c.</span>
+<h3 id="modern-caryll-houselander-the-reed-of-god-1944">Caryll Houselander — <em>The Reed of God</em> (1944)</h3>
+<p>The English Catholic mystic Caryll Houselander (1901–1954) wrote one of the most poetic 20th-century works on Marian and Christological devotion. On the Magi:</p>
+<div class="pullquote accent">
+        "The Wise Men knew the language of the heavens — and so the heavens spoke to them. They followed the only light they had been given, and it led them to the True Light. There is in this a great consolation: that whoever follows honestly the light he has been given, however dim, will at last be brought to Christ. The Magi are the patron saints of every honest seeker."
+        <span class="cite">— Caryll Houselander, <em>The Reed of God</em></span>
+</div>
+</div>
+<div class="panel byz">
+<span class="label-tag father">19th c. · Doctor of the Church</span>
+<h3 id="modern-st-therese-of-lisieux-on-the-hidden-years-at-nazareth">St. Thérèse of Lisieux — on the Hidden Years at Nazareth</h3>
+<p>Thérèse (1873–1897), the youngest Doctor of the Church, was deeply drawn to the obscurity of Christ's hidden life at Nazareth (Mt 2:23). Her "Little Way" rests on the conviction that hiddenness is not the antechamber to greatness but greatness itself.</p>
+<div class="pullquote accent">
+        "What attracts me above all else is the hidden life of our Lord at Nazareth. There he lived obedient and unknown. He chose obscurity. It is not necessary to do great works — it is necessary to be hidden in him, to love silently, to serve quietly. The thirty years at Nazareth tell us what the three years of ministry could never have told us alone: that God dwells most fully not in the spectacular but in the ordinary made luminous by love."
+        <span class="cite">— Thérèse of Lisieux, <em>Story of a Soul</em>, ch. 8 (paraphrased)</span>
+</div>
+</div>
+<div class="panel byz">
+<span class="label-tag father">St. Pope John Paul II · 1995</span>
+<h3 id="modern-st-john-paul-ii-letter-to-families-and-christmas-homilies">St. John Paul II — <em>Letter to Families</em> &amp; Christmas Homilies</h3>
+<p>John Paul II preached repeatedly on the Holy Family of Matthew 2 — exiled, persecuted, hunted by powers, sustained by quiet faith. His Christmas homilies returned again and again to the family at Nazareth as the model for all Christian families:</p>
+<div class="pullquote accent">
+        "The Holy Family knew exile. They knew flight. They knew the death of innocent children all around them while they themselves were saved. Their experience is the experience of every refugee, every persecuted family, every parent who has had to flee with a child in the night. And yet — they were the family of God himself. The Cross was already over the cradle. The mystery of the Holy Family is that God enters human suffering by enduring it, not by abolishing it."
+        <span class="cite">— John Paul II, Christmas Homily, 1979 (paraphrased)</span>
+</div>
+</div>
+<div class="panel byz">
+<span class="label-tag father">20th c.</span>
+<h3 id="modern-romano-guardini-the-lord-1937">Romano Guardini — <em>The Lord</em> (1937)</h3>
+<p>Guardini (1885–1968), the German-Italian Catholic priest and theologian, was perhaps Pope Benedict XVI's greatest influence. His meditation on the Magi:</p>
+<div class="pullquote accent">
+        "These Magi did not come to verify their hypotheses. They came to worship. The difference between the Magi and Herod is not the difference between knowledge and ignorance — Herod's scribes knew exactly where the Christ would be born and quoted Micah perfectly. The difference is what each does with what he knows. Herod's knowledge becomes a weapon; the Magi's knowledge becomes a road. The Christ-child is found only by those who, having seen, kneel."
+        <span class="cite">— Romano Guardini, <em>The Lord</em></span>
+</div>
+</div>
+<!-- ====== § 19 THE CATHOLIC COMPANION ====== -->
+<h2 class="section" id="companion"><span class="num">§ 19</span>The Catholic Companion</h2>
+<p class="sub">Memory verses · the Vulgate · Mary · the Eucharist · the Mass · music · pilgrimage</p>
+<div class="panel gold">
+<h3 id="companion-memory-verses">Memory Verses</h3>
+<p>Two verses from this chapter worth committing to heart:</p>
+<div class="pullquote">
+        "Where is he who has been born king of the Jews? For we have seen his star in the East, and have come to worship him."
+        <span class="cite">— Matthew 2:2</span>
+</div>
+<p>The Magi's question is the first question of the New Testament — and the right one. <em>Where is he?</em> The whole Gospel is the answer.</p>
+<div class="pullquote">
+        "Going into the house they saw the child with Mary his mother, and they fell down and worshiped him."
+        <span class="cite">— Matthew 2:11</span>
+</div>
+<p>The first explicit act of worship offered to Jesus in the New Testament. Notice: he is found with Mary. To find Christ is to find his Mother also.</p>
+</div>
+<div class="panel gold">
+<h3 id="companion-the-latin-vulgate">The Latin Vulgate</h3>
+<p>St. Jerome's Latin from the Vulgate, words that have echoed through Catholic worship for fifteen centuries:</p>
+<p style="font-family: 'Cinzel', serif; color: var(--cardinal); font-size: 19px; letter-spacing: 0.04em; margin: 18px 0;">"Vidimus stellam eius in oriente, et venimus adorare eum."</p>
+<p style="font-style: italic; color: var(--ink-medium);">"We have seen his star in the East, and have come to worship him." (Mt 2:2)</p>
+<p style="font-family: 'Cinzel', serif; color: var(--cardinal); font-size: 19px; letter-spacing: 0.04em; margin: 18px 0;">"Et intrantes domum invenerunt puerum cum Maria matre eius, et procidentes adoraverunt eum."</p>
+<p style="font-style: italic; color: var(--ink-medium);">"And going into the house, they found the child with Mary his mother, and falling down they worshiped him." (Mt 2:11)</p>
+<p style="font-family: 'Cinzel', serif; color: var(--cardinal); font-size: 19px; letter-spacing: 0.04em; margin: 18px 0;">"Ex Aegypto vocavi Filium meum."</p>
+<p style="font-style: italic; color: var(--ink-medium);">"Out of Egypt I called my Son." (Mt 2:15, citing Hos 11:1)</p>
+<p>The Vulgate's <em>procidentes adoraverunt eum</em> ("falling down they worshiped him") is the Latin foundation of Catholic Eucharistic adoration. To fall down before the Lord in the tabernacle is to do what the Magi did at Bethlehem.</p>
+</div>
+<div class="panel gold">
+<h3 id="companion-the-marian-thread">The Marian Thread</h3>
+<p>Matthew 2's only mention of Mary is brief but extraordinary: <em>"they saw the child with Mary his mother"</em> (Mt 2:11). The verse is foundational for Catholic Mariology.</p>
+<p><strong>Mary is where Christ is found.</strong> The Magi do not find the infant in Herod's palace (where they first sought him). They do not find him in the Temple. They find him <em>in a house, with his Mother</em>. The Catholic conviction that to seek Mary is to find Christ — and that to come to Christ is to come to him with his Mother — has its scriptural anchor here.</p>
+<p><strong>Mary as Mater Ecclesiae.</strong> The Magi represent the Gentile world coming home. They come to <em>Mary holding Christ</em> — which is the perpetual position of the Church. The Magi are the first Gentiles to enter the Church, and they enter through Mary's arms. The icon of Mary Theotokos in the Eastern Church preserves exactly this scene: Mary always holds out the Christ-child to the viewer.</p>
+<p><strong>Mary's silent witness.</strong> Mary speaks no recorded word in Matthew 2. She receives. She holds. She remembers. Luke will tell us she "kept all these things, pondering them in her heart" (Lk 2:19) — Mary's contemplative response to every event of her Son's life is the model of all Christian prayer.</p>
+</div>
+<div class="panel gold">
+<h3 id="companion-the-eucharistic-thread">The Eucharistic Thread</h3>
+<p>Matthew 2 is shot through with Eucharistic foreshadowings — visible everywhere once the Catholic reader has eyes to see:</p>
+<p><strong>Bethlehem — "house of bread."</strong> The infant who will become the Bread of Life (Jn 6:35) is born in the "house of bread." The Bread of Bethlehem is the Bread of the Altar.</p>
+<p><strong>The Magi's gifts are the gifts of the Mass.</strong> Gold = the gold of the chalice and ciborium. Frankincense = the incense used at solemn Masses and at Eucharistic adoration. Myrrh = the chrism (oil) used at consecrations and at the Sacrament of the Sick. The Eucharistic procession at every Catholic Solemnity is, in a sense, an ongoing Adoration of the Magi.</p>
+<p><strong>"Falling down they worshiped him" (2:11).</strong> The Greek <em>proskyneō</em> is the verb of divine adoration. Catholic Eucharistic adoration — kneeling before Christ truly present in the Blessed Sacrament — is the continuation of what the Magi did. The Catholic tradition holds: <em>"What the Magi adored at Bethlehem, we adore on every altar of the world."</em></p>
+<p><strong>"Out of Egypt I called my Son" (2:15).</strong> The Exodus is the Old Testament foreshadowing of the Mass. As the Hebrews were saved by the blood of the lamb on their doorposts and fed by the Bread from Heaven in the wilderness, so the Church is saved by the Blood of Christ and fed by his Body in every Eucharist.</p>
+</div>
+<div class="panel gold">
+<h3 id="companion-lectionary-and-the-liturgical-year">Lectionary &amp; the Liturgical Year</h3>
+<p>When you hear Matthew 2 in the Catholic Mass:</p>
+<ul class="bullets">
+<li><strong>Solemnity of the Epiphany of the Lord</strong> (January 6, or the nearest Sunday in many places): Mt 2:1–12. The Adoration of the Magi is THE Gospel of Epiphany. One of the great feasts of the Christian year — celebrated in the Eastern Churches as a feast of equal importance to Christmas.</li>
+<li><strong>Feast of the Holy Innocents</strong> (December 28): Mt 2:13–18. The Church remembers the first martyrs three days after Christmas.</li>
+<li><strong>Feast of the Holy Family</strong> (Sunday in the Octave of Christmas, or December 30): Mt 2:13–15, 19–23 in Year A.</li>
+<li><strong>The 2nd Sunday after Christmas</strong>: variations of Mt 2:1–12 in some lectionary cycles.</li>
+<li><strong>The Baptism of the Lord</strong> (the Sunday after Epiphany) connects to the Magi tradition: in Eastern Christianity, the Epiphany feast celebrates both the Adoration AND the Baptism as two manifestations.</li>
+</ul>
+<p>The Epiphany itself was historically a more important feast than Christmas in the Catholic East and remained so until the 4th century in the West. The Adoration of the Magi is the Church's celebration of the universal reach of the Gospel.</p>
+</div>
+<div class="panel gold">
+<h3 id="companion-liturgical-music-and-hymnody">Liturgical Music &amp; Hymnody</h3>
+<p>Matthew 2's gift to Catholic worship:</p>
+<p><strong>"We Three Kings of Orient Are"</strong> — the beloved Epiphany carol (1857) walking through gold, frankincense, and myrrh stanza by stanza. Each verse a christological meditation.</p>
+<p><strong>"Adeste Fideles"</strong> (Latin, 18th c.) / "O Come All Ye Faithful" — the great Christmas hymn calls the faithful to come like the Magi to adore the newborn King: <em>"Venite adoremus, venite adoremus, venite adoremus Dominum."</em></p>
+<p><strong>"Reges Tharsis et insulae"</strong> ("The kings of Tarshish and the isles") — the offertory chant of the Epiphany Mass in the traditional Latin rite, drawing on Psalm 72:10 (one of the prophecies fulfilled by the Magi).</p>
+<p><strong>"Videntes stellam"</strong> ("Seeing the star") — the Communion antiphon of the Epiphany Mass, quoting Mt 2:11.</p>
+<p><strong>"Coventry Carol"</strong> (15th c.) — the haunting lullaby for the Holy Innocents, originating in the Coventry mystery plays. A mother's lament for the children of Bethlehem: <em>"Lully, lulla, thou little tiny child."</em></p>
+<p><strong>The Epiphany Proclamation</strong> — chanted at the Mass of Epiphany announcing the dates of all the moveable feasts of the coming year (Easter, Ascension, Pentecost, Corpus Christi). One of the oldest and most beautiful Catholic liturgical chants.</p>
+</div>
+<div class="panel gold">
+<h3 id="companion-holy-land-today">Holy Land Today</h3>
+<p>Where the events of Matthew 2 took place — and what pilgrims can visit today:</p>
+<p><strong>Bethlehem — the Church of the Nativity &amp; the Cave of the Nativity.</strong> Built by Constantine and St. Helena in AD 326 over the cave traditionally identified as the place of Christ's birth. One of the oldest continuously-used churches in the world (saved from Persian destruction in AD 614 because of its Magi mosaic on the facade). The Grotto of the Nativity beneath the high altar is marked with a 14-point silver star. Adjacent: the Milk Grotto, where tradition says the Holy Family hid before fleeing to Egypt.</p>
+<p><strong>The Star Street, Bethlehem.</strong> The traditional route by which the Magi entered Bethlehem. Pilgrims walk it each year on the Epiphany procession.</p>
+<p><strong>Egypt — the Coptic Holy Family Trail.</strong> The Coptic Orthodox Church maps approximately 25 sites associated with the Flight to Egypt, from Pelusium (where the family entered) to Mostorod, Bilbeis, Wadi El Natrun, Maadi, Old Cairo (the Church of Abu Serga, built over the cave where tradition says they lived), Matarya (where Mary's tree still grows after 2,000 years), and Mount Qussqam (Deir el-Muharraq monastery, where tradition says they stayed six months). The whole route is recognized by the Vatican and the Coptic Patriarchate.</p>
+<p><strong>Cologne Cathedral — the Shrine of the Three Kings.</strong> The traditional relics of the Magi were brought from Constantinople to Milan and then to Cologne in 1164. The magnificent gold reliquary (1180–1225) is one of the largest medieval reliquaries in the world. Cologne Cathedral was built specifically to house these relics.</p>
+<p><strong>Sant'Apollinare Nuovo, Ravenna.</strong> The 6th-century mosaic of the Magi in Persian dress — the source-image for almost all later Western depictions. Standing before this mosaic, one stands before the Catholic imagination of Matthew 2.</p>
+</div>
+<!-- ====== § 20 SACRED ART ====== -->
+<h2 class="section" id="art"><span class="num">§ 20</span>Sacred Art Through the Ages</h2>
+<p class="sub">How the Catholic visual tradition has prayed Matthew 2</p>
+<p>No chapter of the New Testament has been painted, sculpted, and mosaicked more than Matthew 2. The Adoration of the Magi alone is the subject of more major Catholic artworks than perhaps any other event of Christ's life apart from the Crucifixion. A selection of the most important:</p>
+<p class="art-attribution">All images shown are in the public domain, downloaded from Wikimedia Commons and stored locally in the <code>images/</code> folder.</p>
+<div class="panel accent">
+<h3 id="art-the-adoration-of-the-magi">The Adoration of the Magi</h3>
+<div class="art-feature">
+<div class="art-frame">
+<img alt="Adoration of the Magi by Giotto, Scrovegni Chapel" loading="lazy" src="images/giotto-adoration-magi.jpg"/>
+</div>
+<div class="art-caption">
+<h4 class="art-title">Adoration of the Magi</h4>
+<div class="art-artist">Giotto di Bondone · 1304–1306</div>
+<div class="art-where">Scrovegni Chapel, Padua · Fresco</div>
+<p class="art-desc">Look closely at the upper left: Giotto painted the Star of Bethlehem as a long-tailed <strong>comet</strong>. He had personally observed Halley's Comet during its 1301 apparition and incorporated it into his fresco. The first naturalistic comet in Western art — and the inspiration for the European Space Agency's 1986 "Giotto" mission to Halley's Comet itself.</p>
+</div>
+</div>
+<div class="art-grid">
+<div class="art-figure">
+<div class="art-frame">
+<img alt="Adoration of the Magi by Botticelli" loading="lazy" src="images/botticelli-adoration.jpg"/>
+</div>
+<div class="art-caption">
+<h4 class="art-title">Adoration of the Magi</h4>
+<div class="art-artist">Sandro Botticelli · c. 1475</div>
+<div class="art-where">Uffizi Gallery, Florence</div>
+<p class="art-desc">Commissioned by a Medici client, the Magi are portraits of the Medici family — Cosimo as the eldest, his sons Lorenzo and Giuliano as the others. Botticelli himself stands at the right, looking out at the viewer.</p>
+</div>
+</div>
+<div class="art-figure">
+<div class="art-frame">
+<img alt="Adoration of the Magi by Gentile da Fabriano" loading="lazy" src="images/gentile-fabriano-adoration.jpg"/>
+</div>
+<div class="art-caption">
+<h4 class="art-title">Adoration of the Magi (Strozzi Altarpiece)</h4>
+<div class="art-artist">Gentile da Fabriano · 1423</div>
+<div class="art-where">Uffizi Gallery, Florence</div>
+<p class="art-desc">The high masterpiece of International Gothic. Gold leaf throughout; the Magi's vast procession winds across cities and mountains. Among the most lavish paintings of its century.</p>
+</div>
+</div>
+<div class="art-figure">
+<div class="art-frame">
+<img alt="Magi mosaic at Sant'Apollinare Nuovo, Ravenna" loading="lazy" src="images/sant-apollinare-magi.jpg"/>
+</div>
+<div class="art-caption">
+<h4 class="art-title">The Three Magi (mosaic)</h4>
+<div class="art-artist">Anonymous Byzantine Master · c. 526</div>
+<div class="art-where">Basilica of Sant'Apollinare Nuovo, Ravenna</div>
+<p class="art-desc">The Magi in flowing Persian robes and Phrygian caps, named in Latin above their figures: BALTHASSAR, MELCHIOR, GASPAR. The source-image of Western depictions of the Magi for 1500 years. Persian invaders are said to have spared the basilica in AD 614 when they recognized their own dress in the mosaic.</p>
+</div>
+</div>
+<div class="art-figure">
+<div class="art-frame">
+<img alt="Adoration of the Magi by Leonardo da Vinci" loading="lazy" src="images/leonardo-adoration.jpg"/>
+</div>
+<div class="art-caption">
+<h4 class="art-title">Adoration of the Magi</h4>
+<div class="art-artist">Leonardo da Vinci · 1481 (unfinished)</div>
+<div class="art-where">Uffizi Gallery, Florence</div>
+<p class="art-desc">Leonardo's unfinished masterpiece. The Magi at center are calm; around them, the world breaks apart in violent confusion — horses rear, soldiers fight, ruins crumble. The old order trembles before the new King.</p>
+</div>
+</div>
+</div>
+<ul class="bullets">
+<li><strong>Catacomb of Priscilla, Rome, c. AD 230</strong> — the earliest surviving Christian depiction of the Magi. Three figures in Persian dress (Phrygian caps and trousers) approach Mary enthroned with the child. The visual tradition begins here.</li>
+<li><strong>Sant'Apollinare Nuovo, Ravenna, c. AD 526</strong> — the great Byzantine mosaic of three crowned Magi in flowing Persian robes. Above them, their names appear in Latin: BALTHASSAR, MELCHIOR, GASPAR — the first surviving inscription of the traditional names. This is the source-image of all Western depictions of the Magi.</li>
+<li><strong>Giotto di Bondone, <em>Adoration of the Magi</em>, c. 1305</strong> (Scrovegni Chapel, Padua) — the famous fresco in which Giotto painted the Star of Bethlehem as a long-tailed comet. Giotto had personally observed Halley's Comet in 1301, and he painted his Star with its tail trailing across the sky. The first naturalistic comet in Western art — and the inspiration for the European Space Agency's "Giotto" mission to Halley's Comet in 1986.</li>
+<li><strong>Gentile da Fabriano, <em>Adoration of the Magi</em>, 1423</strong> (Uffizi, Florence) — the high masterpiece of International Gothic. Gold leaf throughout; the Magi procession winds across a landscape of cities, mountains, and the manger at Bethlehem. A vast Catholic procession compressed into a single panel.</li>
+<li><strong>Sandro Botticelli, <em>Adoration of the Magi</em>, c. 1475</strong> (Uffizi) — commissioned by the Medici, this Adoration includes portraits of the Medici family members (Cosimo, Lorenzo, Giuliano) as the kings — and Botticelli himself in the lower right. The Church-as-family pictured visually.</li>
+<li><strong>Leonardo da Vinci, <em>Adoration of the Magi</em>, 1481</strong> (Uffizi) — unfinished, but one of Leonardo's most important works. The Magi at the center are calm; around them, the world breaks apart in confusion — horses rear, soldiers fight, ruins crumble. The old order trembles before the new King.</li>
+<li><strong>Albrecht Dürer, <em>Adoration of the Magi</em>, 1504</strong> (Uffizi) — the great German Renaissance master self-portraits one of the Magi (the central one, Balthazar). Northern attention to detail and theological humility.</li>
+<li><strong>El Greco, <em>Adoration of the Magi</em>, c. 1568</strong> (Museo Soumaya, Mexico City) — El Greco's mannerist treatment with the dramatic elongation of the figures and the visionary palette.</li>
+<li><strong>Peter Paul Rubens, <em>Adoration of the Magi</em>, 1624–1626</strong> (Prado, Madrid) — Baroque exuberance. The Magi nearly burst out of the frame with movement and color. Counter-Reformation Catholic confidence made visible.</li>
+</ul>
+</div>
+<div class="panel accent">
+<h3 id="art-the-flight-to-egypt">The Flight to Egypt</h3>
+<div class="art-feature">
+<div class="art-frame">
+<img alt="Rest on the Flight into Egypt by Caravaggio" loading="lazy" src="images/caravaggio-rest-flight.jpg"/>
+</div>
+<div class="art-caption">
+<h4 class="art-title">Rest on the Flight into Egypt</h4>
+<div class="art-artist">Caravaggio (Michelangelo Merisi) · c. 1597</div>
+<div class="art-where">Galleria Doria Pamphilj, Rome · Oil on canvas</div>
+<p class="art-desc">Perhaps the most tender depiction of the Holy Family in Western art. An angel plays the violin while Joseph holds the music; Mary, exhausted, has fallen asleep with the infant Christ in her arms. The score Joseph holds is real — a Marian motet by Noël Bauldewijn. Caravaggio shows us the Flight to Egypt as a real journey of real people, sustained by quiet heavenly company.</p>
+</div>
+</div>
+<ul class="bullets">
+<li><strong>Caravaggio, <em>Rest on the Flight into Egypt</em>, c. 1597</strong> (Galleria Doria Pamphilj, Rome) — perhaps the most tender depiction in Western art. An angel plays the violin while Joseph holds the music; Mary, exhausted, has fallen asleep with the child. The score is real Marian motet music. Caravaggio shows us that the Flight to Egypt was a real journey of real people, sustained by quiet heavenly company.</li>
+<li><strong>Bartolomé Esteban Murillo, <em>The Flight into Egypt</em>, 1647–1650</strong> (Detroit Institute of Arts) — Spanish Catholic devotion at its tenderest. Joseph leads the donkey carrying Mary and the child through dawn light.</li>
+<li><strong>Giovanni Battista Tiepolo, <em>Flight into Egypt</em>, 18th c.</strong> — Tiepolo painted multiple versions of this subject. Light, movement, and rococo grace.</li>
+<li><strong>Joachim Patinir, <em>Rest on the Flight into Egypt</em>, c. 1518</strong> (Prado) — the great Flemish landscape painter sets the Holy Family in an immense, almost mystical landscape. The world's vastness and the family's smallness.</li>
+</ul>
+</div>
+<div class="panel accent">
+<h3 id="art-the-massacre-of-the-innocents">The Massacre of the Innocents</h3>
+<div class="art-feature">
+<div class="art-frame">
+<img alt="Massacre of the Innocents by Pieter Bruegel the Elder" loading="lazy" src="images/bruegel-massacre.jpg"/>
+</div>
+<div class="art-caption">
+<h4 class="art-title">The Massacre of the Innocents</h4>
+<div class="art-artist">Pieter Bruegel the Elder · c. 1565</div>
+<div class="art-where">Royal Collection, Windsor Castle</div>
+<p class="art-desc">Bruegel relocates the scene to a snow-covered Flemish village under Spanish military occupation. The terror of Herod's soldiers becomes the terror of the Duke of Alba's troops in the Netherlands. Sacred art as political theology — the saints of Bethlehem are the martyrs of every age.</p>
+</div>
+</div>
+<p>One of the most difficult subjects in Christian art — and one to which the great masters have returned because it cannot be looked away from:</p>
+<ul class="bullets">
+<li><strong>Pieter Bruegel the Elder, <em>Massacre of the Innocents</em>, c. 1565</strong> (Royal Collection, Windsor) — Bruegel relocates the scene to a snow-covered Flemish village under Spanish military occupation. The terror of Herod's soldiers becomes the terror of the Duke of Alba's troops in the Netherlands. Sacred art as political theology.</li>
+<li><strong>Peter Paul Rubens, <em>Massacre of the Innocents</em>, c. 1611</strong> (Art Gallery of Ontario, Toronto — and a second version in the Alte Pinakothek, Munich) — Rubens's most violent painting. Sold at auction for £49.5 million in 2002, then the highest price ever paid for an Old Master.</li>
+<li><strong>Guido Reni, <em>Massacre of the Innocents</em>, 1611</strong> (Pinacoteca, Bologna) — Reni's Bolognese baroque treatment. The mothers' faces lifted to heaven in lament.</li>
+<li><strong>Nicolas Poussin, <em>The Massacre of the Innocents</em>, c. 1628</strong> (Musée Condé, Chantilly) — French classical restraint. A mother screams; the soldier raises his sword. Picasso said Poussin's painting was one of his sources for <em>Guernica</em>.</li>
+</ul>
+</div>
+<div class="panel accent">
+<h3 id="art-the-holy-family-at-nazareth-the-hidden-years">The Holy Family at Nazareth (the Hidden Years)</h3>
+<div class="art-grid">
+<div class="art-figure">
+<div class="art-frame">
+<img alt="St Joseph the Carpenter by Georges de La Tour" loading="lazy" src="images/la-tour-joseph-carpenter.jpg"/>
+</div>
+<div class="art-caption">
+<h4 class="art-title">Saint Joseph the Carpenter</h4>
+<div class="art-artist">Georges de La Tour · c. 1642</div>
+<div class="art-where">Louvre Museum, Paris</div>
+<p class="art-desc">The boy Jesus holds a candle while Joseph drills a piece of wood. La Tour's signature use of light: the boy is the Light by which the carpenter sees. The wood being drilled prefigures the Cross — already in the workshop, already in the child's hand.</p>
+</div>
+</div>
+<div class="art-figure">
+<div class="art-frame">
+<img alt="Christ in the House of His Parents by Millais" loading="lazy" src="images/millais-christ-house.jpg"/>
+</div>
+<div class="art-caption">
+<h4 class="art-title">Christ in the House of His Parents</h4>
+<div class="art-artist">John Everett Millais · 1849–1850</div>
+<div class="art-where">Tate Britain, London</div>
+<p class="art-desc">The Pre-Raphaelite masterpiece. Every object in the carpenter's shop foreshadows the Passion: the cut on the boy's palm, the blood dripping onto his foot, the nails in Joseph's bench, the wooden cross on the wall. Controversial when first exhibited (Charles Dickens hated it); now a treasured Christian work of the 19th century.</p>
+</div>
+</div>
+</div>
+<ul class="bullets">
+<li><strong>Georges de La Tour, <em>St. Joseph the Carpenter</em>, c. 1640</strong> (Louvre) — the boy Jesus holds a candle while Joseph works at the lathe. La Tour's exquisite use of light: the boy is the Light by which the carpenter sees.</li>
+<li><strong>John Everett Millais, <em>Christ in the House of His Parents</em>, 1849–1850</strong> (Tate Britain, London) — the Pre-Raphaelite masterpiece. Every object in the carpenter's shop foreshadows the Passion. Controversial when first exhibited (Charles Dickens hated it); now recognized as one of the great Christian works of the 19th century.</li>
+</ul>
+</div>
+<p style="font-style: italic; color: var(--ink-medium); margin-top: 22px;">Standing before any of these works in a museum or church, one is standing inside the Church's two-thousand-year contemplation of Matthew 2. The Catholic visual tradition is not commentary on Scripture; it is Scripture preached in another language.</p>
+<!-- ====== § 21 REFLECTION ====== -->
+<h2 class="section" id="reflection"><span class="num">§ 21</span>Reflection &amp; Discussion</h2>
+<div class="discussion">
+<h3 id="reflection-for-meditation">For meditation</h3>
+<ol>
+<li>The Magi traveled hundreds of miles, at great cost and danger, on the strength of a single sign in the heavens. What is God asking you to follow with that kind of trust?</li>
+<li>Herod's first response to news of the Messiah is fear and rage. What in your own heart fears Christ's reign — what part of you would prefer to be the king of your own life?</li>
+<li>Joseph speaks no word in any Gospel — but he obeys at every step. What would a season of "Joseph silence" look like for you: a season of acting on God's word rather than discussing it?</li>
+<li>Mary loses a child in every village she touches: the children of Bethlehem die in her son's place. What does it mean to you that the Gospel begins with grief — that the Incarnation is from the start written in tears?</li>
+<li>Christ spent thirty years in obscurity in Nazareth before three years of public ministry. What is the spiritual value of hidden, unrecognized years in your own life?</li>
+<li>The Magi offered the best they had — and the gifts pointed beyond themselves to the king, the God, and the suffering Lamb. What is the "gold, frankincense, and myrrh" of your own life that God is asking you to bring?</li>
+</ol>
+</div>
+<div class="discussion">
+<h3 id="reflection-for-deeper-study">For deeper study</h3>
+<ol>
+<li>Read Exodus 1–4 and Matthew 2 side by side. Mark the parallels between Moses' infancy and Christ's infancy. Why does Matthew want you to see the connection?</li>
+<li>Read Numbers 22–24 (the Balaam cycle). How does Balaam's "star out of Jacob" relate to the Magi's star? What does it mean that a pagan seer prophesied the Messiah a thousand years before he came?</li>
+<li>Read Isaiah 60. How many of its details are fulfilled in Matthew 2? What is still pointing forward to the consummation of the Kingdom?</li>
+<li>Read St. Leo the Great's Sermons on the Epiphany (esp. Sermons 31–38). How does Leo unfold the meaning of the Magi's visit for the universal Church?</li>
+<li>Read CCC 528–530 carefully. How does the Catechism integrate the Epiphany, the flight, and the massacre into a single theological vision?</li>
+<li>Compare the genealogies of Matthew 1 and Luke 3:23–38. Both Gospels insist on the Davidic descent — but each in its own way. What does each Gospel emphasize?</li>
+</ol>
+</div>
+<div class="ch-footer">
+<div class="nav-buttons">
+<a class="nav-button" href="matthew-01.html">
+<span class="small">← Previous</span>
+<span class="title">Chapter 1: Genealogy &amp; Birth</span>
+</a>
+<a class="nav-button" href="matthew-03.html">
+<span class="small">Next chapter</span>
+<span class="title">Ch. 3: John the Baptist &amp; the Baptism →</span>
+</a>
+</div>
+<p class="closing">"We have seen his star in the East, and have come to worship him." — Mt 2:2</p></div></main></div>
+<script src="reader.js" defer></script>
+<script src="readability.js" defer></script>
+</body></html>

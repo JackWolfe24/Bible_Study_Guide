@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Glossary of Theological Terms | Study Companion</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Noto+Serif+Hebrew:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="basilica.css" rel="stylesheet"/>
+<style>
+  .alphabet-nav {
+    text-align: center;
+    margin: 30px 0;
+    padding: 14px 0;
+    background: var(--marble);
+    border-top: 2px solid var(--gold);
+    border-bottom: 2px solid var(--gold);
+    font-family: 'Cinzel', serif;
+    font-size: 16px;
+    letter-spacing: 0.12em;
+    box-shadow: 0 2px 6px var(--stone-shadow);
+  }
+  .alphabet-nav a {
+    display: inline-block;
+    margin: 0 6px;
+    padding: 4px 10px;
+    color: var(--cardinal);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: all 0.2s;
+    font-weight: 600;
+  }
+  .alphabet-nav a:hover {
+    border-bottom-color: var(--gold);
+    color: var(--cardinal-bright);
+  }
+  .glossary-section {
+    margin: 40px 0;
+  }
+  .glossary-section h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 60px;
+    color: var(--gold);
+    margin: 0 0 6px;
+    line-height: 1;
+    border-bottom: 3px solid var(--gold);
+    padding-bottom: 8px;
+  }
+  details.term {
+    margin: 12px 0;
+    padding: 0;
+    background: var(--marble);
+    border: 1px solid var(--rule-soft);
+    border-left: 4px solid var(--gold);
+    border-radius: 0 3px 3px 0;
+    box-shadow: 0 1px 3px var(--stone-shadow);
+    overflow: hidden;
+    transition: box-shadow 0.18s ease;
+  }
+  details.term[open] {
+    box-shadow: 0 4px 12px var(--stone-shadow);
+    border-left-color: var(--cardinal);
+  }
+  details.term summary {
+    cursor: pointer;
+    padding: 16px 48px 16px 22px;
+    position: relative;
+    list-style: none;
+    transition: background 0.15s ease;
+  }
+  details.term summary::-webkit-details-marker { display: none; }
+  details.term summary::marker { content: ''; }
+  details.term summary:hover { background: var(--gold-faint); }
+  details.term summary::after {
+    content: "▾";
+    position: absolute;
+    right: 20px;
+    top: 22px;
+    color: var(--gold);
+    font-size: 16px;
+    transform: rotate(-90deg);
+    transition: transform 0.2s ease, color 0.2s ease;
+    pointer-events: none;
+  }
+  details.term[open] summary::after {
+    transform: rotate(0deg);
+    color: var(--cardinal);
+  }
+  details.term .body {
+    padding: 4px 22px 6px 22px;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    animation: termFadeIn 0.2s ease;
+  }
+  details.term .body p { margin: 0 0 8px; }
+  details.term .body p:last-child { margin-bottom: 0; }
+  details.term .seealso {
+    padding: 6px 22px 16px 22px;
+    font-size: 14px;
+    font-style: italic;
+    color: var(--ink-light);
+  }
+  details.term .seealso strong {
+    font-family: 'Cinzel', serif;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+    font-style: normal;
+    margin-right: 6px;
+  }
+  details.term .seealso a {
+    color: var(--cardinal);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--cardinal-soft);
+  }
+  @keyframes termFadeIn {
+    from { opacity: 0; transform: translateY(-2px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  details.term .headword {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 22px;
+    color: var(--cardinal);
+    margin: 0 0 4px;
+    line-height: 1.2;
+    display: inline-block;
+    margin-right: 12px;
+  }
+  details.term .headword .greek-form {
+    font-style: italic;
+    color: var(--cardinal);
+    margin-left: 6px;
+  }
+  details.term .headword .heb-form {
+    font-family: 'Noto Serif Hebrew', serif;
+    color: var(--gold-deep);
+    margin-left: 6px;
+  }
+  details.term .translit {
+    font-style: italic;
+    color: var(--ink-medium);
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  details.term .category {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 9px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    background: var(--gold-pale);
+    color: var(--gold-deep);
+    border-radius: 1px;
+    margin-bottom: 0;
+    font-weight: 700;
+    vertical-align: middle;
+  }
+
+  /* Expand/Collapse all controls */
+  .glossary-controls {
+    text-align: center;
+    margin: 18px 0 22px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .glossary-control-btn {
+    background: var(--marble);
+    border: 1.5px solid var(--gold);
+    color: var(--cardinal);
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+  .glossary-control-btn:hover {
+    background: var(--gold-faint);
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px var(--stone-shadow);
+  }
+</style>
+</head>
+<body>
+<div class="inscription-banner">VERBVM · DOMINI · MANET · IN · AETERNVM</div>
+<nav class="breadcrumb">
+<div class="inner">
+<span><a href="index.html">New Testament</a> <span class="sep">›</span> Glossary of Theological Terms</span>
+<span class="ch-nav">Greek · Hebrew · Latin · English</span>
+</div>
+</nav>
+<div class="container">
+<header class="hero">
+<div class="ornament">✠   ❦   ✠</div>
+<h1 class="title">
+      Glossary of Theological Terms
+      <span class="small">A Companion Reference for the Whole Study</span>
+</h1>
+<p class="subtitle">Greek and Hebrew words, Catholic doctrinal terms, and Latin phrases used throughout the study guide — with brief definitions, cross-references, and origins.</p>
+<p class="latin">— Verbum Domini manet in aeternum —</p>
+</header>
+<div class="alphabet-nav">
+<a href="#A">A</a><a href="#C">C</a><a href="#D">D</a><a href="#E">E</a><a href="#G">G</a><a href="#H">H</a><a href="#I">I</a><a href="#K">K</a><a href="#L">L</a><a href="#M">M</a><a href="#N">N</a><a href="#P">P</a><a href="#R">R</a><a href="#S">S</a><a href="#T">T</a><a href="#V">V</a>
+</div>
+
+<div class="glossary-controls">
+  <button class="glossary-control-btn" id="expand-all">+ Expand all</button>
+  <button class="glossary-control-btn" id="collapse-all">− Collapse all</button>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const expand = document.getElementById('expand-all');
+  const collapse = document.getElementById('collapse-all');
+  if (expand) {
+    expand.addEventListener('click', function() {
+      document.querySelectorAll('details.term').forEach(d => d.open = true);
+    });
+  }
+  if (collapse) {
+    collapse.addEventListener('click', function() {
+      document.querySelectorAll('details.term').forEach(d => d.open = false);
+    });
+  }
+  // If page is loaded with a hash to a term, open that term automatically
+  if (window.location.hash) {
+    const target = document.querySelector(window.location.hash);
+    if (target && target.tagName === 'DETAILS' && target.classList.contains('term')) {
+      target.open = true;
+    } else if (target) {
+      // If the hash is a letter section, leave terms closed
+    }
+  }
+});
+</script>
+<!-- ====== A ====== -->
+<div class="glossary-section" id="A">
+<h2>A</h2>
+<details class="term"><summary><div class="headword">Adoptionism</div><span class="category">Heresy</span></summary>
+
+
+<div class="body">
+<p>The error that Jesus was an ordinary, virtuous man whom God <em>adopted</em> as his Son at his baptism (or at his resurrection) — that he became divine by promotion, not by eternal nature. Held by the Ebionites (1st–4th c.) and later by Paul of Samosata (condemned at Antioch, 268).</p>
+<p>Condemned definitively at the Council of Nicaea (325), which defined the Son as "begotten, not made, consubstantial with the Father."</p>
+</div>
+<div class="seealso"><strong>See:</strong> <a href="matthew-02.html#heresies">Mt 2 Heresies</a> · Nicaea</div>
+</details>
+<details class="term"><summary><div class="headword">Aeiparthenos <span class="greek-form">ἀειπάρθενος</span></div><div class="translit">aei-parthenos · "ever-virgin"</div><span class="category">Mariology · Greek</span></summary>
+
+
+
+<div class="body">
+<p>The Greek term for Mary's perpetual virginity — before, during, and after the birth of Christ. Defined doctrinally at the Lateran Synod (649) and affirmed by the entire patristic tradition.</p>
+</div>
+<div class="seealso"><strong>See:</strong> <a href="matthew-01.html#joseph">Mt 1:25</a> · CCC 499–501</div>
+</details>
+<details class="term"><summary><div class="headword">Apocrypha</div><span class="category">Canon</span></summary>
+
+
+<div class="body">
+<p>Texts excluded from the inspired canon of Scripture but sometimes preserved as valuable historical or devotional reading. Catholic usage distinguishes <em>deuterocanonical books</em> (which Catholics accept as Scripture; Protestants call them "Apocrypha") from <em>true apocrypha</em> (texts no Christian tradition accepts as Scripture, e.g., the Gospel of Thomas, Protoevangelium of James).</p>
+</div>
+</details>
+</div>
+<!-- ====== C ====== -->
+<div class="glossary-section" id="C">
+<h2>C</h2>
+<details class="term"><summary><div class="headword">CCC</div><span class="category">Catholic Reference</span></summary>
+
+
+<div class="body">
+<p>The <em>Catechism of the Catholic Church</em>, promulgated by Pope John Paul II in 1992 (Latin definitive edition 1997). The authoritative compendium of Catholic doctrine. References throughout this study cite the paragraph number (e.g., "CCC 528").</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Christos <span class="greek-form">Χριστός</span></div><div class="translit">Christos · "Anointed One"</div><span class="category">Christology · Greek</span></summary>
+
+
+
+<div class="body">
+<p>The Greek translation of Hebrew <em>Mashiach</em> ("Messiah"). In Israel, kings, priests, and prophets were anointed with oil as a sign of consecration. The Christ is the one who fulfills all three offices.</p>
+</div>
+<div class="seealso"><strong>See:</strong> <a href="matthew-01.html#greek">Mt 1 Greek studies</a> · CCC 436</div>
+</details>
+</div>
+<!-- ====== D ====== -->
+<div class="glossary-section" id="D">
+<h2>D</h2>
+<details class="term"><summary><div class="headword">Dei Verbum</div><span class="category">Vatican II Document</span></summary>
+
+
+<div class="body">
+<p>The Dogmatic Constitution on Divine Revelation of the Second Vatican Council (1965). The definitive modern Catholic teaching on the relationship between Scripture, Tradition, and the Magisterium, and on the inspiration and inerrancy of Scripture.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Didache</div><span class="category">Early Church</span></summary>
+
+
+<div class="body">
+<p>"The Teaching of the Twelve Apostles." The oldest surviving Christian writing outside the New Testament (c. AD 50–100). Contains the earliest non-biblical reference to baptism in the name of the Trinity (echoing Mt 28:19) and the earliest version of the Our Father (echoing Mt 6:9–13).</p>
+</div>
+<div class="seealso"><strong>See:</strong> <a href="matthew-01.html#didache">Mt 1 Didache section</a></div>
+</details>
+<details class="term"><summary><div class="headword">Docetism</div><span class="category">Heresy</span></summary>
+
+
+<div class="body">
+<p>From Greek <em>dokeō</em>, "to seem." The early heresy that Christ only <em>appeared</em> to have a body and only <em>seemed</em> to suffer. Refuted by St. Ignatius of Antioch (c. 107), condemned at the Council of Chalcedon (451).</p>
+</div>
+<div class="seealso"><strong>See:</strong> <a href="matthew-02.html#heresies">Mt 2 Heresies</a></div>
+</details>
+<details class="term"><summary><div class="headword">Dulia</div><span class="category">Catholic Doctrine</span></summary>
+
+
+<div class="body">
+<p>The honor or veneration given to saints (distinct from <em>latria</em>, the worship due to God alone, and <em>hyperdulia</em>, the higher honor given to Mary). Catholic veneration of saints is dulia, not worship.</p>
+</div>
+</details>
+</div>
+<!-- ====== E ====== -->
+<div class="glossary-section" id="E">
+<h2>E</h2>
+<details class="term"><summary><div class="headword">Ekklēsia <span class="greek-form">ἐκκλησία</span></div><div class="translit">ekklēsia · "called out, assembly"</div><span class="category">Ecclesiology · Greek</span></summary>
+
+
+
+<div class="body">
+<p>The Greek word for "Church." Used by Matthew alone among the four Gospels (Mt 16:18; 18:17). Means literally "those called out" — the community of those whom God has summoned to himself.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Emmanuel <span class="heb-form">עִמָּנוּ אֵל</span></div><div class="translit">'Immanu El · "God with us"</div><span class="category">Christology · Hebrew</span></summary>
+
+
+
+<div class="body">
+<p>The prophetic name of the Messiah from Isaiah 7:14, applied to Christ in Matthew 1:23. The whole Gospel of Matthew is bracketed by this title: it opens with "God with us" (1:23) and closes with "I am with you always" (28:20).</p>
+</div>
+<div class="seealso"><strong>See:</strong> <a href="matthew-01.html#greek">Mt 1:23</a></div>
+</details>
+<details class="term"><summary><div class="headword">Epiphany</div><span class="category">Liturgy</span></summary>
+
+
+<div class="body">
+<p>From Greek <em>epiphaneia</em>, "manifestation." The feast (January 6) celebrating Christ's manifestation to the Gentile world. In Catholic tradition, three manifestations are celebrated: to the Magi (Mt 2), at the Baptism (Mt 3), and at Cana (Jn 2).</p>
+</div>
+</details>
+</div>
+<!-- ====== G ====== -->
+<div class="glossary-section" id="G">
+<h2>G</h2>
+<details class="term"><summary><div class="headword">Gematria</div><span class="category">Hebrew Tradition</span></summary>
+
+
+<div class="body">
+<p>A Jewish interpretive method assigning numerical values to Hebrew letters and finding theological meaning in the resulting numbers. The 14-14-14 structure of Matthew's genealogy plays on the gematria of David's name (D-V-D = 4+6+4 = 14).</p>
+</div>
+<div class="seealso"><strong>See:</strong> <a href="matthew-01.html#genealogy">Mt 1 Genealogy</a></div>
+</details>
+<details class="term"><summary><div class="headword">Genesis <span class="greek-form">γένεσις</span></div><div class="translit">genesis · "origin, birth, generation"</div><span class="category">Greek</span></summary>
+
+
+
+<div class="body">
+<p>The Greek word that opens Matthew's Gospel ("the book of the <em>geneseōs</em> of Jesus Christ") and that also titles the first book of the Bible. Matthew's deliberate echo: Christ is the New Genesis, the New Creation.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Gnosticism</div><span class="category">Heresy</span></summary>
+
+
+<div class="body">
+<p>A constellation of 2nd–3rd-century mystical-dualist movements teaching that matter is evil, that salvation comes through secret <em>knowledge</em> (gnōsis), and that Christ only appeared to take flesh. Refuted extensively by St. Irenaeus (<em>Adversus Haereses</em>, c. 180).</p>
+</div>
+</details>
+</div>
+<!-- ====== H ====== -->
+<div class="glossary-section" id="H">
+<h2>H</h2>
+<details class="term"><summary><div class="headword">Hyperdulia</div><span class="category">Mariology</span></summary>
+
+
+<div class="body">
+<p>The special veneration given to Mary, higher than the <em>dulia</em> given to other saints but distinct from the <em>latria</em> (worship) reserved to God alone. Catholic theology distinguishes carefully among these three.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Hypostatic Union</div><span class="category">Christology</span></summary>
+
+
+<div class="body">
+<p>The doctrine that Christ has two natures — divine and human — united in one Person (one <em>hypostasis</em>) without confusion, change, division, or separation. Defined at the Council of Chalcedon (AD 451).</p>
+</div>
+</details>
+</div>
+<!-- ====== I ====== -->
+<div class="glossary-section" id="I">
+<h2>I</h2>
+<details class="term"><summary><div class="headword">Iēsous <span class="greek-form">Ἰησοῦς</span></div><div class="translit">Iēsous (Yeshua) · "Yahweh saves"</div><span class="category">Christology · Greek/Hebrew</span></summary>
+
+
+
+<div class="body">
+<p>The Greek form of Hebrew <em>Yeshua</em> (later form of <em>Yehoshua</em>, "Joshua"). The name itself preserves the divine name and the verb "to save." Matthew 1:21: "you shall call his name Jesus, <em>for he will save</em> his people from their sins."</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Inerrancy</div><span class="category">Catholic Doctrine</span></summary>
+
+
+<div class="body">
+<p>The doctrine that the books of Sacred Scripture, having God as their author through inspiration, teach faithfully and without error the truth that God wanted recorded for our salvation (<em>Dei Verbum</em> 11).</p>
+</div>
+</details>
+</div>
+<!-- ====== K ====== -->
+<div class="glossary-section" id="K">
+<h2>K</h2>
+<details class="term"><summary><div class="headword">Kiddushin <span class="heb-form">קידושין</span></div><div class="translit">kiddushin · "betrothal, sanctification"</div><span class="category">Jewish Custom · Hebrew</span></summary>
+
+
+
+<div class="body">
+<p>The first stage of Jewish marriage — a legally binding contract that made the bride a "wife" though the couple did not yet live together. Mary and Joseph were in this stage when she was found with child (Mt 1:18).</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Koine <span class="greek-form">Κοινή</span></div><div class="translit">Koinē · "common"</div><span class="category">Greek</span></summary>
+
+
+
+<div class="body">
+<p>The common Greek dialect of the eastern Mediterranean from Alexander the Great (c. 330 BC) through the Byzantine era. The language of the New Testament and the Septuagint.</p>
+</div>
+</details>
+</div>
+<!-- ====== L ====== -->
+<div class="glossary-section" id="L">
+<h2>L</h2>
+<details class="term"><summary><div class="headword">Latria</div><span class="category">Worship</span></summary>
+
+
+<div class="body">
+<p>The Greek/Latin term for the worship reserved to God alone. Distinguished from <em>dulia</em> (veneration of saints) and <em>hyperdulia</em> (special veneration of Mary).</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Lectio Divina</div><span class="category">Spirituality · Latin</span></summary>
+
+
+<div class="body">
+<p>"Sacred reading." The ancient monastic practice of slow, prayerful, meditative reading of Scripture in four stages: <em>lectio</em> (reading), <em>meditatio</em> (meditating), <em>oratio</em> (praying), <em>contemplatio</em> (contemplating).</p>
+</div>
+</details>
+</div>
+<!-- ====== M ====== -->
+<div class="glossary-section" id="M">
+<h2>M</h2>
+<details class="term"><summary><div class="headword">Magisterium</div><span class="category">Catholic Doctrine</span></summary>
+
+
+<div class="body">
+<p>The teaching authority of the Catholic Church, exercised by the Pope and the bishops in communion with him. Together with Sacred Scripture and Sacred Tradition, the Magisterium forms the rule of faith.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Magoi <span class="greek-form">μάγοι</span></div><div class="translit">magoi (sing. magos) · "wise men"</div><span class="category">Greek · Mt 2</span></summary>
+
+
+
+<div class="body">
+<p>The Greek word for the priestly caste of the Medo-Persian (Zoroastrian) religion — astronomers, astrologers, and royal counselors. The Magi of Matthew 2 are likely Persian or Babylonian sages who interpreted the Star.</p>
+</div>
+<div class="seealso"><strong>See:</strong> <a href="matthew-02.html#magi">Mt 2 The Magi</a></div>
+</details>
+<details class="term"><summary><div class="headword">Marcionism</div><span class="category">Heresy</span></summary>
+
+
+<div class="body">
+<p>The 2nd-century heresy of Marcion of Sinope, which rejected the Old Testament and most of the New, claiming the OT God was a different (and lesser) deity from the NT God of Jesus. Excommunicated from the Church at Rome, c. AD 144.</p>
+</div>
+</details>
+</div>
+<!-- ====== N ====== -->
+<div class="glossary-section" id="N">
+<h2>N</h2>
+<details class="term"><summary><div class="headword">Netzer <span class="heb-form">נֵצֶר</span></div><div class="translit">netzer · "branch, shoot"</div><span class="category">Hebrew · Mt 2:23</span></summary>
+
+
+
+<div class="body">
+<p>The Hebrew word in Isaiah 11:1's prophecy of the "branch from the stump of Jesse." The same root underlies "Nazareth" (<em>Natzrat</em>) and "Christian" (<em>Notzri</em> in modern Hebrew). Matthew 2:23's enigmatic "He shall be called a Nazarene" likely puns on this messianic Branch prophecy.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Nestorianism</div><span class="category">Heresy</span></summary>
+
+
+<div class="body">
+<p>The 5th-century heresy of Nestorius, Patriarch of Constantinople, which separated Christ's two natures into two persons and refused to call Mary <em>Theotokos</em>. Condemned at the Council of Ephesus (AD 431).</p>
+</div>
+</details>
+</div>
+<!-- ====== P ====== -->
+<div class="glossary-section" id="P">
+<h2>P</h2>
+<details class="term"><summary><div class="headword">Parthenos <span class="greek-form">παρθένος</span></div><div class="translit">parthenos · "virgin"</div><span class="category">Greek · Mt 1:23</span></summary>
+
+
+
+<div class="body">
+<p>The Greek word for "virgin" used by the Septuagint translators (c. 250 BC) to render Hebrew <em>almah</em> in Isaiah 7:14, and by Matthew in his citation of that prophecy (1:23).</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Plenior Sensus</div><span class="category">Hermeneutics · Latin</span></summary>
+
+
+<div class="body">
+<p>"Fuller sense." The Catholic principle that Scripture, having the Holy Spirit as its primary Author, holds meaning beyond what the human author consciously intended — meaning that the Church, guided by the Spirit, unfolds over time. The application of Isaiah 7:14 to Mary is a classic example.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Proskyneō <span class="greek-form">προσκυνέω</span></div><div class="translit">proskyneō · "to prostrate, worship"</div><span class="category">Greek · Mt 2:11</span></summary>
+
+
+
+<div class="body">
+<p>Literally "to fall down before." The Greek verb for divine worship — used three times in Matthew 2 alone of the Magi's response to the infant Christ. By using this verb without qualification, Matthew implies Christ's divinity.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Prōtotokos <span class="greek-form">πρωτότοκος</span></div><div class="translit">prōtotokos · "firstborn"</div><span class="category">Greek</span></summary>
+
+
+
+<div class="body">
+<p>A legal and cultic category in Hebrew law (Ex 13:2) — the one who "opens the womb" and bears legal privileges. Does not require subsequent children. An only child is "firstborn."</p>
+</div>
+</details>
+</div>
+<!-- ====== R ====== -->
+<div class="glossary-section" id="R">
+<h2>R</h2>
+<details class="term"><summary><div class="headword">Recapitulation</div><span class="category">Patristic Doctrine</span></summary>
+
+
+<div class="body">
+<p>From Latin <em>recapitulatio</em>, the doctrine (most fully developed by St. Irenaeus) that Christ "re-heads" the human story — going through every stage of humanity's history and getting right what Adam (and Israel) got wrong. Matthew's recasting of the Exodus in Christ's flight to Egypt is a recapitulation.</p>
+</div>
+</details>
+</div>
+<!-- ====== S ====== -->
+<div class="glossary-section" id="S">
+<h2>S</h2>
+<details class="term"><summary><div class="headword">Septuagint (LXX)</div><span class="category">Scripture</span></summary>
+
+
+<div class="body">
+<p>The pre-Christian Greek translation of the Hebrew Scriptures, made in Alexandria, Egypt, starting in the 3rd century BC. The Bible of the apostles — quoted directly by the New Testament authors over 300 times. Often abbreviated "LXX" from the legend of 70 (or 72) translators.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Shirk <span class="heb-form">شرك</span></div><div class="translit">shirk · "associating partners (with God)"</div><span class="category">Islamic Doctrine</span></summary>
+
+
+
+<div class="body">
+<p>The Islamic theological term for idolatry or the "association" of any created being with God. The gravest sin in Islam. From an Islamic perspective, the Magi's worship of the infant Christ in Matthew 2 would be <em>shirk</em>. The Catholic response: if Christ is truly God (as Matthew 1:23 announces), the worship is proper.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Synoptic Gospels</div><span class="category">Scripture</span></summary>
+
+
+<div class="body">
+<p>From Greek <em>syn-opsis</em>, "seen together." Matthew, Mark, and Luke — so called because their accounts of Christ's life can be set out in parallel columns and share extensive material. John stands apart as a more theological, less narrative Gospel.</p>
+</div>
+<div class="seealso"><strong>See:</strong> <a href="matthew.html">Matthew overview §3</a></div>
+</details>
+</div>
+<!-- ====== T ====== -->
+<div class="glossary-section" id="T">
+<h2>T</h2>
+<details class="term"><summary><div class="headword">Tawhid <span class="heb-form">توحيد</span></div><div class="translit">tawḥīd · "oneness, monotheism"</div><span class="category">Islamic Doctrine</span></summary>
+
+
+
+<div class="body">
+<p>The Islamic doctrine of the strict, undivided unity of God. The cornerstone of Islamic theology. From an Islamic perspective, the Christian doctrines of the Trinity and the Incarnation violate <em>tawhid</em>.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Tektōn <span class="greek-form">τέκτων</span></div><div class="translit">tektōn · "craftsman, builder"</div><span class="category">Greek</span></summary>
+
+
+
+<div class="body">
+<p>The Greek word used of Joseph (Mt 13:55) and of Jesus (Mk 6:3). Usually translated "carpenter" but covers any skilled artisan working with wood, stone, or metal. Joseph likely worked on Herod Antipas's construction of nearby Sepphoris.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Theotokos <span class="greek-form">Θεοτόκος</span></div><div class="translit">Theotokos · "God-bearer, Mother of God"</div><span class="category">Mariology · Greek</span></summary>
+
+
+
+<div class="body">
+<p>The Greek title affirming that Mary is the Mother of God — defined at the Council of Ephesus (AD 431) against Nestorius. A christological affirmation: because Christ is one Person in two natures, the Person Mary bore is God-the-Son.</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Tradition (Sacred)</div><span class="category">Catholic Doctrine</span></summary>
+
+
+<div class="body">
+<p>The living transmission of the Gospel handed down in the Church through the apostolic succession, distinct from but inseparable from Sacred Scripture. Together with Scripture, Tradition forms one Deposit of Faith, guarded and interpreted by the Magisterium (CCC 80–86).</p>
+</div>
+</details>
+<details class="term"><summary><div class="headword">Typology</div><span class="category">Hermeneutics</span></summary>
+
+
+<div class="body">
+<p>The interpretive method that reads Old Testament persons, events, and institutions as <em>types</em> (foreshadowings) of Christ and the Church. The Catholic principle: "The New Testament lies hidden in the Old, and the Old is made manifest in the New" (St. Augustine, cited in <em>Dei Verbum</em> 16).</p>
+</div>
+</details>
+</div>
+<!-- ====== V ====== -->
+<div class="glossary-section" id="V">
+<h2>V</h2>
+<details class="term"><summary><div class="headword">Vulgate</div><span class="category">Scripture · Latin</span></summary>
+
+
+<div class="body">
+<p>The Latin translation of the Bible made by St. Jerome (c. AD 382–405), the definitive Bible of the Catholic Church for over a thousand years. The basis of the Tridentine Mass and most pre-Reformation theology. The current critical edition is the <em>Nova Vulgata</em> (1979).</p>
+</div>
+</details>
+</div>
+<div class="footer">
+<p>"Ignorance of the Scriptures is ignorance of Christ." — St. Jerome</p>
+<p class="source">Glossary · grows as new terms appear in the chapters</p>
+</div>
+</div>
+<script defer="" src="reader.js"></script>
+</body>
+</html>

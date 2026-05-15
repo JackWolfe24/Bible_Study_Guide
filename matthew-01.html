@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Matthew 1 — Genealogy &amp; Birth of Christ | Study Companion</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=Cinzel+Decorative:wght@400;700;900&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@400;500;600&amp;family=Noto+Serif+Hebrew:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --parchment: #f5efe0;
+    --parchment-dark: #ede4ce;
+    --parchment-light: #fcf8ed;
+    --ink: #2a2419;
+    --ink-soft: #4a3f2e;
+    --ink-faint: #6b5e47;
+    --accent: #8b1e1e;
+    --accent-soft: #b14a4a;
+    --accent-light: #f5dcdc;
+    --gold: #a87f2c;
+    --gold-soft: #d4af6b;
+    --gold-light: #f7ecd2;
+    --byzantine: #1e3a5f;
+    --byzantine-soft: #4a6a8f;
+    --byzantine-light: #dde6f0;
+    --olive: #6b6b1e;
+    --olive-light: #ecedd5;
+    --shadow: rgba(42, 36, 25, 0.12);
+    --rule: #c9bd9b;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: 'EB Garamond', 'Times New Roman', serif;
+    font-size: 19px;
+    line-height: 1.72;
+    color: var(--ink);
+    background: var(--parchment);
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(168, 127, 44, 0.04) 0%, transparent 40%),
+      radial-gradient(circle at 85% 75%, rgba(139, 30, 30, 0.03) 0%, transparent 40%);
+  }
+  nav.breadcrumb {
+    background: rgba(255, 252, 244, 0.85);
+    border-bottom: 1px solid var(--rule);
+    padding: 14px 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+  }
+  nav.breadcrumb .inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px;
+    color: var(--ink-soft);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  nav.breadcrumb a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--accent-soft);
+  }
+  nav.breadcrumb a:hover { color: var(--accent-soft); }
+  nav.breadcrumb .sep { margin: 0 10px; color: var(--gold); }
+  nav.breadcrumb .ch-nav {
+    font-style: italic;
+    color: var(--ink-faint);
+  }
+  .layout {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 30px 32px 80px;
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 50px;
+  }
+  aside.toc {
+    position: sticky;
+    top: 70px;
+    align-self: start;
+    max-height: calc(100vh - 90px);
+    overflow-y: auto;
+    padding-right: 8px;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  aside.toc .toc-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--gold);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--rule);
+  }
+  aside.toc ol {
+    list-style: none;
+    counter-reset: section;
+    padding: 0;
+    margin: 0;
+  }
+  aside.toc li {
+    counter-increment: section;
+    margin-bottom: 10px;
+  }
+  aside.toc li a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    display: block;
+    padding-left: 28px;
+    position: relative;
+    transition: color 0.15s ease;
+  }
+  aside.toc li a::before {
+    content: "§ " counter(section);
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 600;
+  }
+  aside.toc li a:hover {
+    color: var(--accent);
+  }
+  main {
+    max-width: 880px;
+    min-width: 0;
+  }
+  header.ch-hero {
+    text-align: center;
+    padding: 20px 20px 36px;
+    border-bottom: 1px double var(--rule);
+    margin-bottom: 36px;
+  }
+  header.ch-hero .ornament {
+    color: var(--gold);
+    font-size: 24px;
+    letter-spacing: 0.4em;
+    margin-bottom: 18px;
+  }
+  header.ch-hero .super {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--ink-soft);
+    letter-spacing: 0.06em;
+    margin: 0 0 6px;
+  }
+  header.ch-hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 54px;
+    line-height: 1.05;
+    margin: 0 0 16px;
+    color: var(--accent);
+  }
+  header.ch-hero .lede {
+    font-style: italic;
+    font-size: 21px;
+    color: var(--ink-soft);
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  header.ch-hero .latin {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    color: var(--gold);
+    margin-top: 20px;
+    font-size: 17px;
+  }
+  h2.section {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 36px;
+    color: var(--accent);
+    margin: 60px 0 6px;
+    line-height: 1.15;
+    scroll-margin-top: 70px;
+  }
+  h2.section .num {
+    color: var(--gold);
+    font-style: italic;
+    font-weight: 400;
+    margin-right: 14px;
+  }
+  h2.section + .sub {
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 18px;
+    margin: 0 0 24px;
+  }
+  h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 26px;
+    color: var(--byzantine);
+    margin: 36px 0 10px;
+    line-height: 1.2;
+  }
+  h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 21px;
+    color: var(--ink);
+    margin: 26px 0 6px;
+  }
+  h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--accent);
+    margin: 20px 0 4px;
+    letter-spacing: 0.02em;
+  }
+  p { margin: 0 0 14px; }
+  /* General Components */
+  .panel {
+    background: rgba(255, 252, 244, 0.65);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 26px 32px;
+    margin: 24px 0;
+    position: relative;
+  }
+  .panel.gold     { border-left: 4px solid var(--gold); }
+  .panel.accent   { border-left: 4px solid var(--accent); }
+  .panel.byz      { border-left: 4px solid var(--byzantine); }
+  .panel.olive    { border-left: 4px solid var(--olive); }
+  .panel h3 { margin-top: 0; }
+  .panel h4 { margin-top: 18px; }
+  .label-tag {
+    display: inline-block;
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 2px;
+    color: white;
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+  .label-tag.greek   { background: var(--accent); }
+  .label-tag.heb     { background: var(--gold); }
+  .label-tag.father  { background: var(--byzantine); }
+  .label-tag.ccc     { background: var(--olive); }
+  .label-tag.history { background: #6b3e1e; }
+  /* Scripture box */
+  .scripture {
+    background: linear-gradient(180deg, var(--parchment-light) 0%, rgba(252, 248, 237, 0.5) 100%);
+    border-top: 2px solid var(--gold);
+    border-bottom: 2px solid var(--gold);
+    padding: 24px 32px;
+    margin: 24px 0;
+    font-family: 'EB Garamond', serif;
+    font-size: 19px;
+    line-height: 1.7;
+  }
+  .scripture .verse-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--accent);
+    vertical-align: super;
+    margin-right: 3px;
+    margin-left: 6px;
+  }
+  .scripture .verse-num:first-child { margin-left: 0; }
+  .scripture h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    color: var(--gold);
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin: 0 0 16px;
+    text-align: center;
+  }
+  /* Greek / Hebrew inline */
+  .greek {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--accent);
+    font-weight: 500;
+    font-style: italic;
+  }
+  .heb {
+    font-family: 'Noto Serif Hebrew', serif;
+    color: var(--gold);
+    font-weight: 600;
+    direction: rtl;
+    unicode-bidi: embed;
+    font-size: 1.05em;
+  }
+  .translit {
+    font-style: italic;
+    color: var(--ink-soft);
+  }
+  /* Pull quote */
+  .pullquote {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 23px;
+    line-height: 1.4;
+    color: var(--ink-soft);
+    border-left: 3px solid var(--gold);
+    padding: 8px 0 8px 24px;
+    margin: 26px 0;
+  }
+  .pullquote.accent {
+    border-left-color: var(--accent);
+  }
+  .pullquote .cite {
+    display: block;
+    font-style: normal;
+    font-size: 15px;
+    color: var(--ink-soft);
+    margin-top: 10px;
+    letter-spacing: 0.04em;
+  }
+  /* Verse commentary block */
+  .verse-block {
+    margin: 22px 0;
+    padding: 20px 24px;
+    background: rgba(255, 252, 244, 0.55);
+    border-left: 3px solid var(--byzantine-soft);
+    border-radius: 0 3px 3px 0;
+  }
+  .verse-block .vref {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 17px;
+    color: var(--accent);
+    letter-spacing: 0.02em;
+    margin-bottom: 6px;
+    display: block;
+  }
+  .verse-block p:last-child { margin-bottom: 0; }
+  /* Greek word card */
+  .word-card {
+    background: linear-gradient(180deg, var(--parchment-light) 0%, var(--parchment) 100%);
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--accent);
+    border-radius: 3px;
+    padding: 22px 26px;
+    margin: 18px 0;
+  }
+  .word-card .greek-headword {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    color: var(--accent);
+    font-weight: 500;
+    margin: 0 0 4px;
+    line-height: 1;
+  }
+  .word-card .greek-headword.heb {
+    font-family: 'Noto Serif Hebrew', serif;
+    color: var(--gold);
+    font-weight: 600;
+  }
+  .word-card .word-translit {
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+  .word-card .word-gloss {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 14px;
+  }
+  .word-card .word-body p:last-child { margin-bottom: 0; }
+  /* Genealogy table */
+  .geneal {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 22px 0;
+    font-size: 17px;
+  }
+  .geneal th {
+    background: var(--gold);
+    color: white;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 17px;
+    padding: 10px 14px;
+    text-align: left;
+    letter-spacing: 0.03em;
+  }
+  .geneal td {
+    padding: 9px 14px;
+    border-bottom: 1px solid rgba(201, 189, 155, 0.5);
+    vertical-align: top;
+  }
+  .geneal tr.set-end td {
+    border-bottom: 3px double var(--accent-soft);
+    padding-bottom: 14px;
+  }
+  .geneal tr.set-start td {
+    padding-top: 14px;
+  }
+  .geneal .count {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    color: var(--gold);
+    font-weight: 600;
+    width: 50px;
+  }
+  .geneal .name {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    color: var(--ink);
+    width: 180px;
+  }
+  .geneal .name.woman { color: var(--accent); }
+  .geneal .name.missing { color: var(--ink-faint); font-style: italic; text-decoration: line-through; }
+  .geneal .note { color: var(--ink-soft); font-size: 16px; }
+  /* Map / SVG */
+  .map-figure {
+    margin: 24px 0;
+    text-align: center;
+  }
+  .map-figure svg {
+    max-width: 100%;
+    height: auto;
+    background: rgba(255, 252, 244, 0.6);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 10px;
+  }
+  .map-figure .caption {
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 15px;
+    margin-top: 10px;
+  }
+  /* CCC reference list */
+  .ccc-list {
+    list-style: none;
+    padding: 0;
+    margin: 14px 0 0;
+  }
+  .ccc-list li {
+    background: var(--olive-light);
+    border-left: 3px solid var(--olive);
+    padding: 12px 18px;
+    margin-bottom: 10px;
+    border-radius: 0 3px 3px 0;
+    font-size: 17px;
+  }
+  .ccc-list li strong {
+    color: var(--olive);
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 18px;
+  }
+  /* Fact / inline data */
+  ul.bullets, ol.bullets {
+    padding-left: 26px;
+    margin: 8px 0 18px;
+  }
+  ul.bullets li::marker, ol.bullets li::marker {
+    color: var(--gold);
+  }
+  ul.bullets li, ol.bullets li {
+    margin-bottom: 8px;
+  }
+  /* Tabs (for sections like the 4 women) */
+  .tabs {
+    margin: 22px 0;
+  }
+  .tab-buttons {
+    display: flex;
+    border-bottom: 2px solid var(--gold);
+    margin-bottom: 0;
+    flex-wrap: wrap;
+  }
+  .tab-buttons button {
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+    padding: 10px 18px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--ink-soft);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .tab-buttons button:hover {
+    color: var(--accent);
+  }
+  .tab-buttons button.active {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+  .tab-panel {
+    display: none;
+    background: rgba(255, 252, 244, 0.5);
+    border: 1px solid var(--rule);
+    border-top: none;
+    padding: 24px 28px;
+    border-radius: 0 0 3px 3px;
+  }
+  .tab-panel.active { display: block; }
+  .tab-panel h4 { margin-top: 0; }
+  /* Catholic / Protestant comparison */
+  .compare {
+    margin: 24px 0;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--parchment-light);
+  }
+  .compare-header {
+    background: linear-gradient(90deg, var(--accent) 0%, var(--byzantine) 100%);
+    color: white;
+    padding: 14px 22px;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 22px;
+    letter-spacing: 0.02em;
+  }
+  .compare-header .label-mini {
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.78);
+    display: block;
+    margin-bottom: 2px;
+    font-weight: 600;
+  }
+  .compare-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .compare-col {
+    padding: 22px 26px;
+  }
+  .compare-col.protestant {
+    background: rgba(74, 106, 143, 0.08);
+    border-right: 1px solid var(--rule);
+  }
+  .compare-col.catholic {
+    background: rgba(168, 127, 44, 0.08);
+  }
+  .compare-col h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .compare-col.protestant h5 { color: var(--byzantine); }
+  .compare-col.catholic h5 { color: var(--accent); }
+  .compare-col p { font-size: 17px; line-height: 1.6; margin: 0 0 10px; }
+  .compare-col p:last-child { margin-bottom: 0; }
+  .compare-col ul { padding-left: 22px; font-size: 17px; margin: 8px 0 0; }
+  .compare-col ul li { margin-bottom: 6px; }
+  .compare-col ul li::marker { color: var(--gold); }
+  .compare-defense {
+    background: var(--gold-light);
+    border-top: 2px solid var(--gold);
+    padding: 18px 26px;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  .compare-defense h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin: 0 0 8px;
+  }
+  .compare-defense p { margin-bottom: 8px; }
+  .compare-defense p:last-child { margin-bottom: 0; }
+  @media (max-width: 720px) {
+    .compare-cols { grid-template-columns: 1fr; }
+    .compare-col.protestant { border-right: none; border-bottom: 1px solid var(--rule); }
+  }
+  /* Footer */
+  .ch-footer {
+    margin-top: 70px;
+    padding-top: 30px;
+    border-top: 1px double var(--rule);
+    text-align: center;
+  }
+  .ch-footer .nav-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 30px;
+  }
+  .ch-footer .nav-button {
+    flex: 1;
+    padding: 14px 18px;
+    background: rgba(255, 252, 244, 0.6);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    text-decoration: none;
+    color: var(--ink-soft);
+    transition: all 0.2s;
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .ch-footer .nav-button:hover {
+    border-color: var(--gold);
+    background: rgba(255, 252, 244, 0.9);
+  }
+  .ch-footer .nav-button .small {
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 4px;
+  }
+  .ch-footer .nav-button .title {
+    font-size: 19px;
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .ch-footer .nav-button.disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+  .ch-footer .closing {
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 16px;
+    margin-top: 16px;
+  }
+  /* Discussion questions */
+  .discussion {
+    background: var(--byzantine-light);
+    border-left: 4px solid var(--byzantine);
+    padding: 24px 30px;
+    border-radius: 0 3px 3px 0;
+    margin: 24px 0;
+  }
+  .discussion h3 { color: var(--byzantine); margin-top: 0; }
+  .discussion ol {
+    counter-reset: q;
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0;
+  }
+  .discussion ol li {
+    counter-increment: q;
+    padding: 14px 0 14px 50px;
+    border-bottom: 1px solid rgba(74, 106, 143, 0.2);
+    position: relative;
+    font-size: 18px;
+  }
+  .discussion ol li:last-child { border-bottom: none; }
+  .discussion ol li::before {
+    content: counter(q);
+    position: absolute;
+    left: 0;
+    top: 16px;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 26px;
+    color: var(--byzantine);
+    font-style: italic;
+    width: 36px;
+    text-align: center;
+    border-right: 1px solid var(--byzantine-soft);
+    padding-right: 6px;
+    line-height: 1;
+  }
+  /* Responsive */
+  @media (max-width: 980px) {
+    .layout {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    aside.toc {
+      position: static;
+      max-height: none;
+      padding: 16px;
+      background: rgba(255,252,244,0.6);
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+    }
+    main { max-width: 100%; }
+  }
+  @media (max-width: 720px) {
+    header.ch-hero h1 { font-size: 38px; }
+    h2.section { font-size: 28px; }
+    .layout { padding: 16px 14px 60px; }
+    .panel { padding: 18px 20px; }
+    .scripture { padding: 18px 20px; }
+    nav.breadcrumb .inner { flex-direction: column; align-items: flex-start; gap: 4px; padding: 0 16px; }
+  }
+</style>
+<link href="basilica.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="inscription-banner">LIBER · GENERATIONIS · IESV · CHRISTI · FILII · DAVID · FILII · ABRAHAM</div>
+<nav class="breadcrumb">
+<div class="inner">
+<span>
+<a href="index.html">New Testament</a>
+<span class="sep">›</span>
+<a href="matthew.html">Matthew</a>
+<span class="sep">›</span>
+      Chapter 1
+    </span>
+<span class="ch-nav">Chapter 1 of 28 · Infancy Prologue</span>
+</div>
+</nav>
+<div class="layout">
+<aside class="toc">
+<div class="toc-title">In This Chapter</div>
+<ol><li><details><summary><a href="#overview">Chapter at a Glance</a></summary><ol class="sub-toc"><li><a href="#overview-the-five-great-insights-of-this-chapter">The five great insights of this chapter</a></li></ol></details></li><li><details><summary><a href="#history">Historical &amp; Geographical Setting</a></summary><ol class="sub-toc"><li><a href="#history-the-world-of-mary-and-joseph">The World of Mary and Joseph</a></li><li><a href="#history-the-jewish-marriage-contract-kiddushin-and-nissuin">The Jewish Marriage Contract — Kiddushin and Nissuin</a></li></ol></details></li><li><a href="#text">The Sacred Text</a></li><li><details><summary><a href="#genealogy">The Genealogy: A Theological Argument</a></summary><ol class="sub-toc"><li><a href="#genealogy-the-three-fourteens-structure-117">The Three-Fourteens Structure (1:17)</a></li><li><a href="#genealogy-the-genealogy-visualized">The Genealogy Visualized</a></li></ol></details></li><li><a href="#four-women">The Four Women</a></li><li><details><summary><a href="#missing-kings">The Missing Kings &amp; Textual Curiosities</a></summary><ol class="sub-toc"><li><a href="#missing-kings-the-three-omitted-kings-between-joram-and-uzziah">The Three Omitted Kings (between Joram and Uzziah)</a></li><li><a href="#missing-kings-the-variant-readings-asaph-and-amos">The Variant Readings: "Asaph" and "Amos"</a></li></ol></details></li><li><a href="#joseph">Joseph &amp; the Annunciation</a></li><li><a href="#greek">Greek Word Studies</a></li><li><details><summary><a href="#typology">Jewish Roots &amp; Typology</a></summary><ol class="sub-toc"><li><a href="#typology-1-the-two-covenants-named">1. The Two Covenants Named</a></li><li><a href="#typology-2-new-adam-new-creation">2. New Adam, New Creation</a></li><li><a href="#typology-3-the-new-israel-twelve-patriarchs-twelve-apostles">3. The New Israel — Twelve Patriarchs, Twelve Apostles</a></li><li><a href="#typology-4-the-aqedah-the-binding-of-isaac-genesis-22">4. The Aqedah (the Binding of Isaac) — Genesis 22</a></li><li><a href="#typology-5-the-annunciation-pattern">5. The Annunciation Pattern</a></li><li><a href="#typology-6-the-emmanuel-prophecy-isaiah-714">6. The Emmanuel Prophecy (Isaiah 7:14)</a></li><li><a href="#typology-7-bethlehem-and-the-house-of-bread">7. Bethlehem &amp; the House of Bread</a></li></ol></details></li><li><details><summary><a href="#doctrine">Catholic Doctrine: What the Church Holds</a></summary><ol class="sub-toc"><li><a href="#doctrine-the-dogmatic-stakes">The Dogmatic Stakes</a></li></ol></details></li><li><details><summary><a href="#protestant">Where Catholics and Protestants Differ</a></summary><ol class="sub-toc"><li><a href="#protestant-common-ground">Common Ground</a></li><li><a href="#protestant-a-brief-note-where-matthew-1-and-the-quran-diverge">A Brief Note: Where Matthew 1 and the Quran Diverge</a></li></ol></details></li><li><details><summary><a href="#didache">The Didache &amp; the Earliest Church</a></summary><ol class="sub-toc"><li><a href="#didache-aristides-of-athens-c-ad-125-the-first-christian-apology">Aristides of Athens (c. AD 125) — The First Christian Apology</a></li><li><a href="#didache-the-protoevangelium-of-james-c-ad-150">The Protoevangelium of James (c. AD 150)</a></li></ol></details></li><li><details><summary><a href="#fathers">Voices of the Fathers</a></summary><ol class="sub-toc"><li><a href="#fathers-st-ignatius-of-antioch">St. Ignatius of Antioch</a></li><li><a href="#fathers-st-justin-martyr">St. Justin Martyr</a></li><li><a href="#fathers-st-irenaeus-of-lyons">St. Irenaeus of Lyons</a></li><li><a href="#fathers-st-john-chrysostom">St. John Chrysostom</a></li><li><a href="#fathers-st-jerome">St. Jerome</a></li><li><a href="#fathers-st-augustine-of-hippo">St. Augustine of Hippo</a></li><li><a href="#fathers-st-thomas-aquinas">St. Thomas Aquinas</a></li></ol></details></li><li><details><summary><a href="#modern">Modern Catholic Voices</a></summary><ol class="sub-toc"><li><a href="#modern-joseph-ratzinger-pope-benedict-xvi-jesus-of-nazareth-the-inf">Joseph Ratzinger / Pope Benedict XVI — Jesus of Nazareth: The Infancy Narratives</a></li><li><a href="#modern-st-john-paul-ii-redemptoris-custos-guardian-of-the-redeemer">St. John Paul II — Redemptoris Custos ("Guardian of the Redeemer")</a></li><li><a href="#modern-st-catherine-of-siena-the-dialogue">St. Catherine of Siena — The Dialogue</a></li><li><a href="#modern-venerable-fulton-j-sheen-on-the-hidden-holy-family">Venerable Fulton J. Sheen — on the Hidden Holy Family</a></li></ol></details></li><li><details><summary><a href="#companion">The Catholic Companion</a></summary><ol class="sub-toc"><li><a href="#companion-memory-verses">Memory Verses</a></li><li><a href="#companion-the-latin-vulgate">The Latin Vulgate</a></li><li><a href="#companion-the-marian-thread">The Marian Thread</a></li><li><a href="#companion-the-eucharistic-thread">The Eucharistic Thread</a></li><li><a href="#companion-lectionary-and-the-liturgical-year">Lectionary &amp; the Liturgical Year</a></li><li><a href="#companion-liturgical-music-and-hymnody">Liturgical Music &amp; Hymnody</a></li><li><a href="#companion-holy-land-today">Holy Land Today</a></li></ol></details></li><li><details><summary><a href="#art">Sacred Art Through the Ages</a></summary><ol class="sub-toc"><li><a href="#art-the-tree-of-jesse">The Tree of Jesse</a></li><li><a href="#art-the-annunciation-to-joseph">The Annunciation to Joseph</a></li><li><a href="#art-the-holy-family-through-the-centuries">The Holy Family Through the Centuries</a></li><li><a href="#art-the-genealogy-in-eastern-iconography">The Genealogy in Eastern Iconography</a></li></ol></details></li><li><details><summary><a href="#reflection">Reflection &amp; Discussion</a></summary><ol class="sub-toc"><li><a href="#reflection-for-meditation">For meditation</a></li><li><a href="#reflection-for-deeper-study">For deeper study</a></li></ol></details></li></ol>
+</aside>
+<main>
+<header class="ch-hero">
+<div class="ornament">✠   ✠   ✠</div>
+<p class="super">The Holy Gospel According to Matthew</p>
+<h1>Chapter One</h1>
+<p class="lede">The Genealogy of Jesus the Christ  ·  The Annunciation to Joseph  ·  The Virginal Conception of Emmanuel</p>
+<p class="latin">— Liber generationis Iesu Christi, filii David, filii Abraham —</p>
+</header>
+<!-- ====== § 1 OVERVIEW ====== -->
+<h2 class="section" id="overview"><span class="num">§ 1</span>Chapter at a Glance</h2>
+<p>Matthew opens the New Testament with a paradox: a list of names. To a modern reader, a genealogy seems an odd beginning — but to a Jewish reader it was electric. To open with <em>"the book of the genealogy of Jesus Christ, the son of David, the son of Abraham"</em> is to announce that the long story of Israel — Abraham's promise, David's throne, the prophets' hope — is about to reach its fulfillment in a single Person.</p>
+<p>The chapter divides into two unequal halves:</p>
+<div class="panel gold">
+<h4>Matthew 1:1–17 — The Genealogy</h4>
+<p>Three sets of fourteen generations: Abraham to David; David to the Babylonian Exile; the Exile to Christ. Stylized, theological, structured — not a bare list but an argument: <em>this Jesus is the heir.</em> Four women are named — and the women chosen are unexpected, scandalous, foreign. Three kings are omitted; one is renamed; the structure points everywhere to David and to grace.</p>
+</div>
+<div class="panel accent">
+<h4>Matthew 1:18–25 — The Birth of Jesus</h4>
+<p>The hidden mystery: <em>how</em> the Christ came to be Son of David. Mary is found with child "of the Holy Spirit"; Joseph, a just man, plans a quiet divorce; an angel reveals the truth in a dream. Joseph takes Mary as his wife, names the child Jesus — legally enrolling him in the line of David — and the prophecy of Isaiah is fulfilled: <em>Emmanuel — God with us.</em></p>
+</div>
+<h3 id="overview-the-five-great-insights-of-this-chapter">The five great insights of this chapter</h3>
+<ol class="bullets">
+<li><strong>A New Genesis.</strong> Matthew's first words, <span class="greek">Βίβλος γενέσεως</span> (<em>Biblos geneseōs</em>), deliberately echo the LXX of Genesis 2:4 and 5:1. In Christ, creation begins again.</li>
+<li><strong>Son of David, Son of Abraham.</strong> Two covenants converge — the royal covenant of 2 Samuel 7 and the universal covenant of Genesis 12. Christ inherits both: the throne of Israel and the blessing of the nations.</li>
+<li><strong>Grace through unlikely vessels.</strong> The four women in the genealogy — Tamar, Rahab, Ruth, Bathsheba — break every Jewish convention. Each carries a stain or a scandal. Each is chosen by God. Mary's place at the end transfigures the whole.</li>
+<li><strong>Virgin birth, not myth but mystery.</strong> Matthew is sober, restrained, exact. He does not embellish; he reports. The conception is "of the Holy Spirit." Mary is <span class="greek">παρθένος</span> (<em>parthenos</em>) — a virgin. Joseph "knew her not." The Church will defend this in council after council.</li>
+<li><strong>"God with us."</strong> The Gospel opens with Emmanuel (1:23) and closes with <em>"I am with you always"</em> (28:20). The promise made at the beginning is fulfilled at the end. This Gospel is bracketed by a covenant.</li>
+</ol>
+<!-- ====== § 2 HISTORICAL SETTING ====== -->
+<h2 class="section" id="history"><span class="num">§ 2</span>Historical &amp; Geographical Setting</h2>
+<p class="sub">First-century Judea · Second Temple Judaism · The world into which Christ was born</p>
+<p>Matthew 1 does not specify a date, but later in the Gospel and in Luke we can fix it: Jesus is born in the closing years of <strong>Herod the Great</strong>, who died in 4 BC. Our modern dating system (instituted by Dionysius Exiguus in the 6th century) miscalculated by a few years; the historical Christ was likely born in <strong>c. 6–4 BC</strong>.</p>
+<div class="map-figure">
+<img src="images/map-palestine-jesus.jpg" alt="Map of Palestine in the time of Jesus" loading="lazy" style="width:100%; max-width:900px; height:auto; display:block; margin:0 auto; border:2px solid var(--ink); background:var(--travertine-pale);" />
+<div class="caption">The Holy Land in the time of Christ — Bethlehem of Judea, where Christ would be born, sits five miles south of Jerusalem in the hill country of David's tribe. Nazareth, Joseph's town, is roughly 80 miles to the north.</div>
+</div>
+<h3 id="history-the-world-of-mary-and-joseph">The World of Mary and Joseph</h3>
+<div class="panel history" style="border-left: 4px solid #6b3e1e;">
+<span class="label-tag history">First-century Judaea</span>
+<h4>Political reality</h4>
+<p>Judea is a client kingdom of Rome. <strong>Herod the Great</strong> — an Idumean by ancestry, not a Jew by birth — rules with Caesar Augustus's blessing. Herod has rebuilt the Second Temple on a grand scale (the Temple Mount we know today is his platform). He is a brilliant builder and a paranoid tyrant; he has murdered his own wife (Mariamne) and three of his sons. He will die in 4 BC, a few years after Christ's birth, of a horrific illness Josephus describes in painful detail.</p>
+<h4>Religious reality</h4>
+<p>Second Temple Judaism is not monolithic. Pharisees, Sadducees, Essenes, and Zealots represent different strands. Messianic expectation is intense — many groups are reading Daniel 9 and the "seventy weeks of years" and concluding that the Anointed One must come within their lifetime. The Qumran community (Essenes) is preserving the Dead Sea Scrolls in caves near the Dead Sea; they will be discovered in 1947. Their Messianic Rule, Habakkuk Pesher, and War Scroll all attest to the fevered expectation of God's intervention.</p>
+<h4>Social reality</h4>
+<p><strong>Betrothal</strong> typically happened in the early teens for women and slightly older for men. Mary is likely 13–16 at the conception; Joseph perhaps a few years older. Their poverty is suggested by the offering they later make at Jesus' presentation: a pair of pigeons (the offering "for those who cannot afford a lamb" — Lev 12:8; Lk 2:24).</p>
+<p>Nazareth was an obscure hill-village of perhaps 200–400 inhabitants — so small that Nathanael will later ask, <em>"Can anything good come out of Nazareth?"</em> (Jn 1:46). Archaeology has confirmed it: a small farming village clinging to limestone slopes, no civic center, no synagogue inscription before the second century, surrounded by terraced vineyards and olive groves. It is not, by any reckoning of the world, a place from which the Messiah should come.</p>
+</div>
+<h3 id="history-the-jewish-marriage-contract-kiddushin-and-nissuin">The Jewish Marriage Contract — <em>Kiddushin</em> and <em>Nissuin</em></h3>
+<p>To understand Joseph's situation in Matthew 1:18–19, one must understand Jewish marriage law:</p>
+<ol class="bullets">
+<li><strong>Kiddushin (Erusin) — Betrothal.</strong> A legal contract. The bride is "set apart" for her husband (the Hebrew root is the same as for "holy"). They are husband and wife in law; the only way to dissolve it is divorce; sexual infidelity by the bride during this period is technically adultery and punishable by death (Deut 22:23–24).</li>
+<li><strong>Nissuin — The Bringing-Home.</strong> About a year later. The bride is brought to the husband's home with great celebration (the "wedding feast" pattern Jesus uses in parables). Only at this point is the marriage consummated and the couple living together.</li>
+</ol>
+<p>Mary is in the first stage — legally Joseph's wife, but not yet living with him — when she conceives. Joseph's "resolved to divorce her" (1:19) is the formal legal action: <em>get</em>, the Hebrew bill of divorce. The angel's word "take Mary your wife" means bring her home (perform nissuin). This is why we see Joseph and Mary already united by 1:24 — he has done both stages, ahead of schedule, on the angel's command.</p>
+<!-- ====== § 3 THE SACRED TEXT ====== -->
+<h2 class="section" id="text"><span class="num">§ 3</span>The Sacred Text</h2>
+<p class="sub">RSV-2CE, the translation of the Ignatius Catholic Study Bible</p>
+<div class="scripture">
+<h4>The Genealogy of Jesus Christ — Mt 1:1–17</h4>
+<p><span class="verse-num">1</span>The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.</p>
+<p><span class="verse-num">2</span>Abraham was the father of Isaac, and Isaac the father of Jacob, and Jacob the father of Judah and his brothers, <span class="verse-num">3</span>and Judah the father of Perez and Zerah by Tamar, and Perez the father of Hezron, and Hezron the father of Ram, <span class="verse-num">4</span>and Ram the father of Amminadab, and Amminadab the father of Nahshon, and Nahshon the father of Salmon, <span class="verse-num">5</span>and Salmon the father of Boaz by Rahab, and Boaz the father of Obed by Ruth, and Obed the father of Jesse, <span class="verse-num">6</span>and Jesse the father of David the king.</p>
+<p>And David was the father of Solomon by the wife of Uriah, <span class="verse-num">7</span>and Solomon the father of Rehoboam, and Rehoboam the father of Abijah, and Abijah the father of Asa, <span class="verse-num">8</span>and Asa the father of Jehoshaphat, and Jehoshaphat the father of Joram, and Joram the father of Uzziah, <span class="verse-num">9</span>and Uzziah the father of Jotham, and Jotham the father of Ahaz, and Ahaz the father of Hezekiah, <span class="verse-num">10</span>and Hezekiah the father of Manasseh, and Manasseh the father of Amos, and Amos the father of Josiah, <span class="verse-num">11</span>and Josiah the father of Jechoniah and his brothers, at the time of the deportation to Babylon.</p>
+<p><span class="verse-num">12</span>And after the deportation to Babylon: Jechoniah was the father of Shealtiel, and Shealtiel the father of Zerubbabel, <span class="verse-num">13</span>and Zerubbabel the father of Abiud, and Abiud the father of Eliakim, and Eliakim the father of Azor, <span class="verse-num">14</span>and Azor the father of Zadok, and Zadok the father of Achim, and Achim the father of Eliud, <span class="verse-num">15</span>and Eliud the father of Eleazar, and Eleazar the father of Matthan, and Matthan the father of Jacob, <span class="verse-num">16</span>and Jacob the father of Joseph the husband of Mary, of whom Jesus was born, who is called Christ.</p>
+<p><span class="verse-num">17</span>So all the generations from Abraham to David were fourteen generations, and from David to the deportation to Babylon fourteen generations, and from the deportation to Babylon to the Christ fourteen generations.</p>
+</div>
+<div class="scripture">
+<h4>The Birth of Jesus Christ — Mt 1:18–25</h4>
+<p><span class="verse-num">18</span>Now the birth of Jesus Christ took place in this way. When his mother Mary had been betrothed to Joseph, before they came together she was found to be with child of the Holy Spirit; <span class="verse-num">19</span>and her husband Joseph, being a just man and unwilling to put her to shame, resolved to divorce her quietly. <span class="verse-num">20</span>But as he considered this, behold, an angel of the Lord appeared to him in a dream, saying, "Joseph, son of David, do not fear to take Mary your wife, for that which is conceived in her is of the Holy Spirit; <span class="verse-num">21</span>she will bear a son, and you shall call his name Jesus, for he will save his people from their sins."</p>
+<p><span class="verse-num">22</span>All this took place to fulfill what the Lord had spoken by the prophet: <span class="verse-num">23</span>"Behold, a virgin shall conceive and bear a son, and his name shall be called Emmanuel" (which means, God with us). <span class="verse-num">24</span>When Joseph woke from sleep, he did as the angel of the Lord commanded him; he took his wife, <span class="verse-num">25</span>but knew her not until she had borne a son; and he called his name Jesus.</p>
+</div>
+<!-- ====== § 4 THE GENEALOGY ====== -->
+<h2 class="section" id="genealogy"><span class="num">§ 4</span>The Genealogy: A Theological Argument</h2>
+<p class="sub">Verses 1–17 · Three sets of fourteen · An icon, not a registry</p>
+<p>Matthew's genealogy is not a copy of any single Old Testament list — it is a <em>composition</em>. He draws on Ruth 4:18–22, 1 Chronicles 1–3, and the historical books, but he selects, shapes, and orders. The result is a poem in names.</p>
+<div class="verse-block">
+<span class="vref">Mt 1:1 — "The book of the genealogy of Jesus Christ"</span>
+<p>The Greek is <span class="greek">Βίβλος γενέσεως Ἰησοῦ Χριστοῦ</span> (<em>Biblos geneseōs Iēsou Christou</em>). The phrase "<em>biblos geneseōs</em>" appears only twice in the Greek Old Testament: at <strong>Gen 2:4</strong> ("These are the generations of the heavens and the earth when they were created") and <strong>Gen 5:1</strong> ("This is the book of the generations of Adam"). Matthew's first sentence is a deliberate echo. Jesus is the <em>new creation</em>, the <em>new Adam</em>. The New Testament opens with a quiet, almost concealed declaration: <em>in him, all things begin again.</em></p>
+<p><strong>Son of David</strong> — the messianic title <em>par excellence</em> in Second Temple Judaism, anchored in 2 Samuel 7:12–16 and Isaiah 11:1. <strong>Son of Abraham</strong> — the source of the promise that "in your seed all the nations of the earth shall be blessed" (Gen 22:18). Matthew names the two covenants whose convergence Jesus embodies: royal Israel and universal blessing.</p>
+</div>
+<h3 id="genealogy-the-three-fourteens-structure-117">The Three-Fourteens Structure (1:17)</h3>
+<p>Matthew himself, in 1:17, draws attention to the structure: three sets of fourteen. Why fourteen?</p>
+<div class="panel byz">
+<h4>The Gematria of David</h4>
+<p>In Hebrew, every letter has a numerical value. The name <strong>David</strong> is spelled <span class="heb">דָּוִד</span> — Dalet, Vav, Dalet — with values <strong>4 + 6 + 4 = 14</strong>. Three sets of fourteen is, in effect, three repetitions of the name <em>David</em> stamped across the whole of salvation history. The structure itself proclaims: <em>this is the Son of David.</em></p>
+<p>This kind of numerical-symbolic composition (gematria) was a standard feature of rabbinic and apocalyptic Jewish literature. Matthew uses it deftly, expecting his Jewish-Christian readers to catch the resonance.</p>
+</div>
+<p>An alternative or complementary reading: 3 × 14 = 42 = <strong>6 × 7</strong>. Six sevens of generations lead to Christ, who inaugurates the <em>seventh seven</em> — the messianic age, the Sabbath of history, the Jubilee fulfilled. This reading was favored by some Fathers and resonates with the seven-day structure of Genesis.</p>
+<h3 id="genealogy-the-genealogy-visualized">The Genealogy Visualized</h3>
+<table class="geneal">
+<thead>
+<tr><th>#</th><th>Name</th><th>Note</th></tr>
+</thead>
+<tbody>
+<tr class="set-start"><td class="count" colspan="3" style="background: var(--gold-light); text-align: center; font-style: italic;">SET I — Abraham to David (the Patriarchs &amp; the Conquest)</td></tr>
+<tr><td class="count">1</td><td class="name">Abraham</td><td class="note">The covenant of Gen 12, 15, 17, 22</td></tr>
+<tr><td class="count">2</td><td class="name">Isaac</td><td class="note">The promised son; the binding (Aqedah)</td></tr>
+<tr><td class="count">3</td><td class="name">Jacob</td><td class="note">Israel; the twelve tribes</td></tr>
+<tr><td class="count">4</td><td class="name">Judah <span style="font-style:italic; color:var(--ink-soft); font-weight:400;">(by Tamar)</span></td><td class="note">"The scepter shall not depart from Judah" (Gen 49:10)</td></tr>
+<tr><td class="count">5</td><td class="name">Perez</td><td class="note">Born of Tamar's stratagem (Gen 38)</td></tr>
+<tr><td class="count">6</td><td class="name">Hezron</td><td class="note">cf. Ruth 4:18</td></tr>
+<tr><td class="count">7</td><td class="name">Ram</td><td class="note"></td></tr>
+<tr><td class="count">8</td><td class="name">Amminadab</td><td class="note">Father-in-law of Aaron the high priest (Ex 6:23)</td></tr>
+<tr><td class="count">9</td><td class="name">Nahshon</td><td class="note">Tribal leader of Judah in the wilderness (Num 7:12)</td></tr>
+<tr><td class="count">10</td><td class="name">Salmon <span style="font-style:italic; color:var(--ink-soft); font-weight:400;">(by Rahab)</span></td><td class="note">Joshua-era; the Canaanite woman of Jericho</td></tr>
+<tr><td class="count">11</td><td class="name">Boaz <span style="font-style:italic; color:var(--ink-soft); font-weight:400;">(by Ruth)</span></td><td class="note">The kinsman-redeemer of Bethlehem</td></tr>
+<tr><td class="count">12</td><td class="name">Obed</td><td class="note"></td></tr>
+<tr><td class="count">13</td><td class="name">Jesse</td><td class="note">"There shall come forth a shoot from the stump of Jesse" (Isa 11:1)</td></tr>
+<tr class="set-end"><td class="count">14</td><td class="name">David the King</td><td class="note">The covenant of 2 Sam 7</td></tr>
+<tr class="set-start"><td class="count" colspan="3" style="background: var(--gold-light); text-align: center; font-style: italic;">SET II — David to the Exile (the Kings of Judah)</td></tr>
+<tr><td class="count">1</td><td class="name">Solomon <span style="font-style:italic; color:var(--ink-soft); font-weight:400;">(by the wife of Uriah)</span></td><td class="note">Bathsheba; "the temple builder"</td></tr>
+<tr><td class="count">2</td><td class="name">Rehoboam</td><td class="note">Kingdom divided; Judah only</td></tr>
+<tr><td class="count">3</td><td class="name">Abijah</td><td class="note"></td></tr>
+<tr><td class="count">4</td><td class="name">Asa</td><td class="note">Some MSS read "Asaph" — see note below</td></tr>
+<tr><td class="count">5</td><td class="name">Jehoshaphat</td><td class="note"></td></tr>
+<tr><td class="count">6</td><td class="name">Joram (Jehoram)</td><td class="note">Married Athaliah, daughter of Ahab</td></tr>
+<tr><td class="count missing" style="color:var(--accent-soft);">—</td><td class="name missing">Ahaziah</td><td class="note">Omitted (see "The Missing Kings")</td></tr>
+<tr><td class="count missing" style="color:var(--accent-soft);">—</td><td class="name missing">Joash</td><td class="note">Omitted</td></tr>
+<tr><td class="count missing" style="color:var(--accent-soft);">—</td><td class="name missing">Amaziah</td><td class="note">Omitted</td></tr>
+<tr><td class="count">7</td><td class="name">Uzziah (Azariah)</td><td class="note">Isaiah 6: "the year King Uzziah died"</td></tr>
+<tr><td class="count">8</td><td class="name">Jotham</td><td class="note"></td></tr>
+<tr><td class="count">9</td><td class="name">Ahaz</td><td class="note">Recipient of the Emmanuel prophecy (Isa 7:14)</td></tr>
+<tr><td class="count">10</td><td class="name">Hezekiah</td><td class="note">Reformer king; survived Assyria</td></tr>
+<tr><td class="count">11</td><td class="name">Manasseh</td><td class="note">Most wicked king; repented in captivity (2 Chr 33)</td></tr>
+<tr><td class="count">12</td><td class="name">Amos (Amon)</td><td class="note">Some MSS read "Amon"</td></tr>
+<tr><td class="count">13</td><td class="name">Josiah</td><td class="note">Last great reformer; rediscovered the Torah</td></tr>
+<tr class="set-end"><td class="count">14</td><td class="name">Jechoniah <em>and his brothers</em></td><td class="note">"At the time of the deportation to Babylon" — 587 BC</td></tr>
+<tr class="set-start"><td class="count" colspan="3" style="background: var(--gold-light); text-align: center; font-style: italic;">SET III — Exile to the Christ (Silent Centuries)</td></tr>
+<tr><td class="count">1</td><td class="name">Jechoniah</td><td class="note">Counted again? Or doubled? See note below.</td></tr>
+<tr><td class="count">2</td><td class="name">Shealtiel</td><td class="note">"I have asked of God"</td></tr>
+<tr><td class="count">3</td><td class="name">Zerubbabel</td><td class="note">Governor at the return; rebuilder of the Temple</td></tr>
+<tr><td class="count">4</td><td class="name">Abiud</td><td class="note">Names from here onward are otherwise unattested</td></tr>
+<tr><td class="count">5</td><td class="name">Eliakim</td><td class="note"></td></tr>
+<tr><td class="count">6</td><td class="name">Azor</td><td class="note"></td></tr>
+<tr><td class="count">7</td><td class="name">Zadok</td><td class="note">"Righteous"</td></tr>
+<tr><td class="count">8</td><td class="name">Achim</td><td class="note"></td></tr>
+<tr><td class="count">9</td><td class="name">Eliud</td><td class="note"></td></tr>
+<tr><td class="count">10</td><td class="name">Eleazar</td><td class="note">"God has helped"</td></tr>
+<tr><td class="count">11</td><td class="name">Matthan</td><td class="note">"Gift"</td></tr>
+<tr><td class="count">12</td><td class="name">Jacob</td><td class="note">Joseph's father</td></tr>
+<tr><td class="count">13</td><td class="name">Joseph the husband of Mary</td><td class="note">The legal father</td></tr>
+<tr class="set-end"><td class="count">14</td><td class="name">JESUS, called CHRIST <span style="font-style:italic; color:var(--accent); font-weight:400;">(of Mary)</span></td><td class="note">The promised seed</td></tr>
+</tbody>
+</table>
+<div class="panel olive">
+<h4>A Note on the Count</h4>
+<p>Careful readers count the names in Matthew's third set and find <em>thirteen</em>, not fourteen. Solutions abound: (1) <strong>Jechoniah is counted twice</strong> — as the last of set II and the first of set III — a literary device emphasizing the rupture of the Exile; (2) <strong>Mary herself counts</strong> as a generation, since she is named and is the mother through whom Jesus comes; (3) <strong>Christ counts twice</strong> — once as the human son of Mary, once as the eternal Son, a christological gloss favored by some Fathers. The textual oddity is itself part of the message: the third "fourteen" is incomplete in human reckoning because the Christ alone consummates it.</p>
+</div>
+<!-- ====== § 5 THE FOUR WOMEN ====== -->
+<h2 class="section" id="four-women"><span class="num">§ 5</span>The Four Women</h2>
+<p class="sub">Tamar · Rahab · Ruth · Bathsheba (and a fifth: Mary)</p>
+<p>In a patriarchal genealogy, women are typically absent. Matthew names four — and Mary makes five. None is what we would expect. Three are or are likely Gentiles. Three are linked to sexual scandal or irregularity. Each is a vessel of grace.</p>
+<div class="tabs">
+<div class="tab-buttons">
+<button class="active" onclick="showTab(event, 'tamar')">Tamar</button>
+<button onclick="showTab(event, 'rahab')">Rahab</button>
+<button onclick="showTab(event, 'ruth')">Ruth</button>
+<button onclick="showTab(event, 'bathsheba')">Bathsheba</button>
+<button onclick="showTab(event, 'mary')">Mary</button>
+</div>
+<div class="tab-panel active" id="tamar">
+<h4>Tamar (Mt 1:3) — Genesis 38</h4>
+<p><strong>The story:</strong> Tamar is the Canaanite daughter-in-law of Judah. After her first two husbands (Judah's sons) die, Judah refuses to give her the third in levirate marriage. Disguised as a temple prostitute, she conceives by Judah himself. When her pregnancy is discovered, Judah orders her burned — until she produces his pledge and he confesses: <em>"She is more righteous than I"</em> (Gen 38:26).</p>
+<p><strong>Why she is named:</strong> Tamar's act, by all surface measures, is scandalous. Yet Scripture calls her <em>righteous</em> (<span class="heb">צָדְקָה</span>, <em>tsadqah</em>) — because she insisted on the covenant promise that Judah was trying to suppress. From the twins she bore comes the whole Davidic line: Perez is named in the genealogy.</p>
+<p><strong>The lesson:</strong> God works through the broken courage of those who cling to his promise even when the patriarchs of Israel try to evade it.</p>
+</div>
+<div class="tab-panel" id="rahab">
+<h4>Rahab (Mt 1:5) — Joshua 2 &amp; 6</h4>
+<p><strong>The story:</strong> Rahab is a Canaanite prostitute in Jericho. When the Hebrew spies enter the city, she hides them, professes faith in the God of Israel (<em>"the LORD your God is he who is God in heaven above and on earth beneath"</em> — Josh 2:11), and is spared with her household when the walls fall.</p>
+<p><strong>Why she is named:</strong> Rahab is a Gentile, a sinner, a woman — and yet the New Testament canonizes her three times. Matthew names her here. Hebrews 11:31 lists her among the great cloud of faith. James 2:25 holds her up as the model of faith made alive in works.</p>
+<p><strong>The lesson:</strong> The scarlet cord she hung from her window (Josh 2:18) is read by the Fathers as a type of the blood of Christ — the sign of redemption marking the household to be spared. The Church Father Origen calls her "an image of the Church gathered from the nations."</p>
+</div>
+<div class="tab-panel" id="ruth">
+<h4>Ruth (Mt 1:5) — The Book of Ruth</h4>
+<p><strong>The story:</strong> Ruth is a Moabite — descended from Lot's incestuous union with his elder daughter (Gen 19:37). The Law forbids Moabites from entering the assembly of the Lord "even to the tenth generation" (Deut 23:3). When her Israelite husband dies, she clings to her mother-in-law Naomi with one of the most beautiful confessions of love and loyalty in all literature: <em>"Where you go I will go… your God shall be my God"</em> (Ruth 1:16). She marries Boaz in Bethlehem, becomes the great-grandmother of David, and is praised as worthy of the line.</p>
+<p><strong>Why she is named:</strong> Ruth is a Gentile drawn to Israel by free covenant love. Her story is set in Bethlehem (Hebrew <em>Beit-lehem</em>, "house of bread"), the very city where Christ will be born. The Book of Ruth ends with David — and Matthew's first chapter ends with David's greater Son.</p>
+<p><strong>The lesson:</strong> The Gentiles do not enter the line of Christ as an afterthought. They are written into it from the beginning.</p>
+</div>
+<div class="tab-panel" id="bathsheba">
+<h4>"The Wife of Uriah" (Mt 1:6) — 2 Samuel 11–12</h4>
+<p><strong>The story:</strong> David sees Bathsheba bathing, summons her, lies with her, then has her husband Uriah the Hittite killed to cover the adultery. Nathan the prophet confronts him with the parable of the ewe lamb; David repents (Psalm 51). The child of that union dies; Solomon — the temple-builder, the wisdom king — is the second child of Bathsheba.</p>
+<p><strong>Why she is named:</strong> Matthew never gives her name. He calls her only "the wife of Uriah" — refusing to let the reader forget what David did. Uriah is named here, in the line of the Messiah — a Gentile (Hittite), a man wronged, refusing to enjoy his wife while his comrades slept in the field (2 Sam 11:11).</p>
+<p><strong>The lesson:</strong> The Davidic line itself is born of adultery and murder repented of. The Messiah descends from the dynasty's deepest sin — to redeem it. Mercy precedes royalty.</p>
+</div>
+<div class="tab-panel" id="mary">
+<h4>Mary (Mt 1:16)</h4>
+<p>The genealogy breaks its pattern at the climax. The formula <em>"X was the father of Y"</em> shifts: not <em>"Joseph was the father of Jesus"</em> but <em>"Joseph the husband of Mary, of whom (</em><span class="greek">ἐξ ἧς</span><em>) Jesus was born."</em> The Greek feminine relative pronoun <span class="greek">ἧς</span> makes the maternity unambiguous: Jesus is born of Mary alone. Joseph is named, but his role is that of legal father, not biological progenitor.</p>
+<p>Mary is the fifth woman — and the first who is unstained by scandal. The four irregularly-married mothers prepare the way for the Virgin Mother. As the Fathers say: the first four are <em>brokenness graced</em>; Mary is <em>grace itself</em>, the New Eve, full of grace.</p>
+<p>Note also: by naming the first four women, Matthew silently <em>defends</em> Mary against the slanders that began to circulate even in the apostolic age (that she had conceived irregularly). His argument is: <em>God's Messiah comes through unexpected wombs. If you stumble at Mary, look at Tamar, Rahab, Ruth, Bathsheba — and learn how God works.</em></p>
+</div>
+</div>
+<!-- ====== § 6 MISSING KINGS ====== -->
+<h2 class="section" id="missing-kings"><span class="num">§ 6</span>The Missing Kings &amp; Textual Curiosities</h2>
+<p class="sub">Why Matthew omits three kings — and what to make of the variant readings</p>
+<h3 id="missing-kings-the-three-omitted-kings-between-joram-and-uzziah">The Three Omitted Kings (between Joram and Uzziah)</h3>
+<p>If we compare Matthew 1:8 — <em>"Joram the father of Uzziah"</em> — with 1 Chronicles 3:11–12, we find three kings missing between them: <strong>Ahaziah, Joash, and Amaziah</strong>. Joram was the father of Ahaziah; Ahaziah of Joash; Joash of Amaziah; Amaziah of Uzziah (Azariah). Why does Matthew skip them?</p>
+<ul class="bullets">
+<li><strong>To preserve the fourteen-fourteen-fourteen structure.</strong> Matthew has a theological count to keep.</li>
+<li><strong>The Hebrew idiom of "fatherhood."</strong> The verb <span class="heb">יָלַד</span> (<em>yalad</em>, "to beget") in Hebrew genealogies frequently means "to be ancestor of," not strictly "to be biological father of." There is no deception — every Jewish reader would understand.</li>
+<li><strong>A theological reason favored by Jerome and many Fathers:</strong> the three omitted kings were notoriously wicked, descended from Ahab and Jezebel through Joram's marriage to Athaliah. The curse of Ahab's house (1 Kgs 21:21) — that his descendants would be cut off — may be reflected here: their names are blotted from the messianic line, even as their blood flowed in it.</li>
+<li><strong>Jechoniah and the curse of Jeremiah.</strong> Jeremiah 22:30 pronounced that no descendant of Jechoniah would prosper on David's throne. By including Jechoniah, Matthew confronts this directly: Jesus is the legal heir of David <em>through Joseph</em>, but he is not the <em>biological</em> son of Joseph and so does not inherit the curse. The Virgin Birth is the only key that opens both locks: legal Davidic descent and the breaking of the curse.</li>
+</ul>
+<h3 id="missing-kings-the-variant-readings-asaph-and-amos">The Variant Readings: "Asaph" and "Amos"</h3>
+<p>Many of the best ancient Greek manuscripts (including Codex Sinaiticus and Vaticanus) read <strong>Asaph</strong> at Mt 1:7–8 (instead of the historical king Asa) and <strong>Amos</strong> at Mt 1:10 (instead of king Amon). The RSV-2CE follows this textual evidence with "Asaph" and "Amos."</p>
+<ul class="bullets">
+<li><strong>Asaph</strong> is the great psalmist (Pss 50, 73–83). To name him in the messianic line is to evoke the songs of David's worship.</li>
+<li><strong>Amos</strong> is the eighth-century BC prophet of justice.</li>
+</ul>
+<p>These spellings may reflect actual variations in pronunciation or transliteration of the Hebrew names. Some scholars suggest Matthew (or a very early copyist) deliberately used the spellings to suggest that the line of David includes not just kings but psalmists and prophets — that the Messiah inherits the threefold office of prophet, priest, and king. (The Catechism takes up this triplex office at <strong>CCC 436</strong>.)</p>
+<!-- ====== § 7 JOSEPH ====== -->
+<h2 class="section" id="joseph"><span class="num">§ 7</span>Joseph &amp; the Annunciation</h2>
+<p class="sub">Verses 18–25 · The hidden conception, the just man, the angelic dream</p>
+<p>The second half of the chapter answers the question buried in the genealogy: <em>how, exactly, is Jesus the Son of David if Joseph is not his biological father?</em> Matthew unfolds the mystery slowly, in narrative beats.</p>
+<div class="verse-block">
+<span class="vref">Mt 1:18 — "When his mother Mary had been betrothed to Joseph"</span>
+<p>The Greek <span class="greek">μνηστευθείσης</span> (<em>mnēsteutheisēs</em>) refers to <strong>Jewish betrothal</strong> — a legally binding contract called <em>kiddushin</em> in Hebrew. Betrothal in first-century Judaism was not engagement as we know it. It was the first stage of marriage. The bride and groom were already husband and wife in law; only the second stage (<em>nissuin</em>, the bringing of the bride into the husband's home, usually about a year later) consummated the union.</p>
+<p>This is why, when Mary is found with child, Joseph is described as planning to "divorce her" (1:19): nothing less than divorce could dissolve the bond. And it is why the angel can say in 1:20 <em>"take Mary your wife"</em> — Greek <span class="greek">τὴν γυναῖκά σου</span>, "your <em>woman</em>/wife" — using the term that fits her actual legal status.</p>
+</div>
+<div class="verse-block">
+<span class="vref">Mt 1:18 — "she was found to be with child of the Holy Spirit"</span>
+<p>Greek <span class="greek">εὑρέθη ἐν γαστρὶ ἔχουσα ἐκ Πνεύματος Ἁγίου</span>. The narrator tells the reader at once what Joseph at this point does not yet know. The cause is the Holy Spirit — language that recalls Genesis 1:2, where the <em>ruach</em> of God hovers over the deep at the first creation. In Mary's womb, a new creation begins.</p>
+<p>Note: Matthew is sparing. He does not say <em>how</em>. There is no mythological coupling, no "divine seed" theology of the surrounding paganism. The Spirit "comes upon" (Luke 1:35); a Person is conceived. Matthew lets the mystery be mystery.</p>
+</div>
+<div class="verse-block">
+<span class="vref">Mt 1:19 — "her husband Joseph, being a just man"</span>
+<p>The word is <span class="greek">δίκαιος</span> (<em>dikaios</em>) — "righteous," "just," in the deep biblical sense of one who is rightly conformed to the will of God. (See word card below.) The Fathers offer three readings, not mutually exclusive:</p>
+<ul class="bullets">
+<li><strong>Reading 1 (Justice toward Mary):</strong> Joseph believed Mary had been unfaithful but, out of mercy, chose private divorce rather than public exposure. The Law of Deuteronomy 22:23–24 permitted (some thought required) capital punishment for adultery during betrothal; Joseph chose mercy. So <strong>St. Augustine</strong>, <strong>St. John Chrysostom</strong>, and most modern Catholic exegetes.</li>
+<li><strong>Reading 2 (Reverence before mystery):</strong> Joseph knew, or suspected, that Mary's conception was supernatural — and recoiled from claiming as his wife one set apart for God. He sought to withdraw not in shame but in awe. So <strong>St. Bernard of Clairvaux</strong> and a strand of medieval mysticism.</li>
+<li><strong>Reading 3 (The legal scruple):</strong> Joseph, knowing the child was not his and not knowing the cause, felt bound by the Law not to claim what was not his. His "justice" was strict obedience to Torah. So <strong>St. Jerome</strong>, partly.</li>
+</ul>
+<p>The dominant Catholic reading is the first, often with a touch of the second. Either way, "just" here is not mere legalism but covenant fidelity colored by mercy. The angel comes to a man whose heart is already disposed for grace.</p>
+</div>
+<div class="verse-block">
+<span class="vref">Mt 1:20 — "Joseph, son of David, do not fear"</span>
+<p>The angelic address is precise. By calling Joseph "son of David," the angel makes clear that <em>this man</em> — by accepting Mary and the child — will be the link by which Jesus is enrolled in David's house. Joseph's "yes" is not minor; it is the means by which the prophecy of 2 Samuel 7:12–16 finds its fulfillment.</p>
+<p>"Do not fear" — the same words spoken to Abraham (Gen 15:1), to Hagar (Gen 21:17), to Isaac (Gen 26:24), to Jacob (Gen 46:3), to Moses (Num 21:34), to David (1 Chr 28:20), and to Mary herself in Luke 1:30. It is the formula of divine assurance at the brink of mission.</p>
+</div>
+<div class="verse-block">
+<span class="vref">Mt 1:21 — "you shall call his name Jesus, for he will save his people from their sins"</span>
+<p><strong>Jesus</strong> — Greek <span class="greek">Ἰησοῦς</span> (<em>Iēsous</em>), from Hebrew <span class="heb">יֵשׁוּעַ</span> (<em>Yeshua</em>), a late form of <span class="heb">יְהוֹשֻׁעַ</span> (<em>Yehoshua</em>, "Joshua") meaning <strong>"Yahweh saves"</strong> or "Yahweh is salvation."</p>
+<p>The name is interpreted in the very verse it is given: <em>"for he will save (</em><span class="greek">σώσει</span><em>) his people from their sins."</em> Three things to note:</p>
+<ul class="bullets">
+<li><strong>He will save</strong> — not merely "he is sent to save" or "he proclaims salvation." The Christ himself is the agent of salvation. To name him "God saves" is to identify his action with God's own.</li>
+<li><strong>From their sins</strong> — not from Roman oppression, not from political enemies. Matthew sets up at once that Jesus' kingdom is not what the messianic expectations of his day assumed.</li>
+<li><strong>Joseph names him.</strong> In Jewish law, the right to name a child belonged to the father; by naming Jesus, Joseph formally adopts and acknowledges him as son and heir, transmitting Davidic descent. This is foundational for Catholic teaching on St. Joseph (CCC 437, 532).</li>
+</ul>
+</div>
+<div class="verse-block">
+<span class="vref">Mt 1:22–23 — "All this took place to fulfill what the Lord had spoken by the prophet"</span>
+<p>The first of Matthew's <em>formula citations</em> — there will be ten — appears here. He quotes Isaiah 7:14: <em>"Behold, a virgin shall conceive and bear a son, and his name shall be called Emmanuel."</em></p>
+<p>Isaiah's prophecy was originally delivered to King Ahaz (an ancestor of Jesus, named in 1:9) around 735 BC. Ahaz faced invasion by Israel and Syria; Isaiah promised that God would give a sign — a child whose birth would mark the deliverance of Judah. The Hebrew word is <span class="heb">עַלְמָה</span> (<em>almah</em>, "young woman of marriageable age"). The Greek translators of the Septuagint in the third century BC rendered it <span class="greek">παρθένος</span> (<em>parthenos</em>, "virgin") — a translation choice that was not contested by Jewish scholars for two centuries.</p>
+<p>Matthew follows the LXX: <span class="greek">ἡ παρθένος ἐν γαστρὶ ἕξει</span>. He sees in Isaiah's prophecy a near-term sign for Ahaz <em>and</em> a far-reaching promise consummated only in the Virgin Mary. This is the Catholic principle of the <strong>plenior sensus</strong> — the "fuller sense" of Scripture, the deeper meaning intended by the Holy Spirit and unfolded over time.</p>
+<p>"Emmanuel" — Hebrew <span class="heb">עִמָּנוּ אֵל</span> (<em>'Immanu El</em>) — literally "with-us God." Three syllables; three articles of faith: <em>'immanu</em> ("with us"), <em>El</em> ("God"). Matthew translates for his readers: <em>"which means, God with us."</em> Cf. Isa 8:8, 10. The whole Gospel of Matthew is bracketed by this name: at the beginning, the child is Emmanuel; at the end, the risen Christ promises, <em>"I am with you always, to the close of the age"</em> (28:20).</p>
+</div>
+<div class="verse-block">
+<span class="vref">Mt 1:24–25 — "He took his wife but knew her not until she had borne a son"</span>
+<p>This single verse has generated immense theological reflection. The Greek <span class="greek">καὶ οὐκ ἐγίνωσκεν αὐτὴν ἕως οὗ ἔτεκεν υἱόν</span> can be translated literally as "and he was not knowing her until she bore a son." Two questions arise:</p>
+<h5>1. "He knew her not" — until?</h5>
+<p>The Greek <span class="greek">ἕως</span> (<em>heōs</em>, "until") <strong>does not imply a change after the event</strong>. The same construction appears in 2 Samuel 6:23 ("Michal had no child <em>until</em> the day of her death" — clearly she had none afterward either); in Mt 28:20 ("I am with you always <em>until</em> the close of the age" — Christ does not leave us afterward); in 1 Tim 4:13. The Greek <em>heōs</em> sets a boundary marker; it makes no statement about what lies beyond.</p>
+<p>The Church reads this verse in light of the constant tradition: <strong>Mary remained ever-virgin</strong> — <em>aeiparthenos</em> in Greek, defined doctrinally as early as the Council of Constantinople II (553) and held universally by the Fathers from at least the second century. (See CCC 499–501.)</p>
+<h5>2. "Until she had borne a son" — does this imply later children?</h5>
+<p>The Greek <span class="greek">υἱόν</span> (without article) is best translated <em>"a son,"</em> referring to Jesus alone. The verse emphasizes only what Joseph did <em>not</em> do <em>before</em> the birth: he did not have marital relations during the period when the conception might have appeared natural. The text says nothing about afterward; it presumes nothing. The reading "until... and afterward" must be imported from outside the text.</p>
+<p>What of the "brothers" of Jesus (Mt 13:55, etc.)? Greek <span class="greek">ἀδελφός</span> (<em>adelphos</em>) regularly translates Hebrew <span class="heb">אָח</span> (<em>'ah</em>) and Aramaic <em>aha'</em>, which mean any near kinsman — brother, half-brother, cousin, nephew. Genesis 14:14 calls Lot Abraham's "brother" (he was his nephew). The Church Fathers, including Jerome who knew the languages best, identified the "brothers of the Lord" as cousins, the children of Mary of Clopas (cf. Jn 19:25). The perpetual virginity is doctrinally definitive (Lateran Council, AD 649; CCC 499–501).</p>
+</div>
+<!-- ====== § 8 GREEK WORD STUDIES ====== -->
+<h2 class="section" id="greek"><span class="num">§ 8</span>Greek Word Studies</h2>
+<p class="sub">Key terms from the original New Testament Greek (Koine)</p>
+<div class="word-card">
+<span class="label-tag greek">Mt 1:1, 1:18</span>
+<div class="greek-headword">γένεσις</div>
+<div class="word-translit">genesis</div>
+<div class="word-gloss">origin · genealogy · creation</div>
+<div class="word-body">
+<p>The same word appears at 1:1 (<em>"the book of the geneseōs"</em>) and 1:18 (<em>"the geneseōs of Jesus Christ"</em>) — bracketing the whole chapter. <em>Genesis</em> means more than "birth"; it means <em>origin</em>, <em>coming-into-being</em>. The Greek title of the first book of the Bible is <em>Genesis</em>.</p>
+<p>Matthew's choice of word, doubled, signals: this is the Genesis of the New Creation. Jesus is the new beginning. The Fathers read this as a christological revelation hidden in a syntactic echo: just as the first <em>genesis</em> was of all creation, the second <em>genesis</em> is the recreation of all things in the Word made flesh.</p>
+</div>
+</div>
+<div class="word-card">
+<span class="label-tag greek">Mt 1:1, 1:16, 1:17, 1:18</span>
+<div class="greek-headword">Χριστός</div>
+<div class="word-translit">Christos</div>
+<div class="word-gloss">anointed one · messiah</div>
+<div class="word-body">
+<p>The Greek translation of Hebrew <span class="heb">מָשִׁיחַ</span> (<em>Mashiach</em>, "Messiah"). In ancient Israel, kings, priests, and prophets were anointed with oil as a sign of consecration. Saul, David, and his line are <em>anointed</em>. The "Lord's Anointed" became the standard title for the future Davidic king of Israel.</p>
+<p>In Matthew, "Christ" is almost a title rather than a name: "Jesus who is called <em>Christ</em>" (1:16, 27:17, 27:22). The whole genealogy moves toward this word — and the rest of the Gospel will demonstrate that this Jesus is, indeed, the Anointed One promised from of old.</p>
+</div>
+</div>
+<div class="word-card">
+<span class="label-tag heb">Mt 1:21</span>
+<div class="greek-headword heb">יֵשׁוּעַ</div>
+<div class="word-translit">Yeshua → Greek Iēsous (Ἰησοῦς)</div>
+<div class="word-gloss">"Yahweh is salvation"</div>
+<div class="word-body">
+<p>A late, contracted form of <em>Yehoshua</em> ("Joshua"). Joshua led Israel into the Promised Land; <em>Yeshua</em> leads humanity into the true Promised Land. The Fathers (especially Origen and Jerome) saw this typology everywhere: Joshua circumcised the people at Gilgal — Christ circumcises the heart; Joshua brought down Jericho's walls — Christ brings down the wall of sin and death.</p>
+<p>The name itself contains the divine name (<em>YHWH</em>) and the verb "to save" — so Matthew's gloss is exact: <em>"he will save his people from their sins."</em> To pronounce <em>Yeshua</em> is to confess what he is.</p>
+</div>
+</div>
+<div class="word-card">
+<span class="label-tag greek">Mt 1:19</span>
+<div class="greek-headword">δίκαιος</div>
+<div class="word-translit">dikaios</div>
+<div class="word-gloss">just · righteous · upright</div>
+<div class="word-body">
+<p>Translates Hebrew <span class="heb">צַדִּיק</span> (<em>tsaddiq</em>), the all-important biblical category for one rightly ordered toward God and neighbor — the same word used of Noah (Gen 6:9) and Abraham's "righteousness reckoned to him by faith" (Gen 15:6). It denotes not mere law-keeping but covenant fidelity colored by mercy.</p>
+<p>To call Joseph "dikaios" is to set him in the company of the great covenant figures of Israel. He is the last of the Old Testament saints and the first of the New.</p>
+</div>
+</div>
+<div class="word-card">
+<span class="label-tag greek">Mt 1:19</span>
+<div class="greek-headword">δειγματίσαι</div>
+<div class="word-translit">deigmatisai</div>
+<div class="word-gloss">to expose publicly · to make a public spectacle</div>
+<div class="word-body">
+<p>A rare, severe word. Used elsewhere in the NT only at Colossians 2:15, where Christ "makes a public spectacle" of the principalities and powers in his cross. Joseph refuses to do to Mary what Christ does to the demonic powers. The verb tells us the depth of his mercy: he will not even <em>display</em> what he believes to be her sin.</p>
+</div>
+</div>
+<div class="word-card">
+<span class="label-tag greek">Mt 1:23</span>
+<div class="greek-headword">παρθένος</div>
+<div class="word-translit">parthenos</div>
+<div class="word-gloss">virgin</div>
+<div class="word-body">
+<p>The standard Greek word for a virgin — a young woman who has not had sexual relations. Used here in the LXX of Isaiah 7:14 (where the Hebrew <em>almah</em>, "young woman of marriageable age," is rendered <em>parthenos</em> by the Jewish translators of the third century BC).</p>
+<p>Some modern commentators try to dilute <em>parthenos</em> to mean simply "young woman" — but the Greek language has a different word for that (<em>neanis</em>), and the translators chose the stronger term. Matthew, writing 250+ years after the LXX, takes their reading as authoritative: the prophecy speaks of a <em>virgin</em>. And he means it strictly. Mary is <em>parthenos</em> when she conceives, when she bears, and — the Church holds — ever after.</p>
+</div>
+</div>
+<div class="word-card">
+<span class="label-tag heb">Mt 1:23</span>
+<div class="greek-headword heb">עִמָּנוּ אֵל</div>
+<div class="word-translit">'Immanu El  →  Greek <span class="greek">Ἐμμανουήλ</span> (Emmanouēl)</div>
+<div class="word-gloss">"with us — God"</div>
+<div class="word-body">
+<p>Two words in Hebrew: <em>'immanu</em> ("with us") and <em>El</em> ("God"). The order is striking — <em>"with us"</em> stands first, as if the divine condescension is named before the divinity itself. This is the heart of the Incarnation: God whose first attribute, when he comes in flesh, is to be <em>with us</em>.</p>
+<p>The Greek form <span class="greek">Ἐμμανουήλ</span> (<em>Emmanouēl</em>) is a direct transliteration of the Hebrew, preserved by Matthew alongside his Greek gloss <span class="greek">μεθ' ἡμῶν ὁ Θεός</span> (<em>meth' hēmōn ho Theos</em>, "God with us"). Matthew's bilingual care signals that this name is not a translation but a proper name — a title borne by Christ.</p>
+<p>The name appears three times in Isaiah (7:14; 8:8; 8:10), each time pointing to divine deliverance in human history. Matthew's choice of this prophecy — and his explicit translation for Greek readers — sets the keynote for his entire Gospel. The last words of Matthew (28:20) — <em>"behold, I am with you always"</em> — answer the first.</p>
+</div>
+</div>
+<div class="word-card">
+<span class="label-tag greek">Mt 1:25</span>
+<div class="greek-headword">ἕως</div>
+<div class="word-translit">heōs</div>
+<div class="word-gloss">until · up to the point that</div>
+<div class="word-body">
+<p>A simple preposition with enormous theological weight. As noted in §6, <em>heōs</em> sets a boundary in time but makes no claim about what follows. The English "until" carries an implication ("and after") that the Greek does not. To read Mt 1:25 as implying that Joseph "knew" Mary <em>after</em> Jesus' birth is to import an English idiom into a Greek text. The Fathers, fluent in both Greek and Aramaic, never made that mistake.</p>
+<p>Compare: <em>"I am with you always, until [<span class="greek">ἕως</span>] the close of the age"</em> (28:20). Will Christ <em>cease</em> to be with us after the close of the age? Of course not — and no one reads it that way. The same logic applies in 1:25.</p>
+</div>
+</div>
+<!-- ====== § 9 TYPOLOGY ====== -->
+<h2 class="section" id="typology"><span class="num">§ 9</span>Jewish Roots &amp; Typology</h2>
+<p class="sub">Old Testament threads gathered into Matthew 1</p>
+<h3 id="typology-1-the-two-covenants-named">1. The Two Covenants Named</h3>
+<p>"The son of David, the son of Abraham" (1:1) names two covenants that frame the Old Testament:</p>
+<ul class="bullets">
+<li><strong>The Abrahamic Covenant</strong> (Gen 12:1–3; 15; 17; 22:18) — promise of land, descendants, and <em>blessing for all nations</em>. The universal note.</li>
+<li><strong>The Davidic Covenant</strong> (2 Sam 7:12–16) — promise of an eternal throne and an eternal son. The royal note.</li>
+</ul>
+<p>Jesus, "son of David, son of Abraham," inherits both. He is king of Israel and blessing to the world.</p>
+<h3 id="typology-2-new-adam-new-creation">2. New Adam, New Creation</h3>
+<p>The phrase "book of the genesis" (1:1) echoes Genesis 5:1: <em>"This is the book of the generations of Adam."</em> Matthew is signaling that the story of humanity, which began with Adam, finds its second beginning in Jesus. St. Paul will develop this fully: <em>"As in Adam all die, so also in Christ shall all be made alive"</em> (1 Cor 15:22; cf. Rom 5:12–21). The Fathers — Irenaeus most splendidly in <em>Adversus Haereses</em> — wove this into the doctrine of <strong>recapitulation</strong>: Christ <em>re-heads</em> the human story.</p>
+<h3 id="typology-3-the-new-israel-twelve-patriarchs-twelve-apostles">3. The New Israel — Twelve Patriarchs, Twelve Apostles</h3>
+<p>The genealogy mentions Jacob (1:2), whose twelve sons become the twelve tribes. By the time we reach Matthew 10, Jesus will have called twelve apostles. The new Israel is being constituted — not by blood but by faith.</p>
+<h3 id="typology-4-the-aqedah-the-binding-of-isaac-genesis-22">4. The Aqedah (the Binding of Isaac) — Genesis 22</h3>
+<p>Mt 1:2 names Abraham, then Isaac. The reader who knows Genesis 22 cannot help but remember: Abraham was asked to offer his only son. Isaac carried the wood for his own sacrifice up the mountain. A ram was provided in his place. The Church Fathers (Origen, Augustine, the Liturgy of the Easter Vigil) read the Aqedah as the foreshadowing of the Father offering his only Son on Calvary — who alone carried his cross up the hill and was not replaced. Matthew's first three words begin to unfurl this.</p>
+<h3 id="typology-5-the-annunciation-pattern">5. The Annunciation Pattern</h3>
+<p>The angelic announcement to Joseph in 1:20–21 follows a pattern repeated throughout the Old Testament: appearance to a chosen figure; the formula <em>"do not fear"</em>; an announcement of an extraordinary birth; the giving of a divinely chosen name; a statement of the child's destiny. We see this with:</p>
+<ul class="bullets">
+<li><strong>Isaac</strong> — Gen 17:15–21; 18:9–15</li>
+<li><strong>Samson</strong> — Judg 13:2–7</li>
+<li><strong>Samuel</strong> — 1 Sam 1:11, 17</li>
+<li><strong>John the Baptist</strong> — Lk 1:11–20 (just before this!)</li>
+<li><strong>Jesus to Mary</strong> — Lk 1:26–38</li>
+</ul>
+<p>Joseph's dream-annunciation belongs in this prophetic pattern, anchoring Jesus' birth as the climax of God's history of providential interventions.</p>
+<h3 id="typology-6-the-emmanuel-prophecy-isaiah-714">6. The Emmanuel Prophecy (Isaiah 7:14)</h3>
+<p>The historical Isaiah delivered this prophecy in c. 735 BC to King Ahaz of Judah (who appears in Matthew's genealogy at 1:9). The original setting was the Syro-Ephraimite crisis: Israel and Syria threatened Judah. God offered Ahaz "a sign as deep as Sheol or as high as heaven." Ahaz refused; God gave the sign anyway — a child to be born, named "God-with-us," before whose maturity the threatening kings would be desolate.</p>
+<p>Catholic exegesis sees in Isaiah's words both a near-term meaning (probably a child of Ahaz's own household, likely Hezekiah, who would be a sign of God's faithfulness) and a far-term, fuller meaning (consummated in the Virgin Mary's Son). This is the <em>plenior sensus</em>, the principle by which the inspired text holds more than its first reader could perceive — and yet the deeper meaning is genuinely <em>there</em>, intended by the Author who guides history itself.</p>
+<h3 id="typology-7-bethlehem-and-the-house-of-bread">7. Bethlehem &amp; the House of Bread</h3>
+<p>Though Bethlehem is not named in chapter 1 (it appears in chapter 2), the genealogy is steeped in Bethlehem: Boaz and Ruth's story is set there; David was born there; the prophet Micah foretold the Messiah's birth there. The name means "house of bread" in Hebrew (<em>Beit-Lehem</em>) — and the one to be born there, the Catechism reminds us (<strong>CCC 1382</strong>), is the Bread of Life given for the life of the world. The Eucharistic note is sounded already in the place of his birth.</p>
+<!-- ====== § 10 CATHOLIC DOCTRINE ====== -->
+<h2 class="section" id="doctrine"><span class="num">§ 10</span>Catholic Doctrine: What the Church Holds</h2>
+<p class="sub">Catechism of the Catholic Church references</p>
+<p>The mysteries of Matthew 1 are not peripheral. They are foundational. Here are the relevant <em>Catechism</em> sections, which the Church refers to in formal teaching:</p>
+<ul class="ccc-list">
+<li><strong>CCC 422–423 — "The Good News: God has sent his Son."</strong> The fundamental confession of Christian faith is that Jesus is the Christ, the Son of the living God. Matthew's opening verse states this confession.</li>
+<li><strong>CCC 436 — "Christ — Anointed."</strong> The name <em>Christ</em> means "Anointed" (Messiah). Jesus is the Anointed One in whom prophet, priest, and king meet.</li>
+<li><strong>CCC 437 — "Joseph the just man."</strong> Joseph, called by name, takes Mary as his wife and the child Jesus as his own, transmitting Davidic descent through legal paternity.</li>
+<li><strong>CCC 484–486 — The Annunciation.</strong> Mary's conception of Christ "by the Holy Spirit" is the inauguration of "the fullness of time."</li>
+<li><strong>CCC 487 — "What the Catholic faith believes about Mary is based on what it believes about Christ."</strong> Marian doctrine is christological doctrine.</li>
+<li><strong>CCC 488–489 — Mary in the providence of the Old Covenant.</strong> Throughout the OT, women like Sarah, Hannah, and the four named in Matthew's genealogy prepared the way for Mary.</li>
+<li><strong>CCC 496–498 — Virginal conception "by the Holy Spirit."</strong> The Church confesses that Jesus was conceived "by the power of the Holy Spirit, born of the Virgin Mary," not by human seed.</li>
+<li><strong>CCC 499–501 — Mary's Perpetual Virginity.</strong> Mary remained ever-virgin (<em>aeiparthenos</em>) — before, during, and after the birth of Christ. The "brothers" of Jesus in the Gospels are kinsmen, not children of Mary.</li>
+<li><strong>CCC 502–507 — The meaning of the Virgin Birth.</strong> The Virgin Birth manifests that Jesus is true God and true Man; that Mary's whole life is consecrated to God; that the Church herself, virgin and mother, is prefigured in Mary.</li>
+<li><strong>CCC 511 — The Virgin Mary cooperates by free faith.</strong> Cf. Joseph's "yes" of obedience as the male counterpart.</li>
+<li><strong>CCC 525–526 — The mystery of the Incarnation.</strong> The Son of God became man for our salvation; he humbled himself to share our humanity.</li>
+<li><strong>CCC 532 — Joseph's silent obedience.</strong> Joseph manifests the obedience of faith that lay at the heart of his vocation.</li>
+<li><strong>CCC 559 — "Son of David."</strong> The royal messianic title that frames Matthew's entire Gospel.</li>
+<li><strong>CCC 422 — "In due time God's only-begotten Son was made man" (Gal 4:4).</strong> The whole of the OT was a preparation for this moment.</li>
+<li><strong>CCC 2666 — The name of Jesus.</strong> "Yeshua" means "God saves." The Church confesses this name as containing all things.</li>
+<li><strong>CCC 2812 — "Hallowed be thy name" — the name of Jesus.</strong> In him, the Father's name is hallowed.</li>
+</ul>
+<h3 id="doctrine-the-dogmatic-stakes">The Dogmatic Stakes</h3>
+<div class="panel byz">
+<p>Two truths of the Catholic Faith stand or fall with Matthew 1:</p>
+<ol class="bullets">
+<li><strong>The Incarnation.</strong> If Christ is not conceived of the Holy Spirit, he is not God-with-us. The whole salvific economy collapses. This is why the great christological councils — Nicaea (325), Ephesus (431), Chalcedon (451) — formulated the dogma with such care. Matthew 1 is one of their primary scriptural texts.</li>
+<li><strong>The Theotokos.</strong> Because Mary conceives and bears Christ, who is one Person in two natures, she is rightly called <em>Theotokos</em> — Mother of God. This was defined at the Council of Ephesus (431) against Nestorius. The genealogy of 1:1–17 is the human nature; the conception of 1:18–25 is the divine origin; the two converge in one Mother.</li>
+</ol>
+<p>To deny the virginal conception is not merely to question a single verse — it is to undo the foundation on which the Church confesses Christ as God and Mary as the Mother of God. The Church has held this from the earliest moment.</p>
+</div>
+<!-- ====== § 11 CATHOLIC & PROTESTANT VIEWS ====== -->
+<h2 class="section" id="protestant"><span class="num">§ 11</span>Where Catholics and Protestants Differ</h2>
+<p class="sub">Five disagreements that emerge from Matthew 1 — and how the Catholic Church responds</p>
+<p>Several enduring Catholic-Protestant disagreements take their start from this chapter. The disagreements are real, but the common ground is greater than the divisions: both traditions confess the divinity of Christ, the virginal conception, the inerrancy of Scripture, and the fulfillment of OT prophecy in Jesus. What follows treats the points of <em>genuine</em> disagreement charitably — presenting the Protestant case fairly, then offering the Catholic position with its Scriptural, Patristic, and rational defenses.</p>
+<p style="font-style: italic; color: var(--ink-soft);">A note on charity: "Protestant" covers an enormous range — Lutherans, Anglicans, Reformed, Methodists, Baptists, Pentecostals, non-denominational evangelicals — and they do not agree on these matters among themselves. What follows generalizes the modern evangelical-Protestant view that most often comes up in conversation. Where the magisterial Reformers (Luther, Calvin, Wesley) actually agreed with the Catholic position, that is noted — and the historical fact is striking.</p>
+<!-- DIFFERENCE 1: PERPETUAL VIRGINITY -->
+<div class="compare">
+<div class="compare-header">
+<span class="label-mini">Difference I</span>
+        The Perpetual Virginity of Mary
+      </div>
+<div class="compare-cols">
+<div class="compare-col protestant">
+<h5>Typical Protestant View</h5>
+<p>Most contemporary Protestants hold that Mary was a virgin <em>at the conception</em> of Jesus but later had normal marital relations with Joseph and bore other children. The argument rests on:</p>
+<ul>
+<li><strong>Mt 1:25</strong> — "he knew her not <em>until</em> she had borne a son" implies he did know her afterward.</li>
+<li><strong>"Firstborn"</strong> (Lk 2:7) implies later children.</li>
+<li><strong>"Brothers and sisters"</strong> of Jesus (Mt 13:55–56; Mk 6:3) are understood as biological siblings.</li>
+<li>Marital relations are good and commanded (Gen 1:28; 1 Cor 7:5), so the Catholic teaching seems to disparage marriage.</li>
+</ul>
+</div>
+<div class="compare-col catholic">
+<h5>The Catholic Position</h5>
+<p>Mary remained perpetually virgin — <em>aeiparthenos</em> — before, during, and after the birth of Christ. This has been the constant teaching of the Catholic and Orthodox Churches from the apostolic age. It is dogmatically defined (Lateran Synod, AD 649; affirmed throughout conciliar tradition) and held as <em>de fide</em> — a matter of divine and Catholic faith.</p>
+<ul>
+<li>Mary's womb, having borne the Son of God, is consecrated wholly to him.</li>
+<li>She is the New Ark of the Covenant — the Old Ark could touch no common use (1 Sam 6:7; 2 Sam 6:6–7).</li>
+<li>She is the New Eve, undoing Eve's disobedience by total fidelity.</li>
+<li>Her virginity is a sign of the Church herself — virgin in faith, mother of many.</li>
+</ul>
+</div>
+</div>
+<div class="compare-defense">
+<h5>The Catholic Defense</h5>
+<p><strong>1. On "until" (Mt 1:25).</strong> The Greek <span class="greek">ἕως</span> (<em>heōs</em>) sets a boundary but does not imply a change after. Compare 2 Sam 6:23 ("Michal had no child <em>until</em> the day of her death" — she had none after either) and especially Mt 28:20: "I am with you always, <em>until</em> the close of the age" — Christ does not leave us after the close of the age. Matthew's point in 1:25 is not what Joseph did <em>after</em>, but what he did <em>not</em> do <em>before</em>: he affirmed Mary's virginity at the conception.</p>
+<p><strong>2. On "firstborn" (Lk 2:7).</strong> In Hebrew and Greek, <em>firstborn</em> (<span class="greek">πρωτότοκος</span>, <em>prōtotokos</em>) is a legal and cultic category from Exodus 13:2 — "Consecrate to me every firstborn." It denotes the one who opens the womb and bears legal privileges and duties; it does not require subsequent siblings. An only child is "firstborn." A tombstone inscription found in Egypt commemorates a Jewish woman who died "giving birth to her firstborn son" — there were no others.</p>
+<p><strong>3. On the "brothers and sisters of Jesus."</strong> Greek <span class="greek">ἀδελφός</span> (<em>adelphos</em>) regularly renders the Semitic <span class="heb">אָח</span> (<em>'ah</em>), which means any near kinsman — half-brother, cousin, nephew, even fellow tribesman. Genesis 14:14 calls Lot Abraham's "brother" (he was his nephew). Mt 27:56 names James and Joses as sons of "the other Mary" — explicitly distinguished from the mother of Jesus. Jn 19:25 identifies that other Mary as "Mary of Clopas." These "brothers" are cousins. Decisively: if they were Mary's children, why does the dying Christ entrust Mary to the Apostle John (Jn 19:26–27)? Jewish custom required care of a widowed mother by her own sons.</p>
+<p><strong>4. The historical surprise.</strong> Martin Luther, John Calvin, Huldrych Zwingli, and John Wesley — <em>all four founders of the major Protestant traditions</em> — held Mary's perpetual virginity firmly. Luther: "Christ was Mary's only child, and the Virgin Mary bore no children besides him" (<em>Sermons on John</em>, ch. 1–4). Calvin: "The inference [from Mt 1:25] is too forced; no man will obstinately keep up the argument, except from an extreme fondness for disputation" (<em>Commentary on Matthew</em> 1:25). The rejection of perpetual virginity is a recent development, less than 200 years widespread.</p>
+<p><strong>5. Patristic unanimity.</strong> The doctrine is held by every Father who addresses it: <em>Protoevangelium of James</em> (c. AD 150), Origen, Hilary of Poitiers, Athanasius, Epiphanius, Ambrose, Jerome (the great defender in <em>Against Helvidius</em>), Augustine, Pope Leo the Great, John Damascene. There is no patristic dissent. The first Christian to deny it (Helvidius, c. AD 380) was rebutted by the entire Church.</p>
+</div>
+</div>
+<!-- DIFFERENCE 2: BROTHERS OF JESUS -->
+<div class="compare">
+<div class="compare-header">
+<span class="label-mini">Difference II</span>
+        The "Brothers and Sisters" of Jesus
+      </div>
+<div class="compare-cols">
+<div class="compare-col protestant">
+<h5>Typical Protestant View</h5>
+<p>The passages naming "brothers" (James, Joses, Simon, Judas — Mt 13:55) and "sisters" of Jesus are read at face value: they are Mary and Joseph's other biological children. The most natural English meaning of "brother" is sibling, and there is no need to look further.</p>
+<p>This view, championed by Helvidius in the late fourth century, is the dominant Protestant position today.</p>
+</div>
+<div class="compare-col catholic">
+<h5>The Catholic Position</h5>
+<p>The "brothers" of Jesus are kinsmen — cousins or, in some accounts, half-brothers from a possible prior marriage of Joseph (a widower). There are two main Catholic explanations:</p>
+<ul>
+<li><strong>The Hieronymian view</strong> (St. Jerome, dominant in the Latin West): they are cousins, the children of Mary of Clopas — almost certainly Mary's sister or sister-in-law (Jn 19:25).</li>
+<li><strong>The Epiphanian view</strong> (St. Epiphanius, common in the Eastern tradition): they are children of Joseph by a prior marriage before he was betrothed to Mary.</li>
+</ul>
+<p>Either explanation is fully consistent with Mary's perpetual virginity. The Catechism teaches the doctrine without obliging Catholics to choose between these explanations (CCC 500).</p>
+</div>
+</div>
+<div class="compare-defense">
+<h5>The Catholic Defense</h5>
+<p><strong>The decisive textual evidence:</strong></p>
+<p><strong>1. Mt 27:56 and Mk 15:40</strong> — At the cross, alongside "Mary the mother of Jesus" stand "Mary the mother of James and Joses" (Mark adds "the younger") and "Mary [the wife or daughter] of Clopas" (John 19:25). The mother of James and Joses is named — and she is <em>not</em> the mother of Jesus. Yet earlier (Mt 13:55), James and Joses are called "brothers" of Jesus. The only coherent reading: they are cousins.</p>
+<p><strong>2. John 19:26–27 — The decisive scene.</strong> As Jesus dies, he entrusts Mary to the Apostle John: <em>"Behold, your mother."</em> John "took her into his own home." This makes no sense if Mary had other sons. In first-century Judaism, the care of a widowed mother was the sacred obligation of her surviving sons; she would never be entrusted to a non-relative if biological sons existed. The text presupposes she had no other children.</p>
+<p><strong>3. The Greek-Hebrew idiom.</strong> Hebrew has no separate word for "cousin." All near male kinsmen are <em>'ah</em> ("brother"); when translated literally into Greek, this becomes <em>adelphos</em>. The Septuagint translators routinely render "uncle" or "cousin" as "brother." Genesis 13:8 calls Lot Abraham's "brother" — but Lot is his nephew (Gen 11:27). 1 Chronicles 23:21–22 calls Jair's daughters' husbands their "brothers" — but they are cousins. The pattern is universal in biblical Hebrew/Greek.</p>
+<p><strong>4. The "elder brother" problem.</strong> If James, Joses, Simon, and Jude were younger sons of Joseph and Mary, why do they presume to instruct Jesus and tell him what to do (Mk 3:21, 31; Jn 7:3–5)? In Jewish culture, younger siblings did not lecture the eldest. Their behavior fits older relatives or older half-brothers — never younger biological siblings.</p>
+</div>
+</div>
+<!-- DIFFERENCE 3: THEOTOKOS -->
+<div class="compare">
+<div class="compare-header">
+<span class="label-mini">Difference III</span>
+        Mary as "Mother of God" (Theotokos)
+      </div>
+<div class="compare-cols">
+<div class="compare-col protestant">
+<h5>Typical Protestant View</h5>
+<p>Many Protestants are uncomfortable calling Mary "Mother of God." The title sounds, to modern ears, as if it elevates Mary to divine status or as if it claims she pre-existed God. Protestants generally prefer titles like "mother of Jesus" or "mother of the Lord" (cf. Lk 1:43), seeing "Mother of God" as a Catholic exaggeration that risks worship of Mary.</p>
+</div>
+<div class="compare-col catholic">
+<h5>The Catholic Position</h5>
+<p>Mary is rightly called <span class="greek">Θεοτόκος</span> (<em>Theotokos</em>, "God-bearer" or "Mother of God"). This was defined by the Council of Ephesus in AD 431 against the heresy of Nestorius, who wanted to call Mary only "Christ-bearer" (Christotokos).</p>
+<p>The title is a statement about <em>Christ</em>, not a claim about <em>Mary</em>. It safeguards the unity of Christ's person: Jesus is one Person with two natures (divine and human); Mary is mother of that one Person; therefore Mary is mother of God — who, in his human nature, took flesh of her.</p>
+</div>
+</div>
+<div class="compare-defense">
+<h5>The Catholic Defense</h5>
+<p><strong>1. The Scriptural foundation.</strong> Elizabeth, filled with the Holy Spirit, greets Mary: <em>"Why is this granted me, that the mother of <strong>my Lord</strong> should come to me?"</em> (Lk 1:43). "My Lord" — <span class="greek">κύριος</span> (<em>Kyrios</em>) — is the LXX rendering of YHWH, the divine name. Elizabeth calls Mary the mother of her Lord-God. The title <em>Theotokos</em> is a direct expansion of Lk 1:43.</p>
+<p><strong>2. The Christological logic (the Ephesus argument).</strong> Nestorius wanted to divide Christ into two persons — a human Jesus, son of Mary, and a divine Logos, eternal Son of the Father. The Church rejected this: Christ is <em>one</em> Person with two natures. Whatever predicates of one nature predicates of the Person. The Person born of Mary is God-the-Son. So Mary is mother of God-the-Son (in his humanity, but personally identical to the Eternal Word). To deny her this title is to divide Christ — to make him two persons. This is why <em>Theotokos</em> is, in the deepest sense, a <strong>christological</strong> title.</p>
+<p><strong>3. The title does not imply Mary's pre-existence or divinity.</strong> No Catholic has ever taught such a thing. The title means: <em>the Person whom Mary bore is divine.</em> It is no more "elevating Mary above God" than calling a queen "mother of the king" elevates her above him.</p>
+<p><strong>4. The Reformers held it.</strong> Luther was unambiguous: <em>"She is rightly called not only the mother of the man, but also the Mother of God… it is certain that Mary is the Mother of the real and true God."</em> (<em>Sermon on John 14</em>, 1539). The early Reformers preserved the Mariology of the early Church. Modern Protestant rejection is a later development.</p>
+<p><strong>5. CCC 466, 495 — </strong>"Called in the Gospels 'the mother of Jesus,' Mary is acclaimed by Elizabeth, at the prompting of the Spirit and even before the birth of her son, as 'the mother of my Lord.' In fact, the One whom she conceived as man by the Holy Spirit, who truly became her Son according to the flesh, was none other than the Father's eternal Son… The Church confesses that Mary is truly Mother of God (Theotokos)."</p>
+</div>
+</div>
+<!-- DIFFERENCE 4: SOLA SCRIPTURA -->
+<div class="compare">
+<div class="compare-header">
+<span class="label-mini">Difference IV</span>
+        Scripture &amp; Tradition (Sola Scriptura)
+      </div>
+<div class="compare-cols">
+<div class="compare-col protestant">
+<h5>Typical Protestant View</h5>
+<p>The Reformation principle of <em>sola scriptura</em> — Scripture alone — holds that the Bible is the only infallible rule of faith and practice. Doctrines like Mary's perpetual virginity are rejected because they cannot be proved from Scripture alone; they rely on extra-biblical "Tradition" which the Reformers viewed as a Catholic accretion.</p>
+<p>"Show me chapter and verse" is a common challenge to Catholic teaching.</p>
+</div>
+<div class="compare-col catholic">
+<h5>The Catholic Position</h5>
+<p>Divine Revelation has come to us through two streams: <strong>Sacred Scripture</strong> and <strong>Sacred Tradition</strong>, which together form one Deposit of Faith, guarded and interpreted by the <strong>Magisterium</strong> of the Church (CCC 80–86, 95). These are not in competition; Tradition is the living voice of the Spirit in the Church that recognizes which books <em>are</em> Scripture, hands them on faithfully, and unfolds their meaning.</p>
+<p>The Catholic Church does not derive doctrines <em>only</em> from Tradition apart from Scripture; rather, Tradition discloses the meaning of Scripture as the Holy Spirit has guided the Church to read it.</p>
+</div>
+</div>
+<div class="compare-defense">
+<h5>The Catholic Defense</h5>
+<p><strong>1. The canon problem.</strong> Sola scriptura cannot be self-grounding: <em>which</em> books are Scripture? Nowhere does the Bible contain an inspired table of contents. The 27-book New Testament canon was discerned by the Catholic Church through her Tradition, in councils (Rome 382, Hippo 393, Carthage 397, Florence 1442, Trent 1546). To accept the Bible as the inspired Word of God is to accept the authority of the Church that gave it to you.</p>
+<p><strong>2. Scripture itself appeals to Tradition.</strong> St. Paul commands: <em>"Stand firm and hold to the traditions which you were taught by us, either by word of mouth or by letter"</em> (2 Thess 2:15). And: <em>"The things which you have heard from me before many witnesses, entrust to faithful men who will be able to teach others also"</em> (2 Tim 2:2). The Bible nowhere teaches that the Bible alone is the rule of faith — and 2 Tim 3:16, often cited for sola scriptura, says Scripture is "profitable" but does not say "alone sufficient."</p>
+<p><strong>3. The Church preceded the New Testament.</strong> The Church existed for approximately 20 years before any New Testament book was written (1 Thessalonians, c. AD 50), and for 350 years before the canon was settled. During all that time, Christians believed, baptized, celebrated the Eucharist, and were martyred — guided by the apostolic Tradition transmitted orally and embodied liturgically.</p>
+<p><strong>4. Even Protestants accept extra-biblical doctrines.</strong> The doctrine of the Trinity (one God in three Persons), the doctrine that Christ has two natures (divine and human) in one Person, the closing of the canon, infant baptism (where practiced), the observance of Sunday rather than Saturday as the Sabbath — none of these are stated <em>explicitly</em> in Scripture. All depend on the early Church's reading of Scripture, which is precisely what Catholics call Tradition.</p>
+<p><strong>5. Mt 16:18 and 18:17.</strong> Jesus founded a Church, gave it Peter as its rock, and gave it authority to bind and loose. Matthew alone records this — and this Church-with-authority is what Catholics mean by the visible, Spirit-guided body that transmits the apostolic faith.</p>
+</div>
+</div>
+<!-- DIFFERENCE 5: GENEALOGY DIVERGENCE -->
+<div class="compare">
+<div class="compare-header">
+<span class="label-mini">Difference V</span>
+        Why Matthew &amp; Luke Have Different Genealogies
+      </div>
+<div class="compare-cols">
+<div class="compare-col protestant">
+<h5>Typical Protestant View</h5>
+<p>The most popular evangelical-Protestant explanation is that Matthew gives <strong>Joseph's</strong> genealogy and Luke gives <strong>Mary's</strong> — explaining why the names diverge between David and Joseph, and how Jesus is biologically descended from David through Mary as well as legally through Joseph. This view was popularized in the 16th century by Annius of Viterbo and is widely repeated in Protestant study Bibles.</p>
+</div>
+<div class="compare-col catholic">
+<h5>The Catholic Position</h5>
+<p>The Catholic tradition has historically held that <em>both</em> genealogies are Joseph's:</p>
+<ul>
+<li><strong>Matthew</strong> gives the <em>legal-royal</em> line through David's son Solomon and the kings of Judah, showing Jesus' claim to the Davidic throne.</li>
+<li><strong>Luke</strong> gives the <em>biological</em> line, possibly through David's son Nathan (a different son), tracing actual physical descent.</li>
+</ul>
+<p>This was the view of Africanus (c. AD 220), Eusebius, Augustine, and Aquinas. However, the Marian interpretation of Luke's genealogy is also held by some respected Catholic scholars (notably more recent ones). The Church has not dogmatically defined the question; Catholics are free to hold either view.</p>
+</div>
+</div>
+<div class="compare-defense">
+<h5>Notes on the Question</h5>
+<p><strong>1. Levirate marriage</strong> may explain part of the divergence. If Joseph's biological father (Jacob, per Matthew) and legal father (Heli, per Luke) were related by levirate marriage — where a brother married a widow to raise up sons for the deceased — Joseph would have two genealogies, both legitimate. Africanus reported this from earlier tradition (Eusebius, <em>Hist. Eccl.</em> 1.7).</p>
+<p><strong>2. The Marian view</strong> argues that Luke 3:23 — <em>"the son, as was supposed, of Joseph, the son of Heli"</em> — should be read as "[Joseph] being the son-in-law of Heli." Heli would then be Mary's father. This is grammatically possible, though not the most natural reading of the Greek. Some Catholic and Eastern traditions identify Mary's father as Joachim — possibly an alternate name for Heli (Greek transliterations of Hebrew names varied).</p>
+<p><strong>3. The disagreement is not doctrinally divisive.</strong> Both traditions agree that Jesus is the true Son of David — by legal-royal descent through Joseph, and (Catholics and many Protestants both affirm) by Mary's own Davidic lineage. The two genealogies, however they relate, both witness to the same fulfilled promise.</p>
+</div>
+</div>
+<h3 id="protestant-common-ground">Common Ground</h3>
+<p>Where Catholics and Protestants <em>agree</em> on Matthew 1 is striking and worth holding up:</p>
+<ul class="bullets">
+<li>The virginal conception of Jesus by the Holy Spirit (<em>not</em> just "Mary was sexually pure" but actual miraculous conception).</li>
+<li>The divinity of Christ — Jesus is God, Emmanuel.</li>
+<li>The full reality of the Incarnation — God taking on real human flesh in real human history.</li>
+<li>The fulfillment of Isaiah's prophecy in Christ.</li>
+<li>The infallibility of Scripture, including Matthew, as God's inspired word.</li>
+<li>The Davidic descent of Christ as essential to his messianic identity.</li>
+<li>The need for a Savior — that we are saved <em>from our sins</em>, not from political enemies.</li>
+</ul>
+<p>The disagreements above are real and worth understanding precisely. But they exist within a broad shared confession of the Gospel of Jesus Christ — the same Lord whom Matthew sets before us in the opening of the New Testament.</p>
+<div class="pullquote">
+      "That all may be one. As you, Father, are in me and I in you, may they also be in us, so that the world may believe that you have sent me."
+      <span class="cite">— Christ's prayer for unity, John 17:21</span>
+</div>
+<h3 id="protestant-a-brief-note-where-matthew-1-and-the-quran-diverge" style="margin-top: 36px;">A Brief Note: Where Matthew 1 and the Quran Diverge</h3>
+<div class="panel" style="border-left: 4px solid #2e4a3a;">
+<p>Islam acknowledges many of the same persons as Christianity — Abraham, Moses, David, Mary, Jesus — but with profoundly different doctrines about who they are and what they did. Matthew 1 raises one of the most consequential differences directly.</p>
+<h4 style="margin-top: 14px;">Where the two traditions agree</h4>
+<p>The Quran <strong>affirms the virginal conception</strong>. Surah 19 (Maryam) and Surah 3 (Āl ʿImrān) both teach that Mary conceived Jesus without a human father, by the direct creative word of God. In Islamic theology, Mary is one of the most revered women, often called the greatest woman in history. Matthew 1:18 and the Quran agree on this point.</p>
+<h4 style="margin-top: 14px;">Where the two traditions disagree — Jesus' divine identity</h4>
+<p>The angel tells Joseph that the child <em>"shall be called Emmanuel" — God with us</em> (Mt 1:23). Matthew's whole Gospel rests on this: the child Mary bears is not merely a prophet but God himself, taking flesh.</p>
+<p>The Quran rejects this explicitly. Surah 4:171 commands: <em>"O People of the Scripture, do not commit excess in your religion or say about Allah except the truth. The Messiah, Jesus the son of Mary, was only a messenger of Allah and His word... So believe in Allah and His messengers and do not say 'Three'..."</em>. Surah 5:72–73 calls those who say Jesus is God or the Son of God unbelievers. Surah 9:30 states that Christians have been led astray for saying "the Messiah is the son of Allah." Islam is strictly monotheistic in a way that rules out the Christian doctrines of the Trinity and the Incarnation.</p>
+<h4 style="margin-top: 14px;">The Catholic response</h4>
+<p>Matthew 1:23 cannot be reduced to metaphor. The whole Gospel is bracketed by the same claim: it opens with "God with us" (1:23) and closes with the risen Christ promising "I am with you always" (28:20). The conception "by the Holy Spirit" (1:20) is not merely a miraculous human birth — it is the eternal Son of God taking on human nature in the womb of Mary. To deny this is to deny what Matthew himself is saying.</p>
+<p>The Christian response, then, is not that Islam's monotheism is wrong — Christianity is equally monotheist — but that the one God revealed himself as Father, Son, and Holy Spirit, and that the Son took flesh in Jesus Christ. The Council of Nicaea (AD 325) and the Council of Chalcedon (AD 451) defined this doctrine, six centuries before Islam emerged. The Catholic faith holds that the angel's word to Joseph in Matthew 1:23 is to be taken at its face value: <em>God with us</em>.</p>
+</div>
+<!-- ====== § 12 DIDACHE ====== -->
+<h2 class="section" id="didache"><span class="num">§ 12</span>The Didache &amp; the Earliest Church</h2>
+<p class="sub">What the very first Christians believed and practiced — and how it stems from Matthew</p>
+<p>The <em>Didache</em>, or <em>Teaching of the Twelve Apostles</em>, is the oldest non-canonical Christian writing — likely composed somewhere between AD 50 and AD 100, possibly in stages, in a Syrian or Palestinian setting. It was so revered in the early Church that some Fathers (Eusebius, Athanasius) discussed whether it should be included in the canon.</p>
+<p>The <em>Didache</em> does not directly quote Matthew 1, but the Christology it presupposes — Christ as the saving Anointed One, Son of God, conceived by the Spirit, son of David — runs throughout. Its strongest Matthean dependence comes in:</p>
+<div class="panel olive">
+<h4>1. The Trinitarian Baptismal Formula (Didache 7)</h4>
+<p><em>"Baptize in this way: having first recited all these things, baptize in the name of the Father and of the Son and of the Holy Spirit in living [running] water."</em></p>
+<p>This is, word for word, Matthew 28:19 — the Great Commission, the closing inclusio to which Matthew 1's "Emmanuel" points. The earliest Christian baptismal practice is Matthean.</p>
+</div>
+<div class="panel olive">
+<h4>2. The Our Father (Didache 8)</h4>
+<p>The <em>Didache</em> instructs Christians to pray the Our Father three times a day, and gives it in Matthew's version — not Luke's shorter form: <em>"Our Father in heaven, hallowed be your name..."</em> (cf. Mt 6:9–13). The doxology — "for yours is the power and the glory forever" — appears in the <em>Didache</em> and explains its presence in many ancient manuscripts of Matthew.</p>
+</div>
+<div class="panel olive">
+<h4>3. The Eucharistic Prayers (Didache 9–10)</h4>
+<p>The thanksgiving prayers over the cup and broken bread are saturated with Matthew's language — "Father," "your child Jesus," "knowledge and faith and immortality which you have made known to us through Jesus your child."</p>
+<p>The earliest Christians read Matthew, prayed Matthew, were baptized in Matthew's formula, and broke bread with Matthew's words. To begin one's New Testament study with Matthew is to study with the apostolic generation itself.</p>
+</div>
+<h3 id="didache-aristides-of-athens-c-ad-125-the-first-christian-apology">Aristides of Athens (c. AD 125) — The First Christian Apology</h3>
+<p>The Apology of Aristides, the earliest surviving formal defense of Christianity addressed to a Roman emperor (Hadrian), summarizes the Christian faith in this way:</p>
+<div class="pullquote">
+      "The Christians, then, trace their origin from the Lord Jesus Christ. And He is acknowledged by the Holy Spirit to be the Son of the most high God, who came down from heaven for the salvation of mankind. And being born of a pure virgin, unbegotten and immaculate, he assumed flesh."
+      <span class="cite">— Aristides, <em>Apology</em> 15</span>
+</div>
+<p>Notice how all of Matthew 1 is here in compressed form: Christ, Son of God, conceived of the Spirit, born of the Virgin. This was the public, unconcealed Christian faith of the early second century — exactly as Matthew had written it.</p>
+<h3 id="didache-the-protoevangelium-of-james-c-ad-150">The Protoevangelium of James (c. AD 150)</h3>
+<p>While not canonical Scripture, this very early text — known to Origen and Clement of Alexandria — develops the infancy narratives at length, expands on Mary's perpetual virginity, and provides the traditional names of Mary's parents (Joachim and Anne). The Church does not accept its narrative details as inspired, but it is a witness to the fact that the perpetual virginity of Mary was already firmly held in the second-century Church.</p>
+<!-- ====== § 13 CHURCH FATHERS ====== -->
+<h2 class="section" id="fathers"><span class="num">§ 13</span>Voices of the Fathers</h2>
+<p class="sub">How the early Church preached and prayed Matthew 1</p>
+<div class="panel byz">
+<span class="label-tag father">Apostolic Age · c. AD 107</span>
+<h3 id="fathers-st-ignatius-of-antioch">St. Ignatius of Antioch</h3>
+<p>Writing to the Ephesians on his way to martyrdom in Rome, Ignatius — who very likely knew Matthew's Gospel from its earliest circulation in his own city — gives one of the oldest non-canonical confessions of the mysteries of Matthew 1:</p>
+<div class="pullquote accent">
+        "There is one Physician, of flesh and of spirit, generate and ingenerate, God in man, true Life in death, Son of Mary and Son of God, first passible and then impassible, Jesus Christ our Lord."
+        <span class="cite">— Ignatius, <em>To the Ephesians</em> 7</span>
+</div>
+<p>And in chapter 18: <em>"For our God, Jesus the Christ, was conceived by Mary in accord with God's plan, of the seed of David, it is true, but also of the Holy Spirit."</em> And in chapter 19, the famous passage on the "three mysteries to be cried aloud": <em>"the virginity of Mary, her giving birth, and likewise also the death of the Lord — three mysteries to be cried aloud, which were wrought in the stillness of God."</em></p>
+</div>
+<div class="panel byz">
+<span class="label-tag father">2nd century · c. AD 155</span>
+<h3 id="fathers-st-justin-martyr">St. Justin Martyr</h3>
+<p>In his <em>Dialogue with Trypho the Jew</em> — written to a learned Jewish interlocutor — Justin defends the virginal conception against Jewish denials and explains the Matthean genealogy. He is the first writer outside the New Testament to use Matthew's quotation of Isaiah 7:14 in detailed argument, and to identify Mary with the New Eve:</p>
+<div class="pullquote accent">
+        "He became man by the Virgin, that the disobedience which proceeded from the serpent might receive its destruction in the same manner in which it derived its origin. For Eve, who was a virgin and undefiled, having conceived the word of the serpent, brought forth disobedience and death. But the Virgin Mary received faith and joy, when the angel Gabriel announced the good tidings to her... and by her has He been born."
+        <span class="cite">— Justin Martyr, <em>Dialogue with Trypho</em> 100</span>
+</div>
+</div>
+<div class="panel byz">
+<span class="label-tag father">2nd century · c. AD 180</span>
+<h3 id="fathers-st-irenaeus-of-lyons">St. Irenaeus of Lyons</h3>
+<p>Irenaeus, disciple of Polycarp, who was disciple of John the Apostle, gives us the great patristic doctrine of <strong>recapitulation</strong>: Christ "re-heads" the human story, undoing in himself what Adam lost. Mary's role is part of this:</p>
+<div class="pullquote accent">
+        "The knot of Eve's disobedience was loosed by the obedience of Mary. What the virgin Eve had bound fast through unbelief, this did the virgin Mary set free through faith."
+        <span class="cite">— Irenaeus, <em>Adversus Haereses</em> III.22.4</span>
+</div>
+<p>Irenaeus is also the great defender of the fourfold Gospel: four Gospels because the cosmos has four winds, four directions, four living creatures. He places Matthew at the head, by the tradition of the Church.</p>
+</div>
+<div class="panel byz">
+<span class="label-tag father">4th century · c. AD 390</span>
+<h3 id="fathers-st-john-chrysostom">St. John Chrysostom</h3>
+<p>The Golden-Mouthed preached 90 homilies on Matthew. His treatment of chapter 1 is justly famous. On the genealogy:</p>
+<div class="pullquote accent">
+        "Wonder not that he traces the genealogy through Joseph. For the Hebrews have no custom to reckon the genealogy by the female line; but the law was to trace the descent through males… It was meet that Christ should be born of the same kind, both in respect to his father, who according to the flesh is Joseph, and the mother, who is from the seed of David. For neither was she of a different tribe."
+        <span class="cite">— Chrysostom, <em>Homily 2 on Matthew</em></span>
+</div>
+<p>And on the four women — which scandalize many — he writes:</p>
+<div class="pullquote accent">
+        "Since he was to abolish all the requirements of the law, he himself begins them in the very same manner. He was made a curse for us; therefore he allowed himself to be born of those women who, by their lineage and their lives, would seem to involve a curse — that he might bless what he had inherited and sanctify those who would not have dared draw near."
+        <span class="cite">— Chrysostom, <em>Homily 3 on Matthew</em></span>
+</div>
+</div>
+<div class="panel byz">
+<span class="label-tag father">4th–5th century · c. AD 390–420</span>
+<h3 id="fathers-st-jerome">St. Jerome</h3>
+<p>Jerome, who knew Hebrew, Greek, and Aramaic and translated the Vulgate, is the great defender of Mary's perpetual virginity. In his treatise <em>Against Helvidius</em> (c. AD 383), responding to a man who had argued from Mt 1:25 that Mary had other children, Jerome demolished the argument:</p>
+<div class="pullquote accent">
+        "From the words 'until she brought forth a son,' the heretic Helvidius wishes to maintain that Joseph knew Mary after the birth. We do not deny what is written; we deny what is not written. The Evangelist says that Joseph did not know her up to a certain point — and stops. Helvidius wishes to add: 'and knew her after.' Scripture nowhere adds this. Holy Mary, you may believe, remained as she was — ever a virgin."
+        <span class="cite">— Jerome, <em>Against Helvidius</em> 6 (paraphrased)</span>
+</div>
+<p>Jerome's argument from Greek <em>heōs</em> ("until") is the standard Catholic patristic answer, repeated by Aquinas and the entire Tradition.</p>
+</div>
+<div class="panel byz">
+<span class="label-tag father">4th–5th century · c. AD 400</span>
+<h3 id="fathers-st-augustine-of-hippo">St. Augustine of Hippo</h3>
+<p>Augustine, in <em>The Harmony of the Gospels</em>, addresses the differences between Matthew's genealogy and Luke's. He treats the four women as types of the Gentile inclusion. On the meaning of "Joseph the just":</p>
+<div class="pullquote accent">
+        "Such was the justice of Joseph: he neither wished to expose her, nor did he ignore the sin — for he did not yet know that she was free from sin. He chose the middle way — mercy. The angel, who is heaven's witness, reveals what no man could see."
+        <span class="cite">— Augustine, <em>Sermon 51</em></span>
+</div>
+<p>Augustine also gives a deeply christological reading of the Virgin Birth: it manifests that Christ is born <em>in the flesh</em> truly, but his origin is wholly from above; that the new humanity comes not from earthly seed but from divine grace.</p>
+</div>
+<div class="panel byz">
+<span class="label-tag father">13th century · c. AD 1270</span>
+<h3 id="fathers-st-thomas-aquinas">St. Thomas Aquinas</h3>
+<p>In the <em>Summa Theologiae</em> III, qq. 27–31, Aquinas treats with rigor the questions of Mary's virginity, the conception of Christ, and his genealogy. He defends the perpetual virginity on three grounds:</p>
+<ol class="bullets">
+<li><strong>Christological:</strong> "It was unfitting for the womb that bore the only-begotten Son of the eternal Father to bear other children" (<em>ST</em> III, 28, 3).</li>
+<li><strong>Pneumatological:</strong> The Holy Spirit, having taken Mary's womb as his sanctuary, would not yield it to other use.</li>
+<li><strong>Ecclesiological:</strong> Mary's perpetual virginity is the icon of the Church — virgin and yet mother of countless children.</li>
+</ol>
+<p>On the genealogy, Aquinas treats every detail as theologically intentional: the names, the omissions, the doubled fourteen — all part of the Holy Spirit's design.</p>
+</div>
+<!-- ====== § 14 MODERN CATHOLIC VOICES ====== -->
+<h2 class="section" id="modern"><span class="num">§ 14</span>Modern Catholic Voices</h2>
+<p class="sub">Pope Benedict XVI, the later Doctors, and modern saints on Matthew 1</p>
+<div class="panel byz">
+<span class="label-tag father">Pope Benedict XVI · 2012</span>
+<h3 id="modern-joseph-ratzinger-pope-benedict-xvi-jesus-of-nazareth-the-inf">Joseph Ratzinger / Pope Benedict XVI — <em>Jesus of Nazareth: The Infancy Narratives</em></h3>
+<p>Benedict's third and shortest volume of his Christ trilogy (2012) is devoted entirely to Matthew 1–2 and Luke 1–2. Among the most thoughtful modern Catholic readings of these chapters.</p>
+<div class="pullquote accent">
+        "Matthew, in this list of names, is showing us: a story is starting, a story whose ultimate stages are now beginning. Matthew is presenting Jesus' origins as a new beginning, but at the same time as a beginning that is part of God's plan, woven into the long history of Israel. Christ's coming is not a stand-alone event; it is the entry of God into a real human family with its successes and failures, with its glories and its sins. Both elements belong to the truth of the human condition that God has redeemed."
+        <span class="cite">— Benedict XVI, <em>The Infancy Narratives</em>, ch. 1</span>
+</div>
+<p>On Joseph: Benedict reads Joseph's silent obedience as the model of a "deeply just" man whose justice is shot through with mercy — one who hears God's word and acts. He emphasizes that Joseph's dream, like the dreams of his Old Testament namesake (Gen 37–50), is not psychological projection but objective divine communication.</p>
+</div>
+<div class="panel byz">
+<span class="label-tag father">St. Pope John Paul II · 1989</span>
+<h3 id="modern-st-john-paul-ii-redemptoris-custos-guardian-of-the-redeemer">St. John Paul II — <em>Redemptoris Custos</em> ("Guardian of the Redeemer")</h3>
+<p>John Paul's 1989 Apostolic Exhortation on St. Joseph is the most extensive papal treatment of the figure introduced to us in Matthew 1:18–25. He develops Joseph's vocation as "the guardian of the mystery."</p>
+<div class="pullquote accent">
+        "Joseph is a 'just man' (Mt 1:19) because his whole life is oriented toward the will of God... His justice is no other than the readiness to take Mary into his home — to accept the mystery, to be made a custodian of what God has wrought in her."
+        <span class="cite">— John Paul II, <em>Redemptoris Custos</em> §17</span>
+</div>
+<p>In the same document, John Paul declares Joseph "Patron of the Universal Church" and frames his silence as a richer form of speech: Joseph's silence is the silence of contemplation, of obedience, of a man whose entire life has become a yes to God.</p>
+</div>
+<div class="panel byz">
+<span class="label-tag father">Doctor of the Church · 14th c.</span>
+<h3 id="modern-st-catherine-of-siena-the-dialogue">St. Catherine of Siena — <em>The Dialogue</em></h3>
+<p>Catherine (1347–1380), one of only four women named Doctor of the Church, meditates on the humility of God's descent through the genealogy — that the Eternal Word would enter not the line of caliphs and emperors but the humble family-tree of an obscure Galilean carpenter.</p>
+<div class="pullquote accent">
+        "Behold, this bridge — your Son, our Lord — who joins what was separated. Behold how he descends through generation upon generation of human frailty, of sinners and saints alike, until he meets us at our own door, in our own flesh."
+        <span class="cite">— Catherine of Siena, <em>Dialogue</em> ch. 26 (paraphrased)</span>
+</div>
+</div>
+<div class="panel byz">
+<span class="label-tag father">20th c.</span>
+<h3 id="modern-venerable-fulton-j-sheen-on-the-hidden-holy-family">Venerable Fulton J. Sheen — on the Hidden Holy Family</h3>
+<p>Archbishop Sheen (1895–1979) wrote often on the Holy Family. On Joseph specifically:</p>
+<div class="pullquote accent">
+        "The world has known of no greater glory than to be the guardian and putative father of the Son of God. And the world has known of no quieter glory than the way Joseph bore it. He spoke no recorded word. He performed no miracle. He simply did what he was told to do. And in this he reveals to us how God's greatest works are done — not by the loud and the demonstrative, but by the obedient and the silent."
+        <span class="cite">— Fulton J. Sheen, <em>The World's First Love</em></span>
+</div>
+</div>
+<!-- ====== § 15 THE CATHOLIC COMPANION ====== -->
+<h2 class="section" id="companion"><span class="num">§ 15</span>The Catholic Companion</h2>
+<p class="sub">Memory verses · the Vulgate · Mary · the Eucharist · the Mass · music · pilgrimage</p>
+<div class="panel gold">
+<h3 id="companion-memory-verses">Memory Verses</h3>
+<p>Two verses from this chapter worth committing to heart:</p>
+<div class="pullquote">
+        "She will bear a son, and you shall call his name Jesus, for he will save his people from their sins."
+        <span class="cite">— Matthew 1:21</span>
+</div>
+<p>The verse contains, in a single sentence, the meaning of the name <em>Jesus</em> (Yahweh saves), the purpose of the Incarnation (he will save), and the nature of the salvation (from their sins — not from political enemies). When you say the name <em>Jesus</em>, you are confessing this whole verse.</p>
+<div class="pullquote">
+        "Behold, a virgin shall conceive and bear a son, and his name shall be called Emmanuel (which means, God with us)."
+        <span class="cite">— Matthew 1:23</span>
+</div>
+<p>The first announcement of the Incarnation in the New Testament. The Gospel of Matthew is bracketed by this name — the chapter ends with the Lord called <em>Emmanuel</em>, and the Gospel ends with him saying <em>"I am with you always"</em> (28:20).</p>
+</div>
+<div class="panel gold">
+<h3 id="companion-the-latin-vulgate">The Latin Vulgate</h3>
+<p>St. Jerome's Latin Bible (c. AD 400), the Bible of the Catholic Church for over a thousand years and the basis of the Tridentine Mass. The opening of Matthew in the Vulgate is one of the most quoted Latin phrases in Christian history:</p>
+<p style="font-family: 'Cinzel', serif; color: var(--cardinal); font-size: 20px; letter-spacing: 0.04em; margin: 18px 0;">"Liber generationis Iesu Christi, filii David, filii Abraham."</p>
+<p style="font-style: italic; color: var(--ink-medium);">"The book of the genealogy of Jesus Christ, the son of David, the son of Abraham." (Mt 1:1)</p>
+<p style="font-family: 'Cinzel', serif; color: var(--cardinal); font-size: 20px; letter-spacing: 0.04em; margin: 18px 0;">"Vocabis nomen eius Iesum: ipse enim salvum faciet populum suum a peccatis eorum."</p>
+<p style="font-style: italic; color: var(--ink-medium);">"You shall call his name Jesus: for he himself shall save his people from their sins." (Mt 1:21)</p>
+<p style="font-family: 'Cinzel', serif; color: var(--cardinal); font-size: 20px; letter-spacing: 0.04em; margin: 18px 0;">"Ecce virgo in utero habebit et pariet filium, et vocabunt nomen eius Emmanuel."</p>
+<p style="font-style: italic; color: var(--ink-medium);">"Behold, a virgin shall be with child, and bring forth a son, and they shall call his name Emmanuel." (Mt 1:23)</p>
+<p>Note Jerome's <em>"vocabunt"</em> ("they shall call") in 1:23, following the Hebrew of Isaiah 7:14 rather than the LXX. The Vulgate often preserves details of the Hebrew that the Greek loses.</p>
+</div>
+<div class="panel gold">
+<h3 id="companion-the-marian-thread">The Marian Thread</h3>
+<p>Matthew 1 is the seed of all later Catholic Mariology.</p>
+<p><strong>Mary is named.</strong> In a patriarchal genealogy of 42 generations, Mary is the only mother explicitly identified at the climax (1:16). The Greek breaks its formulaic pattern: not "Joseph begat Jesus" but "Joseph the husband of Mary, of whom (<span class="greek">ἐξ ἧς</span> — feminine singular) Jesus was born." Matthew is precise: Jesus is born of Mary, not of Joseph.</p>
+<p><strong>Mary is the New Eve.</strong> The four scandalous women of the genealogy (Tamar, Rahab, Ruth, Bathsheba) prepare for Mary, who is the first untainted vessel. Where Eve listened to the serpent and brought forth death, Mary listens to the angel and brings forth Life.</p>
+<p><strong>Mary is the Ark of the New Covenant.</strong> The old Ark contained the Word in stone (the tablets), the manna (bread from heaven), and Aaron's rod (priesthood). Mary, in her womb, contains the Eternal Word, the true Bread of Life, and the Eternal Priest.</p>
+<p><strong>Mary is Theotokos.</strong> The conception "by the Holy Spirit" of one who is called "God with us" makes Mary's motherhood divine motherhood — what the Council of Ephesus would define in AD 431.</p>
+</div>
+<div class="panel gold">
+<h3 id="companion-the-eucharistic-thread">The Eucharistic Thread</h3>
+<p>The Catholic reading of Scripture sees the Eucharist foreshadowed throughout. Matthew 1's Eucharistic threads:</p>
+<p><strong>The genealogy moves through Bethlehem.</strong> Boaz takes Ruth in Bethlehem (Ruth 4); David is born in Bethlehem (1 Sam 16); the Messiah will be born in Bethlehem (Mic 5:2 — quoted in Mt 2:6). The name <em>Bethlehem</em> in Hebrew means "house of bread" (<em>Beit-Lehem</em>). The Bread of Life is born in the house of bread.</p>
+<p><strong>The Word becomes flesh in Mary.</strong> The same flesh Jesus assumes in 1:18 — flesh taken from his Mother — is the flesh he will give as the Eucharist: <em>"This is my body, given for you"</em> (Lk 22:19). What Catholic theology calls the <em>continuity of the flesh</em> from the womb of Mary to the altar of every Mass begins here.</p>
+<p>St. Augustine in his Eucharistic preaching often returns to this: <em>"He took flesh from the flesh of Mary; he gave us that flesh to eat, that we might be saved."</em></p>
+</div>
+<div class="panel gold">
+<h3 id="companion-lectionary-and-the-liturgical-year">Lectionary &amp; the Liturgical Year</h3>
+<p>When you hear Matthew 1 in the Mass:</p>
+<ul class="bullets">
+<li><strong>Christmas Eve, Vigil Mass</strong> (December 24, evening): Mt 1:1–25 — the full chapter, genealogy included, is proclaimed in the great Vigil of the Nativity.</li>
+<li><strong>Fourth Sunday of Advent, Year A</strong>: Mt 1:18–24 — the Annunciation to Joseph, prepared as we await Christmas.</li>
+<li><strong>December 17–24 (the "Golden Nights" of Advent)</strong>: ferial Masses progressively trace the genealogy and the Annunciation. The Church prepares us through the O Antiphons (Dec 17–23) which call upon the Messiah by his titles.</li>
+<li><strong>Solemnity of St. Joseph</strong> (March 19): Mt 1:16, 18–21, 24a — the just man's vocation.</li>
+<li><strong>The Most Holy Name of Jesus</strong> (January 3, optional memorial): the meaning of "Jesus" from Mt 1:21.</li>
+</ul>
+<p>The Catholic year unfolds Matthew 1 in slow motion every Advent — and reaches its climax at the Christmas Vigil, when the full genealogy is proclaimed before the altar.</p>
+</div>
+<div class="panel gold">
+<h3 id="companion-liturgical-music-and-hymnody">Liturgical Music &amp; Hymnody</h3>
+<p>Matthew 1's gift to Catholic worship:</p>
+<p><strong>Veni, Veni, Emmanuel</strong> ("O Come, O Come, Emmanuel") — the great Advent hymn that names Christ by the title from Mt 1:23. Composed in 12th-century Latin, drawing on the O Antiphons. Sung throughout the four weeks of Advent: <em>"O come, O come, Emmanuel, and ransom captive Israel, that mourns in lonely exile here, until the Son of God appear."</em></p>
+<p><strong>The O Antiphons</strong> — Sung at Vespers from December 17 to December 23, each one calling Christ by a messianic title: O Sapientia, O Adonai, O Radix Jesse, O Clavis David, O Oriens, O Rex Gentium, O Emmanuel. The first letters in reverse spell ERO CRAS — "I shall come tomorrow." The Church anticipates Mt 1:23 across seven days.</p>
+<p><strong>Marian hymns rooted in the Annunciation</strong> — <em>Ave Maria, Salve Regina, Alma Redemptoris Mater, Regina Caeli</em>. The opening Marian dimension of Matthew 1 has given the Catholic Church some of her most beloved music.</p>
+</div>
+<div class="panel gold">
+<h3 id="companion-holy-land-today">Holy Land Today</h3>
+<p>For the pilgrim who walks where Matthew 1 took place:</p>
+<p><strong>Nazareth — the Basilica of the Annunciation.</strong> Built over the traditional site of Mary's house, where the Annunciation took place. The lower level preserves the cave-house from the time of Christ; an early Christian church was built over it in the 4th century. The current basilica (1969) is one of the largest Catholic churches in the Middle East. Inscribed in the altar: <em>Verbum caro hic factum est</em> — "The Word was made flesh HERE."</p>
+<p><strong>Bethlehem — the Church of the Nativity.</strong> Built by Constantine and his mother Helena in AD 326 over the cave traditionally identified as the place of Christ's birth. One of the oldest continuously-functioning churches in the world. Beneath the high altar lies the Grotto of the Nativity, marked with a silver star: <em>Hic de Virgine Maria Iesus Christus natus est</em> — "Here Jesus Christ was born of the Virgin Mary."</p>
+<p>The Annunciation took place in Nazareth (Mt 1:18); the Nativity took place in Bethlehem (covered fully in Mt 2). The Holy Family thus connects the two great basilicas of Catholic pilgrimage.</p>
+</div>
+<!-- ====== § 16 SACRED ART ====== -->
+<h2 class="section" id="art"><span class="num">§ 16</span>Sacred Art Through the Ages</h2>
+<p class="sub">How the Catholic visual tradition has prayed Matthew 1</p>
+<p>The Catholic Church has prayed the mysteries of Matthew 1 not only in word but in image — in mosaic, fresco, stained glass, illuminated manuscripts, and oil paintings — for nineteen centuries. A few of the most important works:</p>
+<p class="art-attribution">All images shown are in the public domain, downloaded from Wikimedia Commons and stored locally in the <code>images/</code> folder.</p>
+<div class="panel accent">
+<h3 id="art-the-tree-of-jesse">The Tree of Jesse</h3>
+<div class="art-feature">
+<div class="art-frame">
+<img alt="Tree of Jesse window at Chartres Cathedral" loading="lazy" src="images/chartres-tree-of-jesse.jpg"/>
+</div>
+<div class="art-caption">
+<h4 class="art-title">The Tree of Jesse Window</h4>
+<div class="art-artist">Anonymous Master · c. 1145</div>
+<div class="art-where">Chartres Cathedral, France · Stained glass</div>
+<p class="art-desc">One of the most famous windows in the world. Jesse, David's father, reclines at the base; the tree of his descendants rises through David, Solomon, and the kings of Judah to the Virgin Mary, and culminates in Christ — surrounded by the seven gifts of the Holy Spirit as doves. Matthew 1's genealogy made luminous.</p>
+</div>
+</div>
+<p>The genealogy of Matthew 1 inspired one of the great iconographic schemes of medieval art: the <strong>Tree of Jesse</strong>, depicting Christ's lineage as a flowering tree springing from the reclining figure of Jesse (David's father).</p>
+<ul class="bullets">
+<li><strong>Chartres Cathedral, c. 1145</strong> — the most famous Tree of Jesse stained-glass window in the world. Jesse sleeps at the bottom; the tree rises through David, Solomon, the kings of Judah, the Virgin Mary, and culminates in Christ. The trunk is animated by the Spirit; doves of the seven gifts cluster around Christ at the top.</li>
+<li><strong>Saint-Denis Abbey, c. 1144</strong> — Abbot Suger's window, perhaps the prototype of all Tree-of-Jesse windows. Inspired Chartres and dozens of imitators.</li>
+<li><strong>Sistine Chapel spandrels, Michelangelo, 1508–1512</strong> — the ancestors of Christ from Matthew's genealogy painted in the lunettes above the windows. Sixteen panels showing the named figures of Mt 1:2–16 (Asa, Hezekiah, Manasseh, etc.) — Michelangelo's least-photographed but most theologically dense Sistine work.</li>
+</ul>
+</div>
+<div class="panel accent">
+<h3 id="art-the-annunciation-to-joseph">The Annunciation to Joseph</h3>
+<div class="art-feature">
+<div class="art-frame">
+<img alt="The Dream of St Joseph by Georges de La Tour" loading="lazy" src="images/la-tour-dream-joseph.jpg"/>
+</div>
+<div class="art-caption">
+<h4 class="art-title">The Dream of Saint Joseph</h4>
+<div class="art-artist">Georges de La Tour · c. 1640</div>
+<div class="art-where">Musée d'Arts de Nantes, France · Oil on canvas</div>
+<p class="art-desc">An angel-child reaches gently to wake the sleeping Joseph. The single candle illuminates only Joseph's face and the angel's hand on his arm — the rest is the darkness of an unsuspecting world. La Tour's chiaroscuro at its most tender. The Annunciation to Joseph (Mt 1:20) made unforgettable in light and shadow.</p>
+</div>
+</div>
+<p>Joseph's dream (Mt 1:18–25) has been a steady subject of Catholic art:</p>
+<ul class="bullets">
+<li><strong>Georges de La Tour, <em>The Dream of St. Joseph</em>, c. 1640</strong> (Musée des Beaux-Arts, Nantes) — La Tour's tender candlelit treatment. An angel-child gently touches the sleeping Joseph's arm; the candle illuminates only Joseph's face and the angel's hand. One of the most poignant images in Western art.</li>
+<li><strong>Rembrandt van Rijn, <em>Joseph's Dream</em>, 1645</strong> (Gemäldegalerie, Berlin) — Rembrandt's quiet domestic scene. Joseph dreams in a chair beside the manger; the angel hovers above; Mary holds the infant in the half-light. Catholic devotion through Protestant eyes.</li>
+<li><strong>Philippe de Champaigne, <em>Dream of St. Joseph</em>, c. 1635</strong> (National Gallery, London) — French Counter-Reformation devotion. Joseph kneels in prayer as the angel speaks; the scroll bears the angelic command.</li>
+</ul>
+</div>
+<div class="panel accent">
+<h3 id="art-the-holy-family-through-the-centuries">The Holy Family Through the Centuries</h3>
+<div class="art-feature">
+<div class="art-frame">
+<img alt="The Holy Family with a Little Bird by Murillo" loading="lazy" src="images/murillo-holy-family-bird.jpg"/>
+</div>
+<div class="art-caption">
+<h4 class="art-title">The Holy Family with a Little Bird</h4>
+<div class="art-artist">Bartolomé Esteban Murillo · c. 1650</div>
+<div class="art-where">Prado Museum, Madrid · Oil on canvas</div>
+<p class="art-desc">Spanish Counter-Reformation domesticity at its sweetest — the child Jesus playing with a bird while Joseph teaches him and Mary spins in the background. The whole Holy Family of Matthew 1 at home, ordinary, and luminously sacred.</p>
+</div>
+</div>
+<p>The unique character of the household at the end of Matthew 1 — a chaste husband, a virgin wife, an adopted Son who is God — has produced more Catholic art than perhaps any other theme:</p>
+<ul class="bullets">
+<li><strong>Raphael, <em>The Holy Family of Francis I</em>, 1518</strong> (Louvre) — high Renaissance grandeur.</li>
+<li><strong>Murillo, <em>The Holy Family with a Little Bird</em>, c. 1650</strong> (Prado) — Spanish Counter-Reformation domesticity; the child Jesus playing with a bird while Joseph teaches and Mary spins.</li>
+<li><strong>Caravaggio, <em>Rest on the Flight into Egypt</em>, c. 1597</strong> (Galleria Doria Pamphilj, Rome) — strictly Mt 2, but the family group is essentially Mt 1's household at rest. An angel plays the violin while Joseph holds the music.</li>
+<li><strong>Catacomb of Priscilla, Rome, c. AD 230</strong> — among the oldest known Christian paintings of Mary and the Christ Child. A prophet (possibly Balaam) points to a star above her. The whole compressed Gospel of Matthew 1–2 in a single fresco.</li>
+</ul>
+</div>
+<div class="panel accent">
+<h3 id="art-the-genealogy-in-eastern-iconography">The Genealogy in Eastern Iconography</h3>
+<p>The Eastern Christian tradition has its own profound visual treatment:</p>
+<ul class="bullets">
+<li><strong>The Sunday Before Christmas</strong> in the Byzantine liturgical year is the "Sunday of the Holy Forefathers" — and the Gospel of Matthew 1:1–25 is proclaimed while icons of all the named ancestors are displayed on the iconostasis.</li>
+<li><strong>Russian icons of the Tree of Jesse</strong> — particularly the famous example in the Kremlin Annunciation Cathedral (early 16th c.) — share the medieval Western iconography but center it on the Mother of God enthroned with Christ.</li>
+</ul>
+</div>
+<p style="font-style: italic; color: var(--ink-medium); margin-top: 22px;">For the Catholic, sacred art is not decoration but theology in another medium. Each of these images is a sermon, a meditation, an act of praise — the Church's visual lectio divina on Matthew 1.</p>
+<!-- ====== § 17 REFLECTION ====== -->
+<h2 class="section" id="reflection"><span class="num">§ 17</span>Reflection &amp; Discussion</h2>
+<p class="sub">Questions for meditation, study group, or journaling</p>
+<div class="discussion">
+<h3 id="reflection-for-meditation">For meditation</h3>
+<ol>
+<li>The genealogy of Christ includes scandal, foreignness, and royal sin. What does this tell you about the kind of family God is willing to enter — and the kind of family you bring to him?</li>
+<li>Joseph is "a just man" who is willing to do the merciful thing in obscurity. When you face a choice between defending your reputation and protecting someone else, which way does your "justice" lean?</li>
+<li>Mary is asked to bear something that will not be understood by those closest to her. Where in your own life are you carrying something hidden, that only God knows the meaning of?</li>
+<li>"Emmanuel — God with us." How does the conviction that God is <em>with</em> you — not just over you, not just for you, but with you — change the way you face your current circumstances?</li>
+<li>The name <em>Jesus</em> means "Yahweh saves." From what specifically — what sin, what bondage, what false hope — do you most need him to save you today?</li>
+<li>St. Joseph speaks no word in any of the Gospels, yet he is called "just" and obeys at once. What is the spiritual discipline of a quiet obedience that does not need to explain itself?</li>
+<li>The genealogy moves from Abraham to Christ across forty-two generations of human history — sin and grace, exile and return, kings and exiles. What does it mean to you that <em>your own story</em> is woven into salvation history, just as theirs was?</li>
+</ol>
+</div>
+<div class="discussion">
+<h3 id="reflection-for-deeper-study">For deeper study</h3>
+<ol>
+<li>Compare Matthew 1:1–17 with Luke 3:23–38. What are the similarities? The differences? Why do the genealogies diverge between David and Joseph? (Hint: traditional Catholic answers include legal-vs-biological lines, royal-vs-priestly emphasis, and the possibility that Luke's traces Mary's lineage through Heli.)</li>
+<li>Read Isaiah 7:1–25 in context. Who was the original audience? How does the prophecy function on two levels at once?</li>
+<li>Trace the appearances of <em>"do not fear"</em> across the Bible (Gen 15:1, 21:17, 26:24, 46:3; Num 21:34; Josh 1:9; Isa 41:10; Mt 1:20; Lk 1:30; etc.). What pattern do you see?</li>
+<li>Read Genesis 38 (Tamar), Joshua 2 (Rahab), the Book of Ruth, and 2 Samuel 11–12 (Bathsheba). Why does Matthew include exactly these four women?</li>
+<li>Read St. Ignatius of Antioch's letters (<em>Ephesians, Smyrnaeans, Trallians</em>). How does his Christology overlap with Matthew 1?</li>
+<li>Read CCC 484–511 alongside Matthew 1:18–25. How does the Catechism unfold what Matthew condenses?</li>
+</ol>
+</div>
+<!-- ====== FOOTER ====== -->
+<div class="ch-footer">
+<div class="nav-buttons">
+<a class="nav-button" href="matthew.html">
+<span class="small">↩ Return to</span>
+<span class="title">Book of Matthew</span>
+</a>
+<a class="nav-button" href="matthew-02.html">
+<span class="small">Next chapter</span>
+<span class="title">Ch. 2: The Magi &amp; Flight →</span>
+</a>
+</div>
+<p class="closing">"And his name shall be called Emmanuel — God with us." — Mt 1:23</p>
+</div>
+</main>
+</div>
+<script>
+  function showTab(evt, tabId) {
+    const tabs = document.querySelectorAll('.tab-panel');
+    const buttons = document.querySelectorAll('.tab-buttons button');
+    tabs.forEach(t => t.classList.remove('active'));
+    buttons.forEach(b => b.classList.remove('active'));
+    document.getElementById(tabId).classList.add('active');
+    evt.currentTarget.classList.add('active');
+  }
+</script>
+<script src="reader.js" defer></script>
+<script src="readability.js" defer></script>
+</body>
+</html>

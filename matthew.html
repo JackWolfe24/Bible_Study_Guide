@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Gospel According to Matthew — Study Companion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --parchment: #f5efe0;
+    --parchment-dark: #ede4ce;
+    --ink: #2a2419;
+    --ink-soft: #4a3f2e;
+    --accent: #8b1e1e;
+    --accent-soft: #b14a4a;
+    --gold: #a87f2c;
+    --gold-soft: #d4af6b;
+    --byzantine: #1e3a5f;
+    --byzantine-soft: #4a6a8f;
+    --shadow: rgba(42, 36, 25, 0.12);
+    --rule: #c9bd9b;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: 'EB Garamond', 'Times New Roman', serif;
+    font-size: 19px;
+    line-height: 1.7;
+    color: var(--ink);
+    background: var(--parchment);
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(168, 127, 44, 0.04) 0%, transparent 40%),
+      radial-gradient(circle at 85% 75%, rgba(139, 30, 30, 0.03) 0%, transparent 40%);
+    min-height: 100vh;
+  }
+  nav.breadcrumb {
+    background: rgba(255, 252, 244, 0.7);
+    border-bottom: 1px solid var(--rule);
+    padding: 14px 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  nav.breadcrumb .inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 32px;
+    color: var(--ink-soft);
+  }
+  nav.breadcrumb a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--accent-soft);
+  }
+  nav.breadcrumb a:hover { color: var(--accent-soft); }
+  nav.breadcrumb .sep { margin: 0 10px; color: var(--gold); }
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 40px 32px 80px;
+  }
+  header.book-hero {
+    text-align: center;
+    padding: 30px 20px 36px;
+    border-bottom: 1px double var(--rule);
+    margin-bottom: 40px;
+  }
+  .symbol-man {
+    display: block;
+    font-size: 36px;
+    color: var(--gold);
+    margin-bottom: 14px;
+    letter-spacing: 0.1em;
+  }
+  h1.book-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 56px;
+    line-height: 1.05;
+    margin: 0 0 8px;
+    color: var(--ink);
+  }
+  h1.book-title .super {
+    display: block;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--ink-soft);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .greek-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    color: var(--gold);
+    font-size: 22px;
+    margin-top: 14px;
+    letter-spacing: 0.02em;
+  }
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 34px;
+    color: var(--accent);
+    margin: 50px 0 6px;
+    line-height: 1.2;
+  }
+  h2 .num {
+    color: var(--gold);
+    font-style: italic;
+    font-weight: 400;
+    margin-right: 12px;
+  }
+  h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--byzantine);
+    margin: 32px 0 10px;
+  }
+  h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: var(--ink);
+    margin: 20px 0 6px;
+  }
+  .lede {
+    font-size: 21px;
+    font-style: italic;
+    color: var(--ink-soft);
+    max-width: 760px;
+    margin: 12px auto 24px;
+  }
+  p { margin: 0 0 14px; }
+  .panel {
+    background: rgba(255, 252, 244, 0.6);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 28px 32px;
+    margin: 24px 0;
+    position: relative;
+  }
+  .panel.gold {
+    border-left: 4px solid var(--gold);
+  }
+  .panel.accent {
+    border-left: 4px solid var(--accent);
+  }
+  .panel.byz {
+    border-left: 4px solid var(--byzantine);
+  }
+  .panel h3 { margin-top: 0; }
+  .pullquote {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 23px;
+    line-height: 1.4;
+    color: var(--ink-soft);
+    border-left: 3px solid var(--gold);
+    padding: 6px 0 6px 22px;
+    margin: 22px 0;
+  }
+  .pullquote .cite {
+    display: block;
+    font-style: normal;
+    font-size: 15px;
+    color: var(--ink-soft);
+    margin-top: 8px;
+    letter-spacing: 0.05em;
+  }
+  .greek, .heb {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--accent);
+    font-style: italic;
+    white-space: nowrap;
+  }
+  .heb { font-family: 'Noto Serif Hebrew', serif; font-style: normal; direction: rtl; unicode-bidi: embed; }
+  .translit {
+    font-style: italic;
+    color: var(--ink-soft);
+  }
+  .factbox {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin: 24px 0 32px;
+  }
+  .fact {
+    background: linear-gradient(180deg, rgba(255,252,244,0.85) 0%, rgba(245,239,224,0.6) 100%);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 18px 20px;
+  }
+  .fact .label {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 4px;
+  }
+  .fact .value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    color: var(--ink);
+    line-height: 1.3;
+  }
+  .fact .value .small { display: block; font-size: 14px; color: var(--ink-soft); font-style: italic; margin-top: 4px; }
+  table.discourses {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0;
+    font-size: 17px;
+  }
+  table.discourses th {
+    text-align: left;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 17px;
+    color: var(--byzantine);
+    border-bottom: 2px solid var(--gold);
+    padding: 10px 12px;
+    letter-spacing: 0.02em;
+  }
+  table.discourses td {
+    border-bottom: 1px solid rgba(201, 189, 155, 0.5);
+    padding: 12px;
+    vertical-align: top;
+  }
+  table.discourses td:first-child {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    color: var(--accent);
+    white-space: nowrap;
+  }
+  table.discourses td:nth-child(2) {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: var(--ink-soft);
+    white-space: nowrap;
+  }
+  .chapter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+    margin: 24px 0 40px;
+  }
+  .chapter {
+    display: block;
+    padding: 16px 16px 14px;
+    background: rgba(255, 252, 244, 0.6);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    text-decoration: none;
+    color: var(--ink-soft);
+    transition: all 0.2s ease;
+    min-height: 110px;
+  }
+  .chapter .num {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    color: var(--gold);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 3px;
+  }
+  .chapter .title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--ink);
+    line-height: 1.2;
+    margin: 0 0 6px;
+  }
+  .chapter .preview {
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 1.4;
+    font-style: italic;
+  }
+  .chapter.active {
+    background: linear-gradient(135deg, #fffbf0 0%, #f5e8c8 100%);
+    border: 1.5px solid var(--gold);
+    box-shadow: 0 3px 12px var(--shadow);
+    cursor: pointer;
+    position: relative;
+  }
+  .chapter.active:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px var(--shadow);
+  }
+  .chapter.active .title { color: var(--accent); }
+  .chapter.locked { opacity: 0.55; cursor: not-allowed; }
+  ul.styled, ol.styled {
+    padding-left: 24px;
+    margin: 8px 0 16px;
+  }
+  ul.styled li, ol.styled li {
+    margin-bottom: 6px;
+  }
+  ul.styled li::marker { color: var(--gold); }
+  ol.styled li::marker { color: var(--gold); font-weight: 600; }
+  .footer {
+    margin-top: 60px;
+    padding-top: 24px;
+    border-top: 1px double var(--rule);
+    text-align: center;
+    font-size: 14px;
+    color: var(--ink-soft);
+    font-style: italic;
+  }
+  @media (max-width: 720px) {
+    h1.book-title { font-size: 38px; }
+    .container { padding: 24px 18px 60px; }
+    .panel { padding: 20px 18px; }
+  }
+</style>
+<link rel="stylesheet" href="basilica.css">
+</head>
+<body>
+
+<div class="inscription-banner">EVANGELIVM · SECVNDVM · MATTHAEVM · LIBER · GENERATIONIS · IESV · CHRISTI</div>
+
+<nav class="breadcrumb">
+  <div class="inner">
+    <a href="index.html">New Testament</a>
+    <span class="sep">›</span>
+    The Gospel According to Matthew
+  </div>
+</nav>
+
+<div class="container">
+
+  <header class="book-hero">
+    <div class="symbol-man" title="The winged man — symbol of Matthew the Evangelist">𓀀</div>
+    <h1 class="book-title">
+      <span class="super">The Holy Gospel According to</span>
+      Matthew
+    </h1>
+    <p class="greek-title">ΚΑΤΑ ΜΑΘΘΑΙΟΝ ΕΥΑΓΓΕΛΙΟΝ</p>
+    <p class="lede">"The Book of the genealogy of Jesus Christ, the son of David, the son of Abraham." — The opening words of the New Testament</p>
+  </header>
+
+  <div class="factbox">
+    <div class="fact">
+      <span class="label">Author</span>
+      <span class="value">St. Matthew the Apostle<span class="small">also called Levi; tax-collector of Capernaum</span></span>
+    </div>
+    <div class="fact">
+      <span class="label">Audience</span>
+      <span class="value">Jewish Christians<span class="small">likely in Antioch or Palestine</span></span>
+    </div>
+    <div class="fact">
+      <span class="label">Date</span>
+      <span class="value">c. AD 50 – 70<span class="small">tradition favors a pre-70 dating</span></span>
+    </div>
+    <div class="fact">
+      <span class="label">Symbol</span>
+      <span class="value">The Winged Man<span class="small">from Ezekiel 1 / Rev 4 — the human face, for the human genealogy of Christ</span></span>
+    </div>
+    <div class="fact">
+      <span class="label">Chapters</span>
+      <span class="value">28<span class="small">organized around 5 great discourses</span></span>
+    </div>
+    <div class="fact">
+      <span class="label">Place in Canon</span>
+      <span class="value">First Gospel<span class="small">the hinge between Old and New Testaments</span></span>
+    </div>
+  </div>
+
+  <h2><span class="num">§ 1</span>Why Matthew Comes First</h2>
+
+  <p>Matthew is not the earliest Gospel — most scholars (Catholic and otherwise) hold that Mark was written first. Yet the Church, guided by the Spirit, placed Matthew at the head of the New Testament from the second century onward. Why?</p>
+
+  <p>Because Matthew is <em>the hinge</em>. He is the bridge between the Old Covenant and the New. His Gospel opens with a genealogy that walks the reader from Abraham, through David, to Christ — gathering the entire promise of Israel into the person of Jesus. He quotes the Hebrew Scriptures more than any other evangelist (over sixty explicit citations and hundreds of allusions). His refrain — <em>"this was to fulfill what the Lord had spoken by the prophet"</em> — appears like a drumbeat from the infancy narratives through the Passion.</p>
+
+  <p>To place Matthew first is to say: <em>the New Testament does not begin in a vacuum.</em> It begins where the Old left off — with the long-promised Son of David, the long-awaited Emmanuel.</p>
+
+  <div class="pullquote">
+    "Matthew, who is also Levi, and who from a publican came to be an apostle, first of all composed a Gospel of Christ in Judaea in the Hebrew language and characters for the benefit of those of the circumcision who had believed."
+    <span class="cite">— St. Jerome, <em>De Viris Illustribus</em> 3 (c. AD 392)</span>
+  </div>
+
+  <h2><span class="num">§ 2</span>Authorship and the Witness of Tradition</h2>
+
+  <p>The earliest external testimony to Matthew's authorship comes from <strong>Papias of Hierapolis</strong> (c. AD 95–120), preserved by Eusebius: <em>"Matthew composed the oracles (</em><span class="greek">τὰ λόγια</span><em>, ta logia) in the Hebrew language, and each one interpreted them as best he could."</em> Papias was a disciple of John, and his testimony stands within living memory of the apostolic generation.</p>
+
+  <p>This was uniformly received. <strong>St. Irenaeus</strong> (c. AD 180) writes: <em>"Matthew also issued a written Gospel among the Hebrews in their own dialect, while Peter and Paul were preaching at Rome and laying the foundations of the Church."</em> The witness continues unbroken through Origen, Eusebius, Jerome, Augustine, and the entire liturgical and patristic tradition.</p>
+
+  <p>The Matthew of the title is the apostle called by Jesus from his customs booth at Capernaum (Mt 9:9; cf. Mk 2:14, Lk 5:27, where he is called Levi). He had two names — Hebrew "Levi" and the Aramaic-derived "Matthew" (<span class="greek">Μαθθαῖος</span>, <em>Maththaios</em>, from Hebrew <span class="heb">מַתִּתְיָהוּ</span> <em>Mattityahu</em>, "gift of Yahweh"). A tax-collector knew how to keep records, read Greek and Aramaic, and handle written transactions — an oddly fitting first author for the Church's first Gospel.</p>
+
+  <h3>The Aramaic Question</h3>
+  <p>If, as Papias and Jerome say, Matthew first wrote "in the Hebrew dialect" (likely meaning Aramaic), what is the relationship between that lost original and the Greek Matthew we now possess? Three Catholic positions have been held:</p>
+  <ol class="styled">
+    <li><strong>Translation hypothesis</strong> — the Greek Matthew is a translation by Matthew himself or another (Jerome's view).</li>
+    <li><strong>Two-stage composition</strong> — Matthew first compiled a Hebrew/Aramaic collection of sayings (the <span class="greek">λόγια</span>), which he later expanded into the present Greek Gospel.</li>
+    <li><strong>Distinct Gospel</strong> — the Hebrew "Matthew" was a related but distinct work (the so-called <em>Gospel of the Hebrews</em>), now lost; the Greek Matthew is an independent apostolic composition.</li>
+  </ol>
+  <p>The Pontifical Biblical Commission (in its 1911 decree on Matthean authorship, never abrogated) affirmed Matthean authorship and the historical reliability of the Gospel while leaving the technical literary question open.</p>
+
+  <h2><span class="num">§ 3</span>Modern Scholarship: The Synoptic Problem</h2>
+
+  <p>Read Matthew, Mark, and Luke side by side and a remarkable fact emerges: they share huge swaths of material — often word for word in Greek. They are called the <strong>Synoptic Gospels</strong> (from <span class="greek">συν-όψις</span>, <em>synopsis</em>, "seen together") because their accounts of Christ's life can be set out in parallel columns.</p>
+
+  <p>But the parallels are not perfectly identical. Matthew has things Luke does not. Luke has things Mark does not. Sometimes two agree against the third in identical Greek phrasing; sometimes all three differ slightly; sometimes they preserve a saying in different order. The <strong>Synoptic Problem</strong> is the question of how these literary relationships came about. Did one Gospel borrow from another? Did all three draw on common sources? Were they written independently and the agreements accidental?</p>
+
+  <p>This is one of the most thoroughly studied questions in all of biblical scholarship. Four major hypotheses have shaped the modern conversation:</p>
+
+  <div class="panel gold">
+    <h3>1. The Two-Source Hypothesis (Markan Priority + Q)</h3>
+    <p style="font-style: italic; color: var(--ink-soft); margin-bottom: 8px;">Proposed: 19th century (C. H. Weisse, H. J. Holtzmann). The dominant view among modern Protestant and most Catholic scholars today.</p>
+    <p>Mark was written <strong>first</strong>. Matthew and Luke independently used Mark as one source, plus a second hypothetical sayings source called <strong>Q</strong> (from German <em>Quelle</em>, "source"). Q is reconstructed from the material Matthew and Luke share but that is not in Mark (about 235 verses, mostly sayings of Jesus, including the Beatitudes, the Lord's Prayer, the parable of the lost sheep).</p>
+    <p style="text-align: center; margin: 12px 0;"><svg viewBox="0 0 280 110" style="max-width: 280px;">
+      <rect x="100" y="8" width="60" height="24" rx="2" fill="#fbf2d8" stroke="#8b1538" stroke-width="1.2"/>
+      <text x="130" y="24" font-family="Cinzel, serif" font-size="13" font-weight="700" fill="#8b1538" text-anchor="middle">MARK</text>
+      <rect x="180" y="8" width="40" height="24" rx="2" fill="#fbf2d8" stroke="#1f3a6e" stroke-width="1.2" stroke-dasharray="3,2"/>
+      <text x="200" y="24" font-family="Cinzel, serif" font-size="13" font-weight="700" fill="#1f3a6e" text-anchor="middle">Q</text>
+      <rect x="40" y="76" width="70" height="24" rx="2" fill="#fbf2d8" stroke="#a87f2c" stroke-width="1.2"/>
+      <text x="75" y="92" font-family="Cinzel, serif" font-size="12" font-weight="700" fill="#a87f2c" text-anchor="middle">MATTHEW</text>
+      <rect x="170" y="76" width="60" height="24" rx="2" fill="#fbf2d8" stroke="#a87f2c" stroke-width="1.2"/>
+      <text x="200" y="92" font-family="Cinzel, serif" font-size="12" font-weight="700" fill="#a87f2c" text-anchor="middle">LUKE</text>
+      <line x1="115" y1="34" x2="80" y2="73" stroke="#8b1538" stroke-width="1.2" marker-end="url(#aw)"/>
+      <line x1="145" y1="34" x2="190" y2="73" stroke="#8b1538" stroke-width="1.2" marker-end="url(#aw)"/>
+      <line x1="195" y1="34" x2="90" y2="73" stroke="#1f3a6e" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#aw)"/>
+      <line x1="205" y1="34" x2="200" y2="73" stroke="#1f3a6e" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#aw)"/>
+      <defs><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#5e0e25"/></marker></defs>
+    </svg></p>
+    <p><strong>Arguments for:</strong> Mark's grammar is rougher; the others smooth it. Mark omits things that would be embarrassing to the apostles (which Matthew and Luke could not have invented and Mark would not have left out if he wrote later). When all three diverge, Matthew and Luke usually agree against Mark only in minor ways, suggesting they didn't know each other.</p>
+    <p><strong>Arguments against:</strong> No physical copy of Q has ever been found, and no Father quotes it. Some passages in Matthew/Luke that are supposed to come from Q show different Greek wording, suggesting either no single Q or multiple recensions. Q's existence is entirely a scholarly reconstruction.</p>
+  </div>
+
+  <div class="panel byz">
+    <h3>2. The Griesbach (Two-Gospel) Hypothesis</h3>
+    <p style="font-style: italic; color: var(--ink-soft); margin-bottom: 8px;">Proposed: J. J. Griesbach (1789); revived by William Farmer in the 20th century.</p>
+    <p>Matthew was written <strong>first</strong>. Luke used Matthew (along with other sources). Mark wrote third, conflating Matthew and Luke into a shorter, action-focused Gospel. There is no Q — only the three canonical Gospels.</p>
+    <p style="text-align: center; margin: 12px 0;"><svg viewBox="0 0 280 110" style="max-width: 280px;">
+      <rect x="105" y="8" width="70" height="24" rx="2" fill="#fbf2d8" stroke="#a87f2c" stroke-width="1.2"/>
+      <text x="140" y="24" font-family="Cinzel, serif" font-size="12" font-weight="700" fill="#a87f2c" text-anchor="middle">MATTHEW</text>
+      <rect x="20" y="44" width="60" height="24" rx="2" fill="#fbf2d8" stroke="#a87f2c" stroke-width="1.2"/>
+      <text x="50" y="60" font-family="Cinzel, serif" font-size="12" font-weight="700" fill="#a87f2c" text-anchor="middle">LUKE</text>
+      <rect x="115" y="80" width="50" height="24" rx="2" fill="#fbf2d8" stroke="#8b1538" stroke-width="1.2"/>
+      <text x="140" y="96" font-family="Cinzel, serif" font-size="13" font-weight="700" fill="#8b1538" text-anchor="middle">MARK</text>
+      <line x1="120" y1="32" x2="65" y2="42" stroke="#5e0e25" stroke-width="1.2" marker-end="url(#aw2)"/>
+      <line x1="135" y1="32" x2="135" y2="78" stroke="#5e0e25" stroke-width="1.2" marker-end="url(#aw2)"/>
+      <line x1="75" y1="65" x2="125" y2="78" stroke="#5e0e25" stroke-width="1.2" marker-end="url(#aw2)"/>
+      <defs><marker id="aw2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#5e0e25"/></marker></defs>
+    </svg></p>
+    <p><strong>Arguments for:</strong> The Church Fathers (Papias, Irenaeus, Augustine) all witness to Matthew being first. Mark would have a clear motive to abridge two longer Gospels for a Roman audience. Some Matthew-Luke agreements against Mark are awkward to explain under Markan priority.</p>
+    <p><strong>Arguments against:</strong> Why would Mark omit so much (the Sermon on the Mount, the Lord's Prayer, key parables) if he had both Matthew and Luke before him? The "rougher" Greek of Mark seems prior to the smoothing in Matthew/Luke, not the opposite. Why does Mark sometimes include detail his alleged sources lacked?</p>
+  </div>
+
+  <div class="panel accent">
+    <h3>3. The Augustinian Hypothesis</h3>
+    <p style="font-style: italic; color: var(--ink-soft); margin-bottom: 8px;">Going back to St. Augustine (<em>De Consensu Evangelistarum</em>, c. AD 400). The traditional Catholic and Eastern Orthodox view through most of Christian history.</p>
+    <p>The Gospels were written in their canonical order: <strong>Matthew first</strong>, Mark second (using Matthew as a source, condensing for Peter's Roman audience), Luke third (using both Matthew and Mark, plus eyewitness research as he says in Lk 1:1–4).</p>
+    <p style="text-align: center; margin: 12px 0;"><svg viewBox="0 0 280 110" style="max-width: 280px;">
+      <rect x="20" y="44" width="70" height="24" rx="2" fill="#fbf2d8" stroke="#a87f2c" stroke-width="1.2"/>
+      <text x="55" y="60" font-family="Cinzel, serif" font-size="12" font-weight="700" fill="#a87f2c" text-anchor="middle">MATTHEW</text>
+      <rect x="115" y="44" width="50" height="24" rx="2" fill="#fbf2d8" stroke="#8b1538" stroke-width="1.2"/>
+      <text x="140" y="60" font-family="Cinzel, serif" font-size="13" font-weight="700" fill="#8b1538" text-anchor="middle">MARK</text>
+      <rect x="200" y="44" width="60" height="24" rx="2" fill="#fbf2d8" stroke="#a87f2c" stroke-width="1.2"/>
+      <text x="230" y="60" font-family="Cinzel, serif" font-size="12" font-weight="700" fill="#a87f2c" text-anchor="middle">LUKE</text>
+      <line x1="92" y1="56" x2="113" y2="56" stroke="#5e0e25" stroke-width="1.4" marker-end="url(#aw3)"/>
+      <line x1="167" y1="56" x2="198" y2="56" stroke="#5e0e25" stroke-width="1.4" marker-end="url(#aw3)"/>
+      <path d="M 55,44 Q 140,10 220,44" fill="none" stroke="#5e0e25" stroke-width="1.2" stroke-dasharray="4,2" marker-end="url(#aw3)"/>
+      <defs><marker id="aw3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#5e0e25"/></marker></defs>
+    </svg></p>
+    <p><strong>Arguments for:</strong> This is the order the Church always handed down. Augustine famously called Mark "the follower and abbreviator of Matthew." The Fathers, who lived close to the events, are surely better witnesses to the order than modern reconstruction. The Catholic tradition's placing of Matthew first in the canon reflects this view.</p>
+    <p><strong>Arguments against:</strong> The same internal evidence that creates problems for Griesbach (why would Mark omit so much?) applies here. Modern Catholic exegetes (Joseph Fitzmyer, John P. Meier, Raymond Brown) tend to favor Markan priority while accepting the traditional witness to apostolic authorship.</p>
+  </div>
+
+  <div class="panel olive">
+    <h3>4. The Farrer–Goulder Hypothesis</h3>
+    <p style="font-style: italic; color: var(--ink-soft); margin-bottom: 8px;">Proposed: Austin Farrer (1955); developed by Michael Goulder and Mark Goodacre.</p>
+    <p>Mark was written <strong>first</strong>. Matthew used Mark. Luke used both Mark and Matthew. There is <strong>no Q</strong> — Luke himself is the source of the "Q material" he shares with Matthew, having taken it from Matthew directly.</p>
+    <p style="text-align: center; margin: 12px 0;"><svg viewBox="0 0 280 110" style="max-width: 280px;">
+      <rect x="115" y="8" width="50" height="24" rx="2" fill="#fbf2d8" stroke="#8b1538" stroke-width="1.2"/>
+      <text x="140" y="24" font-family="Cinzel, serif" font-size="13" font-weight="700" fill="#8b1538" text-anchor="middle">MARK</text>
+      <rect x="30" y="44" width="70" height="24" rx="2" fill="#fbf2d8" stroke="#a87f2c" stroke-width="1.2"/>
+      <text x="65" y="60" font-family="Cinzel, serif" font-size="12" font-weight="700" fill="#a87f2c" text-anchor="middle">MATTHEW</text>
+      <rect x="185" y="80" width="60" height="24" rx="2" fill="#fbf2d8" stroke="#a87f2c" stroke-width="1.2"/>
+      <text x="215" y="96" font-family="Cinzel, serif" font-size="12" font-weight="700" fill="#a87f2c" text-anchor="middle">LUKE</text>
+      <line x1="125" y1="32" x2="85" y2="42" stroke="#5e0e25" stroke-width="1.2" marker-end="url(#aw4)"/>
+      <line x1="155" y1="32" x2="210" y2="78" stroke="#5e0e25" stroke-width="1.2" marker-end="url(#aw4)"/>
+      <line x1="100" y1="65" x2="190" y2="84" stroke="#5e0e25" stroke-width="1.2" marker-end="url(#aw4)"/>
+      <defs><marker id="aw4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#5e0e25"/></marker></defs>
+    </svg></p>
+    <p><strong>Arguments for:</strong> Solves the Q problem by simply eliminating Q. Explains why Matthew and Luke sometimes share Greek phrasing not in Mark (Luke is using Matthew directly). Occam's Razor: why hypothesize a lost document when known documents will explain the data?</p>
+    <p><strong>Arguments against:</strong> Hard to explain why Luke would so drastically reorder Matthew's material if he was using it as a source. The "minor agreements" of Matthew and Luke against Mark could go either way.</p>
+  </div>
+
+  <h3>The Catholic Position</h3>
+
+  <p>The Catholic Church has <strong>not dogmatically settled</strong> the Synoptic Problem and explicitly leaves the literary question open to scholarly investigation. What the Church does affirm:</p>
+
+  <ul class="styled">
+    <li><strong>Apostolic origin and authority.</strong> The Gospels were written by apostles or apostolic men (Matthew the apostle, Mark the disciple of Peter, Luke the disciple of Paul, John the apostle).</li>
+    <li><strong>Historical reliability.</strong> The Gospels "faithfully hand on what Jesus, the Son of God, while living among men, really did and taught for their eternal salvation" (<em>Dei Verbum</em> 19).</li>
+    <li><strong>Inerrancy in matters of salvation.</strong> Whatever the literary relationships, Scripture teaches without error the truth that God wanted recorded for our salvation.</li>
+  </ul>
+
+  <p>The 1911 Pontifical Biblical Commission decree affirmed Matthean authorship and reliability. The 1955 clarification allowed Catholic scholars to investigate the literary question freely. Vatican II's <em>Dei Verbum</em> (1965) reaffirmed the historicity and unity of the Gospels without taking a position on the synoptic question. Most contemporary Catholic biblical scholars (Joseph Fitzmyer, Raymond Brown, John P. Meier) hold to <strong>Markan priority with some form of Q</strong>, while a respected minority (most prominently the Jerusalem School and several Catholic traditionalists) defend the Augustinian or Griesbach views.</p>
+
+  <p>For the Catholic reader, what matters is this: the Synoptic Problem is a question of <em>how</em> the Gospels were composed, not <em>whether</em> they are true. The Fathers received them as apostolic witness; the Church canonized them as Scripture; the Holy Spirit guarantees their truth in matters of faith. The literary mechanism by which the Spirit worked is a fascinating scholarly question — but the result, the four-fold Gospel itself, is what the Church confesses and what we read at every Mass.</p>
+
+  <div class="pullquote">
+    "The Word of God, which is the power of God for the salvation of everyone who has faith, is set forth and shows its power in a most excellent way in the writings of the New Testament. For when the fullness of time arrived (cf. Gal 4:4), the Word was made flesh and dwelt among us in his fullness of graces and truth (cf. Jn 1:14)."
+    <span class="cite">— Dei Verbum 17, Second Vatican Council (1965)</span>
+  </div>
+
+  <h2><span class="num">§ 4</span>Audience, Setting, and Date</h2>
+
+  <p>Matthew writes for <strong>Jewish Christians</strong>. The clues are everywhere:</p>
+  <ul class="styled">
+    <li>He assumes the reader knows Jewish customs (ritual handwashing, phylacteries, korban) without explaining them — unlike Mark, who pauses to clarify (cf. Mt 15:2 vs. Mk 7:3–4).</li>
+    <li>He preserves Jewish concerns: keeping the Sabbath in flight (24:20), Jesus' submission to the Temple tax (17:24–27), the priority of Israel in the earthly mission (10:5–6; 15:24).</li>
+    <li>He uses the reverential circumlocution <em>"Kingdom of Heaven"</em> (<span class="greek">βασιλεία τῶν οὐρανῶν</span>, <em>basileia tōn ouranōn</em>) — substituting "Heaven" for the divine name, a Jewish piety — where Mark and Luke have "Kingdom of God."</li>
+    <li>He alone records Jesus saying he came "not to abolish the law and the prophets but to fulfill them" (5:17).</li>
+  </ul>
+
+  <p>The likely setting is the church in <strong>Antioch of Syria</strong> (cf. Acts 11:19–26), a mixed Jewish-Gentile community of immense importance in early Christianity. The first explicit citation of Matthew outside the New Testament is by <strong>Ignatius of Antioch</strong> (c. AD 107), writing on his way to martyrdom in Rome — a circumstantial argument for Matthew's currency in that city by the late first century.</p>
+
+  <p>Dating ranges from c. <strong>AD 50</strong> (early; favored by older Catholic tradition and some modern scholars who note the absence of any reference to the Temple's destruction as a past event) to c. <strong>AD 70–85</strong> (later; favored by those who read Mt 22:7 as a backward glance at AD 70).</p>
+
+  <h2><span class="num">§ 5</span>Major Themes</h2>
+
+  <div class="panel gold">
+    <h3>1. Jesus as the New Moses</h3>
+    <p>From birth (a wicked king tries to kill him; he is sheltered in Egypt; he returns when the killer dies) through ministry (he gives the Law from a mountain) to ending (he commissions his disciples from a mountain, as Moses did from Nebo), Matthew shapes the life of Christ as a New Exodus. The five great discourses correspond to the five books of Moses — the New Torah given by the New Lawgiver.</p>
+  </div>
+
+  <div class="panel gold">
+    <h3>2. Jesus as the Son of David and the True King of Israel</h3>
+    <p>The genealogy (1:1–17) is divided into three sets of fourteen — the gematria of David's name (<span class="heb">דָּוִד</span> = D(4) + V(6) + D(4) = 14). The Magi seek "the king of the Jews" (2:2). Pilate posts the same title on the Cross (27:37). The thread is unbroken: Jesus is the heir to the Davidic throne, but his kingdom is the Kingdom of Heaven.</p>
+  </div>
+
+  <div class="panel gold">
+    <h3>3. The Kingdom of Heaven</h3>
+    <p>The phrase appears <strong>32 times</strong> in Matthew (and almost nowhere else in Scripture). It is not merely "heaven" as a future place — it is God's reign breaking in now through Christ, expanding through the Church, and consummated at the end of the age. The parables of chapter 13 are its primary exposition.</p>
+  </div>
+
+  <div class="panel gold">
+    <h3>4. The Church (ekklēsia)</h3>
+    <p>Matthew is the only Gospel to use the word <span class="greek">ἐκκλησία</span> (<em>ekklēsia</em>, "church") — twice (16:18; 18:17). It is Matthew who records Christ's promise to build his Church on Peter and to give him the keys of the Kingdom (16:18–19) — the locus classicus of Catholic ecclesiology and the Petrine office (<strong>CCC 552, 881, 936</strong>).</p>
+  </div>
+
+  <div class="panel gold">
+    <h3>5. Fulfillment</h3>
+    <p>Matthew repeats the formula <em>"this took place to fulfill what was spoken by the prophet..."</em> at least <strong>ten times</strong> (1:22; 2:15; 2:17; 2:23; 4:14; 8:17; 12:17; 13:35; 21:4; 27:9). Every event of Christ's life is shown as the perfecting of what Israel had been promised. Not a prophecy is lost; not a type is wasted.</p>
+  </div>
+
+  <div class="panel gold">
+    <h3>6. "God With Us" — The Matthean Inclusio</h3>
+    <p>Matthew opens with the prophecy that the Christ will be called <em>Emmanuel — God with us</em> (1:23, citing Isa 7:14). He closes with the risen Lord's promise: <em>"Behold, I am with you always, to the close of the age"</em> (28:20). The entire Gospel is bracketed by the assurance of Christ's abiding presence — a literary inclusio that is also a theological banner.</p>
+  </div>
+
+  <h2><span class="num">§ 6</span>Structure: The Five Discourses</h2>
+
+  <p>Matthew shapes his Gospel around five great teaching discourses, each ending with a near-identical formula: <em>"And when Jesus finished these sayings..."</em> (7:28; 11:1; 13:53; 19:1; 26:1). Surrounding the discourses are narrative blocks, and the whole is framed by an Infancy Prologue and a Passion-Resurrection Conclusion.</p>
+
+  <table class="discourses">
+    <thead>
+      <tr><th>Discourse</th><th>Chapters</th><th>Theme</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1. Sermon on the Mount</td><td>Mt 5–7</td><td>The charter of the Kingdom — the new Torah given from a mountain.</td></tr>
+      <tr><td>2. Missionary Discourse</td><td>Mt 10</td><td>Instructions to the Twelve for the apostolic mission.</td></tr>
+      <tr><td>3. Parables of the Kingdom</td><td>Mt 13</td><td>Seven parables on the mystery of the Kingdom now hidden, soon manifest.</td></tr>
+      <tr><td>4. Discourse on the Church</td><td>Mt 18</td><td>Life in the ekklēsia — forgiveness, fraternal correction, binding and loosing.</td></tr>
+      <tr><td>5. Olivet (Eschatological) Discourse</td><td>Mt 24–25</td><td>The destruction of the Temple, the Parousia, and the Last Judgment.</td></tr>
+    </tbody>
+  </table>
+
+  <p>The structural genius is unmistakable: a New Pentateuch given by the New Moses, surrounded by the narrative of how the Lawgiver became also the Lamb.</p>
+
+  <h2><span class="num">§ 7</span>Matthew and the Early Church</h2>
+
+  <p>From the earliest moment we can trace, Matthew was the most-quoted, most-cited, most-loved Gospel of the early Church:</p>
+
+  <ul class="styled">
+    <li><strong>The Didache</strong> (c. AD 50–90) — this earliest non-canonical Christian text quotes Matthew extensively. The Our Father in <em>Didache</em> 8 is Matthew's version (Mt 6:9–13), not Luke's. The trinitarian baptismal formula (<em>Did.</em> 7) is from Mt 28:19.</li>
+    <li><strong>St. Ignatius of Antioch</strong> (c. AD 107) — writing to the Smyrnaeans and others, he alludes repeatedly to Matthew, including the unique Matthean phrase "the righteousness that is from God" and the prophecy fulfilled by Christ.</li>
+    <li><strong>St. Justin Martyr</strong> (c. AD 150) — in his <em>First Apology</em>, when describing what Christians read at the Sunday liturgy, calls them "the memoirs of the apostles" — and the texts he quotes are overwhelmingly Matthean.</li>
+    <li><strong>St. Irenaeus</strong> (c. AD 180) — gives the classic fourfold defense of the canonical Gospels (<em>Adv. Haer.</em> 3.11.8), placing Matthew first.</li>
+    <li><strong>Origen, Chrysostom, Augustine, Jerome</strong> — all wrote great commentaries on Matthew. Chrysostom's 90 Homilies on Matthew remain one of the most beautiful patristic readings of any biblical book.</li>
+  </ul>
+
+  <p>In the Roman Rite, Matthew was historically the lectionary's primary Gospel; in the Eastern liturgies Matthew is read first after Pentecost. To begin the New Testament with Matthew is to read it with the Church.</p>
+
+  <div class="map-figure" style="margin: 32px auto; max-width: 900px;">
+    <img src="images/map-palestine-jesus.jpg" alt="Palestine in the time of Jesus — Galilee, Samaria, Judea, Perea, Decapolis" loading="lazy" style="width:100%; max-width:900px; height:auto; display:block; margin:0 auto; border:2px solid var(--ink); background:var(--travertine-pale);" />
+    <div class="caption" style="margin-top: 10px;">Palestine in the time of Jesus — the political divisions of the first century AD: Galilee under Herod Antipas, Samaria and Judea under Roman prefects, Perea and the Decapolis, with the Sea of Galilee in the north and the Dead Sea in the south. Use this as a Holy Land overview while reading any chapter; each chapter also has its own period-specific map at the top of its Historical Setting section.</div>
+  </div>
+
+  <h2><span class="num">§ 8</span>The Twenty-Eight Chapters</h2>
+
+  <p class="lede" style="text-align: left;">Each chapter is its own research project — verse-by-verse commentary, original Greek, OT and Jewish-roots context, maps and history, Church Fathers, Catholic doctrine.</p>
+
+  <h3 style="margin-top: 20px;">Infancy &amp; Prologue (chs. 1–2)</h3>
+  <div class="chapter-grid">
+    <a class="chapter active" href="matthew-01.html">
+      <span class="num">Ch. 1</span>
+      <div class="title">Genealogy &amp; Birth</div>
+      <div class="preview">Son of David, Son of Abraham — the virginal conception of Emmanuel.</div>
+    </a>
+    <a class="chapter active" href="matthew-02.html">
+      <span class="num">Ch. 2</span>
+      <div class="title">The Magi &amp; Flight</div>
+      <div class="preview">Star of Bethlehem, Herod's massacre, exile in Egypt.</div>
+    </a>
+  </div>
+
+  <h3>The Ministry Begins (chs. 3–4)</h3>
+  <div class="chapter-grid">
+    <a class="chapter active" href="matthew-03.html"><span class="num">Ch. 3</span><div class="title">John the Baptist</div><div class="preview">The voice in the wilderness; the baptism of the Lord.</div></a>
+    <a class="chapter active" href="matthew-04.html"><span class="num">Ch. 4</span><div class="title">Temptation &amp; Galilee</div><div class="preview">Forty days in the wilderness; the move to Capernaum; calling of the first disciples.</div></a>
+  </div>
+
+  <h3>First Discourse — The Sermon on the Mount (chs. 5–7)</h3>
+  <div class="chapter-grid">
+    <div class="chapter locked"><span class="num">Ch. 5</span><div class="title">Beatitudes &amp; Law</div><div class="preview">"Blessed are..."; salt, light, fulfillment of Torah.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 6</span><div class="title">Our Father &amp; Trust</div><div class="preview">Almsgiving, prayer, fasting; the Lord's Prayer.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 7</span><div class="title">The Two Ways</div><div class="preview">Judging not, asking, the narrow gate, fruits.</div></div>
+  </div>
+
+  <h3>Mighty Deeds (chs. 8–9)</h3>
+  <div class="chapter-grid">
+    <div class="chapter locked"><span class="num">Ch. 8</span><div class="title">Ten Miracles I</div><div class="preview">Leper, centurion, storm at sea, Gadarene demoniacs.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 9</span><div class="title">Ten Miracles II</div><div class="preview">Forgiveness of sins, call of Matthew, raising of the girl.</div></div>
+  </div>
+
+  <h3>Second Discourse — The Mission (ch. 10)</h3>
+  <div class="chapter-grid">
+    <div class="chapter locked"><span class="num">Ch. 10</span><div class="title">The Twelve Sent</div><div class="preview">Apostolic mandate; cost of discipleship.</div></div>
+  </div>
+
+  <h3>Rising Opposition (chs. 11–12)</h3>
+  <div class="chapter-grid">
+    <div class="chapter locked"><span class="num">Ch. 11</span><div class="title">"Come to me"</div><div class="preview">John's question; the Father revealed by the Son.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 12</span><div class="title">Lord of the Sabbath</div><div class="preview">Sabbath controversies; sign of Jonah.</div></div>
+  </div>
+
+  <h3>Third Discourse — Parables (ch. 13)</h3>
+  <div class="chapter-grid">
+    <div class="chapter locked"><span class="num">Ch. 13</span><div class="title">Seven Parables</div><div class="preview">Sower, weeds, mustard seed, leaven, treasure, pearl, net.</div></div>
+  </div>
+
+  <h3>The Way to Caesarea (chs. 14–17)</h3>
+  <div class="chapter-grid">
+    <div class="chapter locked"><span class="num">Ch. 14</span><div class="title">5000 &amp; Walking on Water</div><div class="preview">Death of the Baptist; multiplication of loaves.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 15</span><div class="title">Tradition &amp; the Canaanite</div><div class="preview">Korban, defilement, faith of the Gentile woman.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 16</span><div class="title">"Thou art Peter"</div><div class="preview">The confession at Caesarea Philippi; the keys.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 17</span><div class="title">Transfiguration</div><div class="preview">The glory revealed; Moses and Elijah.</div></div>
+  </div>
+
+  <h3>Fourth Discourse — The Church (ch. 18)</h3>
+  <div class="chapter-grid">
+    <div class="chapter locked"><span class="num">Ch. 18</span><div class="title">Life in the Ekklēsia</div><div class="preview">Little ones; lost sheep; binding and loosing; forgiveness.</div></div>
+  </div>
+
+  <h3>Toward Jerusalem (chs. 19–23)</h3>
+  <div class="chapter-grid">
+    <div class="chapter locked"><span class="num">Ch. 19</span><div class="title">Marriage &amp; Riches</div><div class="preview">Indissolubility, eunuchs for the Kingdom, the rich young man.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 20</span><div class="title">Last Shall Be First</div><div class="preview">Workers in the vineyard; sons of Zebedee.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 21</span><div class="title">Entry &amp; Cleansing</div><div class="preview">Palm Sunday; cursing the fig tree; tenants.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 22</span><div class="title">Wedding &amp; Tribute</div><div class="preview">Caesar's coin; resurrection; greatest commandment.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 23</span><div class="title">Seven Woes</div><div class="preview">Against the scribes and Pharisees; lament over Jerusalem.</div></div>
+  </div>
+
+  <h3>Fifth Discourse — The Olivet Discourse (chs. 24–25)</h3>
+  <div class="chapter-grid">
+    <div class="chapter locked"><span class="num">Ch. 24</span><div class="title">The End of the Age</div><div class="preview">Destruction of the Temple; signs; the Parousia.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 25</span><div class="title">Last Judgment</div><div class="preview">Virgins; talents; sheep and goats.</div></div>
+  </div>
+
+  <h3>Passion &amp; Resurrection (chs. 26–28)</h3>
+  <div class="chapter-grid">
+    <div class="chapter locked"><span class="num">Ch. 26</span><div class="title">Last Supper &amp; Gethsemane</div><div class="preview">Anointing at Bethany; institution; agony; arrest.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 27</span><div class="title">The Cross</div><div class="preview">Trial; Barabbas; crucifixion; the centurion.</div></div>
+    <div class="chapter locked"><span class="num">Ch. 28</span><div class="title">Risen &amp; Sending</div><div class="preview">Empty tomb; "Go therefore"; the Great Commission.</div></div>
+  </div>
+
+  <div class="footer">
+    <p>"Until heaven and earth pass away, not an iota, not a dot, will pass from the law until all is accomplished." — Mt 5:18</p>
+  </div>
+
+</div>
+<script src="reader.js" defer></script>
+</body>
+</html>

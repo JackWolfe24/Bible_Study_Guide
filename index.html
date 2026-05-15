@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Testament Study Guide — A Catholic Companion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --parchment: #f5efe0;
+    --parchment-dark: #ede4ce;
+    --ink: #2a2419;
+    --ink-soft: #4a3f2e;
+    --accent: #8b1e1e;       /* sanctuary red */
+    --accent-soft: #b14a4a;
+    --gold: #a87f2c;
+    --gold-soft: #d4af6b;
+    --byzantine: #1e3a5f;
+    --byzantine-soft: #4a6a8f;
+    --shadow: rgba(42, 36, 25, 0.12);
+    --rule: #c9bd9b;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: 'EB Garamond', 'Times New Roman', serif;
+    font-size: 19px;
+    line-height: 1.65;
+    color: var(--ink);
+    background: var(--parchment);
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(168, 127, 44, 0.04) 0%, transparent 40%),
+      radial-gradient(circle at 85% 75%, rgba(139, 30, 30, 0.03) 0%, transparent 40%);
+    min-height: 100vh;
+  }
+  .container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 60px 40px 80px;
+  }
+  header.hero {
+    text-align: center;
+    padding: 60px 20px 50px;
+    border-bottom: 1px double var(--rule);
+    margin-bottom: 50px;
+    position: relative;
+  }
+  header.hero::before {
+    content: "✠";
+    display: block;
+    font-size: 36px;
+    color: var(--gold);
+    margin-bottom: 20px;
+    letter-spacing: 0.1em;
+  }
+  h1.title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 64px;
+    line-height: 1.05;
+    margin: 0 0 12px;
+    color: var(--ink);
+    letter-spacing: 0.005em;
+  }
+  h1.title .small {
+    display: block;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--ink-soft);
+    margin-top: 8px;
+  }
+  .subtitle {
+    font-style: italic;
+    font-size: 20px;
+    color: var(--ink-soft);
+    margin: 16px 0 0;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .latin {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    color: var(--gold);
+    margin-top: 22px;
+    font-size: 18px;
+    letter-spacing: 0.05em;
+  }
+  section.intro {
+    background: rgba(255, 252, 244, 0.55);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 36px 44px;
+    margin-bottom: 56px;
+    position: relative;
+  }
+  section.intro::before {
+    content: "";
+    position: absolute;
+    top: 8px; left: 8px; right: 8px; bottom: 8px;
+    border: 1px solid rgba(201, 189, 155, 0.4);
+    border-radius: 2px;
+    pointer-events: none;
+  }
+  section.intro h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 30px;
+    margin: 0 0 16px;
+    color: var(--accent);
+  }
+  section.intro p { margin: 0 0 14px; }
+  section.intro p:last-child { margin-bottom: 0; }
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 28px;
+  }
+  .feature {
+    padding: 16px 18px;
+    background: rgba(245, 239, 224, 0.7);
+    border-left: 3px solid var(--gold);
+    border-radius: 0 3px 3px 0;
+  }
+  .feature .icon {
+    font-size: 22px;
+    color: var(--accent);
+    margin-bottom: 6px;
+    display: block;
+  }
+  .feature .label {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 19px;
+    color: var(--ink);
+    display: block;
+    margin-bottom: 4px;
+  }
+  .feature .desc {
+    font-size: 15px;
+    color: var(--ink-soft);
+    line-height: 1.45;
+  }
+  h2.section-heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 38px;
+    color: var(--ink);
+    margin: 56px 0 6px;
+    text-align: center;
+  }
+  .section-heading-rule {
+    display: block;
+    width: 80px;
+    height: 1px;
+    background: var(--gold);
+    margin: 0 auto 36px;
+    position: relative;
+  }
+  .section-heading-rule::before,
+  .section-heading-rule::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--gold);
+    transform: translateY(-50%);
+  }
+  .section-heading-rule::before { left: -14px; }
+  .section-heading-rule::after { right: -14px; }
+  .testament-group {
+    margin-bottom: 50px;
+  }
+  .testament-group h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 26px;
+    color: var(--byzantine);
+    margin: 0 0 6px;
+    letter-spacing: 0.01em;
+  }
+  .testament-group .group-sub {
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 16px;
+    margin: 0 0 22px;
+  }
+  .books {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 14px;
+  }
+  .book {
+    display: block;
+    padding: 18px 18px 16px;
+    background: rgba(255, 252, 244, 0.6);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    text-decoration: none;
+    color: var(--ink-soft);
+    transition: all 0.2s ease;
+    position: relative;
+    min-height: 92px;
+  }
+  .book .num {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    color: var(--gold);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 4px;
+  }
+  .book .name {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 21px;
+    color: var(--ink);
+    line-height: 1.15;
+    margin: 0 0 4px;
+  }
+  .book .meta {
+    font-size: 13px;
+    font-style: italic;
+    color: var(--ink-soft);
+    line-height: 1.3;
+  }
+  .book.active {
+    background: linear-gradient(135deg, #fffbf0 0%, #f5e8c8 100%);
+    border: 1.5px solid var(--gold);
+    box-shadow: 0 3px 12px var(--shadow);
+    cursor: pointer;
+  }
+  .book.active:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px var(--shadow);
+  }
+  .book.active .name { color: var(--accent); }
+  .book.active::after {
+    content: "● Open";
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .book.locked {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+  .book.locked::after {
+    content: "❅";
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    color: var(--gold-soft);
+    font-size: 14px;
+  }
+  .legend {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    margin: 0 0 36px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    color: var(--ink-soft);
+  }
+  .legend .swatch {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 2px;
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+  .footer {
+    margin-top: 80px;
+    padding-top: 36px;
+    border-top: 1px double var(--rule);
+    text-align: center;
+    font-size: 15px;
+    color: var(--ink-soft);
+    font-style: italic;
+  }
+  .footer .source {
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--ink-soft);
+    font-style: normal;
+  }
+  @media (max-width: 720px) {
+    h1.title { font-size: 44px; }
+    h1.title .small { font-size: 22px; }
+    .container { padding: 32px 20px 60px; }
+    section.intro { padding: 24px 22px; }
+    .books { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  }
+</style>
+<link rel="stylesheet" href="basilica.css">
+</head>
+<body>
+
+<div class="inscription-banner">TV · ES · PETRVS · ET · SVPER · HANC · PETRAM · AEDIFICABO · ECCLESIAM · MEAM</div>
+
+<div class="container">
+
+  <header class="hero">
+    <h1 class="title">
+      The New Testament
+      <span class="small">An Interactive Catholic Study Companion</span>
+    </h1>
+    <p class="subtitle">A verse-by-verse research project drawing on Sacred Scripture, the Catechism, the Greek text, the Church Fathers, and the living Tradition of the Catholic Church.</p>
+    <p class="latin">— Verbum Domini manet in aeternum —</p>
+  </header>
+
+  <section class="intro">
+    <h2>About this study</h2>
+    <p>This companion is built to be read alongside the <em>Ignatius Catholic Study Bible — RSV-2CE (2nd Edition)</em>. Each chapter of the New Testament is treated as its own research project, drawing on the original Greek, the Hebrew Scriptures from which the apostles wrote, the geography and history of the Holy Land in the Second Temple and apostolic ages, the testimony of the early Church (the Didache, the Apostolic Fathers, the Patristic writers East and West), and the dogmatic and sacramental teaching of the Catholic Church as formally articulated in the Catechism.</p>
+    <p>The intent is neither to replace your Bible nor to skim its surface, but to open windows — to recover what a first-century reader would have heard, what the Fathers preached, and how the Church has read these words for two thousand years.</p>
+    <div class="features">
+      <div class="feature">
+        <span class="icon">Α Ω</span>
+        <span class="label">Original Greek</span>
+        <span class="desc">Key terms in Koine Greek, with transliteration, range of meaning, and theological weight.</span>
+      </div>
+      <div class="feature">
+        <span class="icon">✡</span>
+        <span class="label">Jewish Roots</span>
+        <span class="desc">OT typology, prophetic fulfillment, Second Temple background, rabbinic parallels.</span>
+      </div>
+      <div class="feature">
+        <span class="icon">⛪</span>
+        <span class="label">Church Fathers</span>
+        <span class="desc">Didache, Ignatius, Justin, Irenaeus, Origen, Chrysostom, Augustine, Aquinas.</span>
+      </div>
+      <div class="feature">
+        <span class="icon">✠</span>
+        <span class="label">Catholic Doctrine</span>
+        <span class="desc">Catechism (CCC) references, sacramental theology, Marian dogma, ecclesiology.</span>
+      </div>
+      <div class="feature">
+        <span class="icon">🗺</span>
+        <span class="label">Maps &amp; History</span>
+        <span class="desc">Geographic context, archaeology, Roman administration, Herodian dynasty, diaspora.</span>
+      </div>
+      <div class="feature">
+        <span class="icon">✍</span>
+        <span class="label">Verse-by-Verse</span>
+        <span class="desc">Close reading of every chapter with discussion questions and reflection points.</span>
+      </div>
+      <div class="feature">
+        <span class="icon">⚖</span>
+        <span class="label">Catholic &amp; Protestant Views</span>
+        <span class="desc">Where the traditions agree, where they differ, and the Catholic defense — fairly presented for understanding and dialogue.</span>
+      </div>
+      <div class="feature">
+        <span class="icon">★</span>
+        <span class="label">Modern Catholic Voices</span>
+        <span class="desc">Pope Benedict XVI's <em>Jesus of Nazareth</em>, John Paul II's apostolic letters, Doctors of the Church, and 20th-century saints.</span>
+      </div>
+      <div class="feature">
+        <span class="icon">⛪</span>
+        <span class="label">Lectionary &amp; Liturgical Year</span>
+        <span class="desc">When each passage is proclaimed at Mass — feast days, Sunday cycles, the seasons of the Church year.</span>
+      </div>
+      <div class="feature">
+        <span class="icon">𓀀</span>
+        <span class="label">Sacred Art</span>
+        <span class="desc">Caravaggio, Giotto, Botticelli, Rembrandt, Ravenna's mosaics — how the Catholic visual tradition has prayed each chapter.</span>
+      </div>
+      <div class="feature">
+        <span class="icon">℣</span>
+        <span class="label">Latin Vulgate</span>
+        <span class="desc">Key verses in Jerome's Latin — the language of fifteen centuries of Catholic prayer.</span>
+      </div>
+    </div>
+  </section>
+
+  <h2 class="section-heading">Companion Resources</h2>
+  <span class="section-heading-rule"></span>
+
+  <div class="testament-group">
+    <p class="group-sub" style="text-align: center;">Standalone reference resources that grow with each chapter</p>
+    <div class="books">
+      <a class="book active" href="timeline.html">
+        <span class="num">Resource</span>
+        <div class="name">Timeline</div>
+        <div class="meta">A master timeline of Christ's life · grows with each chapter</div>
+      </a>
+      <a class="book active" href="glossary.html">
+        <span class="num">Resource</span>
+        <div class="name">Glossary</div>
+        <div class="meta">Greek, Hebrew, Latin, and theological terms across the guide</div>
+      </a>
+    </div>
+  </div>
+
+  <h2 class="section-heading">The Twenty-Seven Books</h2>
+  <span class="section-heading-rule"></span>
+
+  <div class="legend">
+    <span><span class="swatch" style="background: linear-gradient(135deg, #fffbf0, #f5e8c8); border: 1.5px solid var(--gold);"></span>Active study</span>
+    <span><span class="swatch" style="background: rgba(255, 252, 244, 0.6); border: 1px solid var(--rule);"></span>Coming soon</span>
+  </div>
+
+  <div class="testament-group">
+    <h3>The Four Gospels</h3>
+    <p class="group-sub">The fourfold witness to the words and deeds of the Lord Jesus Christ.</p>
+    <div class="books">
+      <a class="book active" href="matthew.html">
+        <span class="num">Book I</span>
+        <div class="name">Matthew</div>
+        <div class="meta">28 chapters · Jewish-Christian audience · c. AD 50–70</div>
+      </a>
+      <div class="book locked">
+        <span class="num">Book II</span>
+        <div class="name">Mark</div>
+        <div class="meta">16 chapters · Roman audience · c. AD 60s</div>
+      </div>
+      <div class="book locked">
+        <span class="num">Book III</span>
+        <div class="name">Luke</div>
+        <div class="meta">24 chapters · Gentile audience · c. AD 60s–80s</div>
+      </div>
+      <div class="book locked">
+        <span class="num">Book IV</span>
+        <div class="name">John</div>
+        <div class="meta">21 chapters · Theological gospel · c. AD 90s</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="testament-group">
+    <h3>Acts of the Apostles</h3>
+    <p class="group-sub">The Spirit-led birth and growth of the Church.</p>
+    <div class="books">
+      <div class="book locked">
+        <span class="num">Book V</span>
+        <div class="name">Acts</div>
+        <div class="meta">28 chapters · Luke's second volume</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="testament-group">
+    <h3>The Pauline Epistles</h3>
+    <p class="group-sub">Letters of St. Paul to the churches he founded and individuals he formed.</p>
+    <div class="books">
+      <div class="book locked"><span class="num">Book VI</span><div class="name">Romans</div><div class="meta">16 chapters</div></div>
+      <div class="book locked"><span class="num">Book VII</span><div class="name">1 Corinthians</div><div class="meta">16 chapters</div></div>
+      <div class="book locked"><span class="num">Book VIII</span><div class="name">2 Corinthians</div><div class="meta">13 chapters</div></div>
+      <div class="book locked"><span class="num">Book IX</span><div class="name">Galatians</div><div class="meta">6 chapters</div></div>
+      <div class="book locked"><span class="num">Book X</span><div class="name">Ephesians</div><div class="meta">6 chapters</div></div>
+      <div class="book locked"><span class="num">Book XI</span><div class="name">Philippians</div><div class="meta">4 chapters</div></div>
+      <div class="book locked"><span class="num">Book XII</span><div class="name">Colossians</div><div class="meta">4 chapters</div></div>
+      <div class="book locked"><span class="num">Book XIII</span><div class="name">1 Thessalonians</div><div class="meta">5 chapters</div></div>
+      <div class="book locked"><span class="num">Book XIV</span><div class="name">2 Thessalonians</div><div class="meta">3 chapters</div></div>
+      <div class="book locked"><span class="num">Book XV</span><div class="name">1 Timothy</div><div class="meta">6 chapters</div></div>
+      <div class="book locked"><span class="num">Book XVI</span><div class="name">2 Timothy</div><div class="meta">4 chapters</div></div>
+      <div class="book locked"><span class="num">Book XVII</span><div class="name">Titus</div><div class="meta">3 chapters</div></div>
+      <div class="book locked"><span class="num">Book XVIII</span><div class="name">Philemon</div><div class="meta">1 chapter</div></div>
+      <div class="book locked"><span class="num">Book XIX</span><div class="name">Hebrews</div><div class="meta">13 chapters</div></div>
+    </div>
+  </div>
+
+  <div class="testament-group">
+    <h3>The Catholic (General) Epistles</h3>
+    <p class="group-sub">Letters written for the universal Church.</p>
+    <div class="books">
+      <div class="book locked"><span class="num">Book XX</span><div class="name">James</div><div class="meta">5 chapters</div></div>
+      <div class="book locked"><span class="num">Book XXI</span><div class="name">1 Peter</div><div class="meta">5 chapters</div></div>
+      <div class="book locked"><span class="num">Book XXII</span><div class="name">2 Peter</div><div class="meta">3 chapters</div></div>
+      <div class="book locked"><span class="num">Book XXIII</span><div class="name">1 John</div><div class="meta">5 chapters</div></div>
+      <div class="book locked"><span class="num">Book XXIV</span><div class="name">2 John</div><div class="meta">1 chapter</div></div>
+      <div class="book locked"><span class="num">Book XXV</span><div class="name">3 John</div><div class="meta">1 chapter</div></div>
+      <div class="book locked"><span class="num">Book XXVI</span><div class="name">Jude</div><div class="meta">1 chapter</div></div>
+    </div>
+  </div>
+
+  <div class="testament-group">
+    <h3>The Apocalypse</h3>
+    <p class="group-sub">The unveiling of the heavenly liturgy and the consummation of all things.</p>
+    <div class="books">
+      <div class="book locked">
+        <span class="num">Book XXVII</span>
+        <div class="name">Revelation</div>
+        <div class="meta">22 chapters · Apocalyptic vision · c. AD 90s</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>"All Scripture is inspired by God and profitable for teaching, for reproof, for correction, and for training in righteousness." — 2 Timothy 3:16</p>
+    <p class="source">Companion to the Ignatius Catholic Study Bible (RSV-2CE, 2nd Edition) · A personal study project</p>
+  </div>
+
+</div>
+<script src="reader.js" defer></script>
+</body>
+</html>
